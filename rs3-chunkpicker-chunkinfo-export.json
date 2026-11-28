@@ -9236,15 +9236,6 @@
 				"NoBoost": true,
 				"Not F2P": true
 			},
-			"Wield the ~|Vanquish (melee)|~": {
-				"Items": ["Vanquish (melee)"],
-				"Level": 75,
-				"Primary": false,
-				"Priority": 8,
-				"NoPet": true,
-				"NoBoost": true,
-				"Not F2P": true
-			},
 			"Wield the ~|sunspear|~": {
 				"Items": ["Sunspear"],
 				"Level": 75,
@@ -9864,14 +9855,12 @@
 			},
 			"Receive a slayer assignment from ~|Turael|~": {
 				"Chunks": ["11575-1"],
+				"Items": ["Magic weapon[+]"],
 				"Level": 3,
 				"Primary": true,
 				"Priority": 1,
 				"Skills": {
 					"Slayer": 1
-				},
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
 				}
 			},
 			"Receive a slayer assignment from ~|Jacquelyn|~": {
@@ -31750,7 +31739,7 @@
 				"Priority": 1
 			},
 			"Shovel a ~|manure mound|~": {
-				"Items": ["Shovel"],
+				"Items": ["Spade"],
 				"Objects": ["Manure mound"],
 				"Level": 1,
 				"Primary": true,
@@ -38345,7 +38334,7 @@
 				"Not F2P": true
 			},
 			"Catch a ~|raw tuna|~": {
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Level": 35,
 				"Objects": ["Tuna spot[+]"],
 				"Primary": true,
@@ -38363,7 +38352,7 @@
 				"NoBoost": true
 			},
 			"Fish for a ~|raw tuna|~ on Havenhythe": {
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Level": 35,
 				"Chunks": ["HH tuna chunk[+]"],
 				"Objects": ["Tuna spot[+]"],
@@ -38373,7 +38362,7 @@
 			},
 			"Catch two ~|raw tuna|~ in one attempt": {
 				"Category": ["Multiple Agility"],
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Level": 35,
 				"Objects": ["Fishing spot (cage, harpoon)"],
 				"Output": "Raw tuna loot",
@@ -38462,7 +38451,7 @@
 				"Priority": 1
 			},
 			"Catch a ~|raw swordfish|~": {
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Level": 50,
 				"Objects": ["Swordfish spot[+]"],
 				"Primary": true,
@@ -38481,7 +38470,7 @@
 			},
 			"Catch two ~|raw swordfish|~ in one attempt": {
 				"Category": ["Multiple Agility"],
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Level": 50,
 				"Objects": ["Swordfish spot[+]"],
 				"Output": "Raw swordfish",
@@ -38661,7 +38650,7 @@
 				"Priority": 1000
 			},
 			"Catch a ~|raw hogfish|~": {
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Level": 52,
 				"Objects": ["Fishing spot (hogfish)"],
 				"Primary": true,
@@ -38728,7 +38717,7 @@
 				"Priority": 1
 			},
 			"Catch a ~|raw shark|~": {
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Level": 76,
 				"Objects": ["Fishing spot (big fishing net, harpoon)"],
 				"Primary": true,
@@ -38748,7 +38737,7 @@
 			},
 			"Catch two ~|raw sharks|~ in one attempt": {
 				"Category": ["Multiple Agility"],
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Level": 76,
 				"Objects": ["Fishing spot (big fishing net, harpoon)"],
 				"Output": "Raw shark",
@@ -49887,11 +49876,8 @@
 		},
 		"Magic": {
 			"Cast ~|Air Strike|~": {
-				"Items": ["Air rune[+]*"],
+				"Items": ["Air rune[+]*", "Magic weapon[+]"],
 				"Level": 1,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 2
 			},
@@ -50013,11 +49999,8 @@
 			},
 			"Cast ~|Water Strike|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Water rune[+]*", "Air rune[+]*"],
+				"Items": ["Water rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 5,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50123,11 +50106,8 @@
 			},
 			"Cast ~|Earth Strike|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Earth rune[+]*", "Air rune[+]*"],
+				"Items": ["Earth rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 9,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50165,11 +50145,8 @@
 			},
 			"Cast ~|Fire Strike|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Fire rune[+]*", "Air rune[+]*"],
+				"Items": ["Fire rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 13,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50192,11 +50169,8 @@
 			},
 			"Cast ~|Air Bolt|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Air rune[+]*"],
+				"Items": ["Air rune[+]*", "Magic weapon[+]"],
 				"Level": 17,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50351,11 +50325,8 @@
 			},
 			"Cast ~|Water Bolt|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Water rune[+]*", "Air rune[+]*"],
+				"Items": ["Water rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 23,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50500,11 +50471,8 @@
 			},
 			"Cast ~|Earth Bolt|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Earth rune[+]*", "Air rune[+]*"],
+				"Items": ["Earth rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 29,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50605,11 +50573,8 @@
 			},
 			"Cast ~|Fire Bolt|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Fire rune[+]*", "Air rune[+]*"],
+				"Items": ["Fire rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 35,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50713,11 +50678,8 @@
 			},
 			"Cast ~|Air Blast|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Air rune[+]*"],
+				"Items": ["Air rune[+]*", "Magic weapon[+]"],
 				"Level": 41,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50774,11 +50736,8 @@
 			},
 			"Cast ~|Water Blast|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Water rune[+]*", "Air rune[+]*"],
+				"Items": ["Water rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 47,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -50926,10 +50885,9 @@
 			},
 			"Cast ~|Smoke Rush|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Death rune*", "Air rune[+]*"],
+				"Items": ["Death rune*", "Air rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 50,
 				"Primary": true,
@@ -51037,10 +50995,9 @@
 			},
 			"Cast ~|Shadow Rush|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Death rune*", "Earth rune[+]*"],
+				"Items": ["Death rune*", "Earth rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 52,
 				"Primary": true,
@@ -51048,11 +51005,8 @@
 			},
 			"Cast ~|Earth Blast|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Earth rune[+]*", "Air rune[+]*"],
+				"Items": ["Earth rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 53,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -51106,10 +51060,9 @@
 			},
 			"Cast ~|Blood Rush|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Death rune*", "Fire rune[+]*"],
+				"Items": ["Death rune*", "Fire rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 56,
 				"Primary": true,
@@ -51178,10 +51131,9 @@
 			},
 			"Cast ~|Ice Rush|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Death rune*", "Water rune[+]*"],
+				"Items": ["Death rune*", "Water rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 58,
 				"Primary": true,
@@ -51201,11 +51153,8 @@
 			},
 			"Cast ~|Fire Blast|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Fire rune[+]*", "Air rune[+]*"],
+				"Items": ["Fire rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 59,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1
 			},
@@ -51229,12 +51178,9 @@
 			},
 			"Cast ~|Divine Storm|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Air rune[+]*"],
+				"Items": ["Air rune[+]*", "Magic weapon[+]"],
 				"Chunks": ["12349"],
 				"Level": 60,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 3,
 				"NoBoost": true,
@@ -51385,21 +51331,17 @@
 			},
 			"Cast ~|Air Wave|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Air rune[+]*"],
+				"Items": ["Air rune[+]*", "Magic weapon[+]"],
 				"Level": 62,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1,
 				"Not F2P": true
 			},
 			"Cast ~|Smoke Burst|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Death rune*", "Air rune[+]*"],
+				"Items": ["Death rune*", "Air rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 62,
 				"Primary": true,
@@ -51428,10 +51370,9 @@
 			},
 			"Cast ~|Shadow Burst|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Death rune*", "Earth rune[+]*"],
+				"Items": ["Death rune*", "Earth rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 64,
 				"Primary": true,
@@ -51606,11 +51547,8 @@
 			},
 			"Cast ~|Water Wave|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Air rune[+]*", "Water rune[+]*"],
+				"Items": ["Air rune[+]*", "Water rune[+]*", "Magic weapon[+]"],
 				"Level": 65,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 10,
 				"Not F2P": true
@@ -51855,10 +51793,9 @@
 			},
 			"Cast ~|Blood Burst|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Death rune*", "Fire rune[+]*"],
+				"Items": ["Death rune*", "Fire rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 68,
 				"Primary": true,
@@ -51938,21 +51875,17 @@
 			},
 			"Cast ~|Earth Wave|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Air rune[+]*", "Earth rune[+]*"],
+				"Items": ["Air rune[+]*", "Earth rune[+]*", "Magic weapon[+]"],
 				"Level": 70,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 5,
 				"Not F2P": true
 			},
 			"Cast ~|Ice Burst|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Death rune*", "Water rune[+]*"],
+				"Items": ["Death rune*", "Water rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 70,
 				"Primary": true,
@@ -52213,10 +52146,9 @@
 			},
 			"Cast ~|Smoke Blitz|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Blood rune*", "Air rune[+]*"],
+				"Items": ["Blood rune*", "Air rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 74,
 				"Primary": true,
@@ -52265,11 +52197,8 @@
 			},
 			"Cast ~|Fire Wave|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Fire rune[+]*", "Air rune[+]*"],
+				"Items": ["Fire rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 75,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 2,
 				"Not F2P": true
@@ -52334,14 +52263,6 @@
 				"Level": 75,
 				"Primary": false,
 				"Priority": 9,
-				"NoPet": true,
-				"NoBoost": true
-			},
-			"Wield ~|vanquish (magic)|~": {
-				"Items": ["Vanquish"],
-				"Level": 75,
-				"Primary": false,
-				"Priority": 10,
 				"NoPet": true,
 				"NoBoost": true
 			},
@@ -52412,10 +52333,9 @@
 			},
 			"Cast ~|Shadow Blitz|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Blood rune*", "Earth rune[+]*"],
+				"Items": ["Blood rune*", "Earth rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 76,
 				"Primary": true,
@@ -52634,10 +52554,9 @@
 			},
 			"Cast ~|Blood Blitz|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Blood rune*", "Fire rune[+]*"],
+				"Items": ["Blood rune*", "Fire rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 80,
 				"Primary": true,
@@ -52946,11 +52865,8 @@
 			},
 			"Cast ~|Air Surge|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Air rune[+]*"],
+				"Items": ["Air rune[+]*", "Magic weapon[+]"],
 				"Level": 81,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 1,
 				"Not F2P": true
@@ -53009,10 +52925,9 @@
 			},
 			"Cast ~|Ice Blitz|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Blood rune*", "Water rune[+]*"],
+				"Items": ["Blood rune*", "Water rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 82,
 				"Primary": true,
@@ -53265,11 +53180,8 @@
 			},
 			"Cast ~|Water Surge|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Water rune[+]*", "Air rune[+]*"],
+				"Items": ["Water rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 85,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 3,
 				"Not F2P": true
@@ -53397,10 +53309,9 @@
 			},
 			"Cast ~|Smoke Narrage|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Blood rune*", "Air rune[+]*"],
+				"Items": ["Blood rune*", "Air rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 86,
 				"Primary": true,
@@ -53775,10 +53686,9 @@
 			},
 			"Cast ~|Shadow Barrage|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Blood rune*", "Earth rune[+]*"],
+				"Items": ["Blood rune*", "Earth rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 88,
 				"Primary": true,
@@ -53911,11 +53821,8 @@
 			},
 			"Cast ~|Earth Surge|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Air rune[+]*", "Earth rune[+]*"],
+				"Items": ["Air rune[+]*", "Earth rune[+]*", "Magic weapon[+]"],
 				"Level": 90,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 5,
 				"Not F2P": true
@@ -54121,10 +54028,9 @@
 			},
 			"Cast ~|Blood Barrage|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Blood rune*", "Fire rune[+]*"],
+				"Items": ["Blood rune*", "Fire rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 92,
 				"Primary": true,
@@ -54226,10 +54132,9 @@
 			},
 			"Cast ~|Ice Barrage|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Blood rune*", "Water rune[+]*"],
+				"Items": ["Blood rune*", "Water rune[+]*", "Magic weapon[+]"],
 				"Tasks": {
-					"~|Desert Treasure|~ Complete the quest": "Quest",
-					"MagicWeapon[+]": "Magic"
+					"~|Desert Treasure|~ Complete the quest": "Quest"
 				},
 				"Level": 94,
 				"Primary": true,
@@ -54266,11 +54171,8 @@
 			},
 			"Cast ~|Fire Surge|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
-				"Items": ["Fire rune[+]*", "Air rune[+]*"],
+				"Items": ["Fire rune[+]*", "Air rune[+]*", "Magic weapon[+]"],
 				"Level": 95,
-				"Tasks": {
-					"MagicWeapon[+]": "Magic"
-				},
 				"Primary": true,
 				"Priority": 2,
 				"Not F2P": true
@@ -56451,6 +56353,15 @@
 				"Primary": true,
 				"Priority": 2
 			},
+			"Bless a ~|holy symbol|~": {
+				"Items": ["Unblessed symbol"],
+				"NPCs": ["Brother Jered"],
+				"Level": 31,
+				"Primary": false,
+				"Priority": 3,
+				"NoPet": true,
+				"NoBoost": true
+			},
 			"Wear a ~|vestment cloak|~": {
 				"Items": ["VestmentCloak[+]"],
 				"Level": 40,
@@ -56499,14 +56410,6 @@
 				"Skills": {
 					"Dungeoneering": 48
 				},
-				"Priority": 1,
-				"NoPet": true,
-				"NoBoost": true
-			},
-			"Bless a ~|holy symbol|~": {
-				"Items": ["Holy symbol", "Prayer book"],
-				"Level": 50,
-				"Primary": false,
 				"Priority": 1,
 				"NoPet": true,
 				"NoBoost": true
@@ -59644,15 +59547,6 @@
 				},
 				"Primary": false,
 				"Priority": 3,
-				"NoPet": true,
-				"NoBoost": true,
-				"Not F2P": true
-			},
-			"Wield a ~|vanquish (ranged)|~": {
-				"Items": ["Vanquish (ranged)"],
-				"Level": 75,
-				"Primary": false,
-				"Priority": 4,
 				"NoPet": true,
 				"NoBoost": true,
 				"Not F2P": true
@@ -72173,7 +72067,7 @@
 				"NoBoost": true
 			},
 			"Chop ~|medium jungle|~": {
-				"Items": ["Machete"],
+				"Items": ["Machete[+]"],
 				"Level": 20,
 				"Objects": ["Medium jungle"],
 				"Output": "Skewer stick",
@@ -73810,7 +73704,7 @@
 				"BaseQuest": "Back to my Roots",
 				"Description": "Navigate the vine maze and retrieve the jade vine root",
 				"Chunks": ["11566-1"],
-				"Items": ["Pot lid", "Plant pot", "Empty pot", "Machete"],
+				"Items": ["Pot lid", "Plant pot", "Empty pot", "Machete[+]"],
 				"Tasks": {
 					"~|Back to my Roots|~ 3": "Quest"
 				},
@@ -75254,7 +75148,7 @@
 			"~|The Blood Pact|~ 2": {
 				"BaseQuest": "The Blood Pact",
 				"Description": "Enter the catacombs and save Ilona",
-				"Chunks": ["Lumbridge Catacombs"],
+				"Chunks": ["12849"],
 				"Tasks": {
 					"~|The Blood Pact|~ 1": "Quest"
 				}
@@ -90710,7 +90604,7 @@
 				"BaseQuest": "Legends' Quest",
 				"Description": "Map the Kharazi Jungle",
 				"Chunks": ["11053-1", "11309-1", "11565-1"],
-				"Items": ["Charcoal", "Papyrus", "Machete", "Hatchet[+]"],
+				"Items": ["Charcoal", "Papyrus", "Machete[+]", "Hatchet[+]"],
 				"Tasks": {
 					"~|Legends' Quest|~ 1": "Quest"
 				},
@@ -94841,7 +94735,7 @@
 				"BaseQuest": "One Foot in the Grave (miniquest)",
 				"Description": "Gather the other body parts belonging to Clarence's corpse from monsters in the jade vine maze",
 				"Chunks": ["11566-1"],
-				"Items": ["Machete"],
+				"Items": ["Machete[+]"],
 				"Tasks": {
 					"~|One Foot in the Grave (miniquest)|~ 1": "Quest"
 				},
@@ -105811,7 +105705,7 @@
 				"BaseQuest": "What's Mine is Yours",
 				"Description": "Return the high quality ores to Doric, and smith the high-quality weapons in his workshop",
 				"Chunks": ["11829-1"],
-				"Items": ["Hammer[+]"],
+				"Items": ["Hammer"],
 				"Tasks": {
 					"~|What's Mine is Yours|~ 2a": "Quest",
 					"~|What's Mine is Yours|~ 2b": "Quest",
@@ -105839,7 +105733,7 @@
 				"BaseQuest": "What's Mine is Yours",
 				"Description": "Heal the relationship between Doric and his son, then smith the items for Doric",
 				"Chunks": ["11829-1"],
-				"Items": ["Hammer[+]"],
+				"Items": ["Hammer"],
 				"Tasks": {
 					"~|What's Mine is Yours|~ 5": "Quest"
 				}
@@ -111263,7 +111157,7 @@
 			"~|Falador Achievements#Medium|~ Fruit of the Loom": {
 				"Description": "Craft a fruit basket using the loom at the farm north of Port Sarim.",
 				"Chunks": ["12083-1"],
-				"Items": ["Willow seed", "Plant pot", "WateringCan[+]", "Shovel", "Gardening trowel", "Rake"],
+				"Items": ["Willow seed", "Plant pot", "WateringCan[+]", "Spade", "Gardening trowel", "Rake"],
 				"Objects": ["Tree patch"],
 				"Skills": {
 					"Crafting": 36
@@ -111650,7 +111544,7 @@
 			"~|Falador Achievements#Elite|~ I Swear I Heard It Scream": {
 				"Description": "Chop down a magic tree grown in your tree patch in Falador Park.",
 				"Chunks": ["11828"],
-				"Items": ["Magic seed", "Plant pot", "WateringCan[+]", "Hatchet[+]", "Gardening trowel", "Shovel", "Rake"],
+				"Items": ["Magic seed", "Plant pot", "WateringCan[+]", "Hatchet[+]", "Gardening trowel", "Spade", "Rake"],
 				"Skills": {
 					"Farming": 75,
 					"Woodcutting": 75
@@ -111665,7 +111559,7 @@
 			"~|Falador Achievements#Elite|~ I've Changed My Mind!": {
 				"Description": "Use a summoned hydra to regrow a tree in your patch in Falador Park.",
 				"Chunks": ["11828"],
-				"Items": ["Hydra pouch", "TreeSeed[+]", "Plant pot", "WateringCan[+]", "Gardening trowel", "Shovel", "Rake"],
+				"Items": ["Hydra pouch", "TreeSeed[+]", "Plant pot", "WateringCan[+]", "Gardening trowel", "Spade", "Rake"],
 				"Skills": {
 					"Farming": 15,
 					"Woodcutting": 15,
@@ -112442,7 +112336,7 @@
 			"~|Karamja Achievements#Medium|~ They Like Me! They Really Like Me!": {
 				"Description": "Earn 100% favour in the village of Tai Bwo Wannai.",
 				"Chunks": ["TaiBwoWannaiChunks[+]"],
-				"Items": ["Machete"],
+				"Items": ["Machete[+]"],
 				"Tasks": {
 					"~|Karamja Achievements#Easy|~ Complete the Easy Achievements": "Diary",
 					"~|Jungle Potion|~ Complete the quest": "Quest"
@@ -112530,7 +112424,7 @@
 			"~|Karamja Achievements#Medium|~ That's Not a Knife...": {
 				"Description": "Exchange gems for a machete.",
 				"Chunks": ["11056"],
-				"Items": ["MachetteGem[+]"],
+				"Items": ["MacheteGem[+]"],
 				"Tasks": {
 					"~|Karamja Achievements#Easy|~ Complete the Easy Achievements": "Diary",
 					"~|Jungle Potion|~ Complete the quest": "Quest"
@@ -115163,7 +115057,7 @@
 			"~|Seers' Village Achievements#Hard|~ Gonna Need a Bigger Boat": {
 				"Description": "Catch five sharks in Catherby.",
 				"Chunks": ["11317-1"],
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Skills": {
 					"Fishing": 76
 				},
@@ -115248,7 +115142,7 @@
 			"~|Seers' Village Achievements#Elite|~ It's a Trap! No Wait, It's a Pie!": {
 				"Description": "Make an admiral pie from scratch within Seers' Village/Catherby.",
 				"Chunks": ["10807-1", "11062-1", "11061", "11317-1"],
-				"Items": ["Potato seed", "Pie dish", "Pot of flour", "Bucket of water", "Harpoon", "Fly fishing rod", "Feather[+]", "Seed dibber", "Rake", "Spade"],
+				"Items": ["Potato seed", "Pie dish", "Pot of flour", "Bucket of water", "Harpoon[+]", "Fly fishing rod", "Feather[+]", "Seed dibber", "Rake", "Spade"],
 				"Skills": {
 					"Cooking": 70,
 					"Fishing": 35
@@ -115550,7 +115444,7 @@
 			"~|Tirannwn Achievements#Medium|~ Sharks are Good for the Elf": {
 				"Description": "Bank a shark fished from the elven lands using the Elf Camp deposit box.",
 				"Chunks": ["8754-1"],
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Skills": {
 					"Fishing": 76
 				},
@@ -116936,7 +116830,7 @@
 				"Description": "Move your player-owned house portal by talking to the Varrock estate agent.",
 				"Chunks": ["12854"],
 				"Tasks": {
-					"~|There No Place Like Home...|~ Complete the quest": "Quest"
+					"~|There's No Place Like Home...|~ Complete the quest": "Quest"
 				},
 				"BaseQuest": "Varrock Achievements",
 				"Category": ["Show Diary Tasks"],
@@ -129950,7 +129844,7 @@
 					"Tinderbox",
 					"Saw",
 					"Pestle and mortar",
-					"Machete",
+					"Machete[+]",
 					"Watch",
 					"Chart",
 					"Sextant",
@@ -129961,7 +129855,7 @@
 					"Small fishing net",
 					"Big fishing net",
 					"Fly fishing rod",
-					"Harpoon",
+					"Harpoon[+]",
 					"Lobster pot",
 					"Barbarian rod",
 					"Needle",
@@ -136854,7 +136748,7 @@
 				"Category": ["Misc achievements"],
 				"Description": "Plant an eternal magic tree in Dalia's tree nursery.",
 				"BaseQuest": "Exploration achievements",
-				"Objects": ["Empty tree plot", "Shovel"],
+				"Objects": ["Empty tree plot", "Spade"],
 				"NPCs": ["Heedi"],
 				"Tasks": {
 					"~|The Lute of Love|~ Complete the lore activity": "Quest"
@@ -160112,7 +160006,7 @@
 					"Tinderbox",
 					"Saw",
 					"Pestle and mortar",
-					"Machete",
+					"Machete[+]",
 					"Watch",
 					"Chart",
 					"Sextant",
@@ -160123,7 +160017,7 @@
 					"Small fishing net",
 					"Big fishing net",
 					"Fly fishing rod",
-					"Harpoon",
+					"Harpoon[+]",
 					"Lobster pot",
 					"Barbarian rod",
 					"Needle",
@@ -168036,7 +167930,7 @@
 			"Hard Ardougne tasks ~|A Taste of the Exotic|~ (Papaya)*": {
 				"Description": "Pick a papaya fruit or coconut from the fruit tree patch near Tree Gnome Village.",
 				"Chunks": ["9777-2"],
-				"Items": ["Papaya tree seed", "Plant pot", "WaterinCan[+]", "Gardening trowel", "Rake", "Spade"],
+				"Items": ["Papaya tree seed", "Plant pot", "WateringCan[+]", "Gardening trowel", "Rake", "Spade"],
 				"Skills": {
 					"Farming": 57
 				}
@@ -168044,7 +167938,7 @@
 			"Hard Ardougne tasks ~|A Taste of the Exotic|~ (Coconut)*": {
 				"Description": "Pick a papaya fruit or coconut from the fruit tree patch near Tree Gnome Village.",
 				"Chunks": ["9777-2"],
-				"Items": ["Palm tree seed", "Plant pot", "WaterinCan[+]", "Gardening trowel", "Rake", "Spade"],
+				"Items": ["Palm tree seed", "Plant pot", "WateringCan[+]", "Gardening trowel", "Rake", "Spade"],
 				"Skills": {
 					"Farming": 68
 				}
@@ -170028,7 +169922,7 @@
 			"Find a gout tuber during Tai Bwo Wannai Cleanup*": {
 				"Category": ["Minigame"],
 				"Chunks": ["11056"],
-				"Items": ["Machete"],
+				"Items": ["Machete[+]"],
 				"Tasks": {
 					"~|Jungle Potion|~ Complete the quest": "Quest"
 				},
@@ -173628,7 +173522,7 @@
 			},
 			"Catching only one shark. That don't impress me much.": {
 				"Objects": ["Fishing spot (big fishing net, harpoon)"],
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Skills": {
 					"Agility": 76,
 					"Fishing": 76
@@ -173768,7 +173662,7 @@
 			},
 			"Rumours of a great shark continue to spread. Catch me one and I will be fed.": {
 				"Chunks": ["Deep Sea Fishing Hub"],
-				"Items": ["Harpoon"],
+				"Items": ["Harpoon[+]"],
 				"Skills": {
 					"Fishing": 80
 				},
@@ -197299,7 +197193,7 @@
 						"Gabooty's Tai Bwo Wannai Cooperative": true,
 						"Gabooty's Tai Bwo Wannai Drinky Store": true,
 						"Tamayu's Spear stall": true,
-						"Tiadeche's Karambwan stall": true
+						"Tiadeche's Karambwan Stall": true
 					},
 					"Clue": {
 						"medium": 2
@@ -232662,7 +232556,6 @@
 				"Rune javelin": true,
 				"Dragon javelin": true,
 				"Sagaie": true,
-				"Vanquish (ranged)": true,
 				"Sunspear (ranged)": true,
 				"Morrigan's javelin": true,
 				"Superior Morrigan's javelin": true,
@@ -237286,6 +237179,11 @@
 				"Hard leather gloves",
 				"Hard leather shield"
 			],
+			"Harpoon[+]": [
+				"Harpoon",
+				"Barb-tail harpoon",
+				"Dragon harpoon"
+			],
 			"Hatchet[+]": [
 				"Bronze hatchet",
 				"Dwarven army axe",
@@ -237839,7 +237737,8 @@
 				"Alchemical hydrix brooch"
 			],
 			"LyreEnchantFish[+]": ["Raw shark", "Raw manta ray", "Raw sea turtle"],
-			"MachetteGem[+]": ["Uncut opal", "Uncut jade", "Uncut red ropaz"],
+			"Machete[+]": ["Machete", "Opal machete", "Jade machete", "Red topaz machete"],
+			"MacheteGem[+]": ["Uncut opal", "Uncut jade", "Uncut red ropaz"],
 			"MageSacredClay[+]": [
 				"Sacred clay hat",
 				"Sacred clay robe bottom",
@@ -237856,6 +237755,98 @@
 				"Magic potion (2)",
 				"Magic potion (3)",
 				"Magic potion (4)"
+			],
+			"Magic weapon[+]": [
+				"Butterfly net",
+				"Tellervo's net",
+				"Was",
+				"Dramen staff",
+				"Pharaoh's sceptre",
+				"Magic staff",
+				"Skull sceptre",
+				"Staff",
+				"Polypore stick",
+				"Corrupt Zuriel's staff",
+				"White magic staff",
+				"Battlestaff",
+				"Lesser runic staff",
+				"Anicent staff",
+				"Iban's staff",
+				"Lunar staff",
+				"Runic staff",
+				"Slayer staff",
+				"Gravite staff",
+				"Dragon battlestaff",
+				"Guthix staff",
+				"Saradomin staff",
+				"Zamorak staff",
+				"Toktz-mej-tal",
+				"Zamorak staff",
+				"Ahrim's staff",
+				"Blisterwood staff",
+				"Crystal staff",
+				"Greater runic staff",
+				"Polypore staff",
+				"Staff of light",
+				"Zuriel's staff",
+				"Sunspear (magic)",
+				"Chaotic staff",
+				"Inquisitor staff",
+				"Staff of darkness",
+				"Obliteration",
+				"Noxious staff",
+				"Legatus's Emberstaff",
+				"Ruinous staff",
+				"Staff of Sliske",
+				"Fractured Staff of Armadyl",
+				"Eternal magic staff (meagre)",
+				"Masterwork staff",
+				"Staff of air",
+				"Staff of earth",
+				"Staff of fire",
+				"Staff of water",
+				"Caitlin's staff",
+				"Tower mindspike (air)",
+				"Mindspike (air)",
+				"Air battlestaff",
+				"Earth battlestaff",
+				"Fire battlestaff",
+				"Water battlestaff",
+				"Lava battlestaff",
+				"Mud battlestaff",
+				"Steam battlestaff",
+				"Mystic air staff",
+				"Mystic earth staff",
+				"Mystic fire staff",
+				"Mystic water staff",
+				"Earthborne staff",
+				"Armadyl battlestaff",
+				"Mudbourne staff",
+				"Camel staff",
+				"Wizard wand",
+				"Avernic wand",
+				"Imp horn wand",
+				"Spider wand",
+				"Batwing wand",
+				"Splitbark wand",
+				"Mystic wand",
+				"Gravite wand",
+				"Grofilic wand",
+				"Ahrim's wand",
+				"Blisterwood wand",
+				"Crystal wand",
+				"Abyssal wand",
+				"Virtus wand",
+				"Seasinger kiba",
+				"Wand of the Cwyr elders",
+				"Seismic wand",
+				"Wand of the praesul",
+				"Roar of Awakening",
+				"Eternal magic wand (meagre)",
+				"Beginner wand",
+				"Apprentice wand",
+				"Teacher wand",
+				"Master wand"
 			],
 			"MalevolentArmour[+]": [
 				"Malevolent cuirass",
@@ -241505,10 +241496,12 @@
 			"Lvl-5 Jewelry[+]": "Any piece of dragonstone, moonstone or platinum jewelry",
 			"Lvl-6 Jewelry[+]": "Any piece of onyx or hydrix jewelry, either normal or alchemical",
 			"LyreEnchantFish[+]": "Any raw fish to offer to the Fossegrimen spirit",
-            "MachetteGem[+]": "Any uncut gems that can be exchanged for an upgraded machette",
+            "Machete[+]": "Any type of machete",
+            "MacheteGem[+]": "Any uncut gems that can be exchanged for an upgraded machete",
 			"MageSacredClay[+]": "Any piece of sacred clay robes",
 			"MagicEssPotion[+]": "Any magic essence potion",
 			"MagicPotion[+]": "Any magic potion",
+			"Magic weapon[+]": "Any magic weapon",
 			"MalevolentArmour[+]": "Any piece of malevolent armour",
 			"ManureCow[+]": "Any cow that manure can be harvested from",
 			"ManureDragon[+]": "Any dragon that manure can be harvested from",
@@ -243248,110 +243241,6 @@
 			"Kili'sKnowledgeVII[+]": ["~|Kili's Knowledge|~ VII", "~|Kili's Knowledge|~ VII (power)"],
 			"LawAccess[+]": ["Access the law rune temple with a talisman*", "Access the law rune temple through the abyss*"],
 			"LostHerMarblesTargets[+]": ["(LHM) Pickpocket a citizen", "(LHM) Pickpocket a farmer", "(LHM) Pickpocket a master farmer", "(LHM) Pickpocket a H.A.M. member", "(LHM) Pickpocket a warrior", "(LHM) Pickpocket a guard", "(LHM) Pickpocket a rogue", "(LHM) Pickpocket a cave goblin"],
-			"MagicWeapon[+]": [
-				"Wield a ~|ruinous magic weapon|~", 
-				"Wield a ~|Roar of Awakening|~", 
-				"Wield an ~|Ode to Deceit|~", 
-				"Wield a ~|fractured Staff of Armadyl|~", 
-				"Wield a ~|staff of Sliske|~", 
-				"Wield an ~|imperium core|~", 
-				"Wield a ~|wand of the praesul|~", 
-				"Wield a ~|kalphite rebounder|~", 
-				"Wield a ~|noxious staff|~", 
-				"Wield a ~|seismic singularity|~", 
-				"Wield a ~|seismic wand|~", 
-				"Wield an ~|elite seasinger makigai|~", 
-				"Wield an ~|elite seasinger kiba|~", 
-				"Wield a ~|superior Zuriel's staff|~", 
-				"Wield ~|obliteration|~", 
-				"Wield an ~|orb of the Cywir elders|~", 
-				"Wield a ~|wand of the Cywir elders|~", 
-				"Wield a ~|camel staff|~", 
-				"Wield a ~|staff of darkness|~", 
-				"Wield a ~|seasinger makigai|~", 
-				"Wield a ~|seasinger kiba|~", 
-				"Wield a ~|limitless staff|~", 
-				"Wield an ~|ancient lantern|~", 
-				"Wield an ~|inquisitor staff|~", 
-				"Wield an ~|attuned crystal orb|~", 
-				"Wield an ~|attuned crystal wand|~", 
-				"Wield an ~|attuned crystal staff|~", 
-				"Wield a ~|second-age staff|~", 
-				"Wield a ~|chaotic magic weapon|~", 
-				"Wield a ~|Virtus book|~", 
-				"Wield a ~|Virtus wand|~", 
-				"Wield ~|Sunspear (magic)|~",
-				"Wield ~|Zuriel's staff|~", 
-				"Wield an ~|Armadyl battlestaff|~", 
-				"Wield an ~|enhanced ancient staff|~", 
-				"Wield ~|vanquish (magic)|~", 
-				"Wield an ~|abyssal orb|~", 
-				"Wield an ~|abyssal wand|~", 
-				"Wield a ~|polypore staff|~", 
-				"Wield a ~|staff of light|~", 
-				"Wield a ~|blighted rebounder|~", 
-				"Wield a ~|blisterwood staff|~", 
-				"Wield a ~|blisterwood orb|~", 
-				"Wield a ~|blisterwood wand|~", 
-				"Wield a ~|crystal orb|~", 
-				"Wield a ~|crystal wand|~", 
-				"Wield a ~|crystal staff|~", 
-				"Wield a ~|wand of treachery|~", 
-				"Wield ~|Ahrim's book of magic|~", 
-				"Wield ~|Ahrim's wand|~", 
-				"Wield ~|Ahrim's staff|~", 
-				"Wield a ~|lunar staff|~", 
-				"Wield a ~|mages' book|~", 
-				"Wield a ~|master wand|~", 
-				"Wield a ~|toktz-mej-tal|~", 
-				"Wield a ~|Saradomin staff|~", 
-				"Wield a ~|Guthix staff|~", 
-				"Wield a ~|Zamorak staff|~", 
-				"Wield a ~|dragon battlestaff|~", 
-				"Wield a ~|teacher wand|~", 
-				"Wield a ~|gravite magic weapon|~", 
-				"Wield a ~|nature staff|~", 
-				"Wield a ~|apprentice wand|~", 
-				"Wield a ~|sacred clay staff|~", 
-				"Wield a ~|mystic orb|~", 
-				"Wield a ~|mystic wand|~", 
-				"Wield an ~|ancient staff|~", 
-				"Wield a ~|tome of frost|~", 
-				"Wield a ~|beginner wand|~", 
-				"Wield a ~|law staff|~", 
-				"Wield a ~|splitbark orb|~", 
-				"Wield a ~|splitbark wand|~", 
-				"Wield a ~|mystic staff|~", 
-				"Wield a ~|batwing book|~", 
-				"Wield a ~|batwing wand|~", 
-				"Wield any kind of elemental ~|battlestaff|~", 
-				"Wield a ~|battlestaff|~", 
-				"Wield a ~|white magic staff|~", 
-				"Wield a ~|corrupt Zuriel's staff|~", 
-				"Wield a ~|spider orb|~", 
-				"Wield a ~|spider wand|~", 
-				"Wield an ~|imphide book|~", 
-				"Wield an ~|imp horn wand|~", 
-				"Wield a ~|mindspike|~", 
-				"Wield ~|butterfly net|~",
-				"Wield a ~|was|~", 
-				"Wield an ~|avernic book|~", 
-				"Wield an ~|avernic wand|~", 
-				"Wield a ~|tower mindspike|~", 
-				"Wield a ~|talisman staff|~", 
-				"Wield a ~|wizard book|~", 
-				"Wield an ~|elemental staff|~", 
-				"Wield a ~|wizard wand|~", 
-				"Wield a ~|magic staff|~", 
-				"Wield a ~|staff|~", 
-				"Wield ~|Akrisae's war mace|~", 
-				"Wield an ~|animal staff|~", 
-				"Wield a ~|greater runic staff|~", 
-				"Equip a piece of ~|Void Knight equipment|~", 
-				"Wield a ~|slayer's staff|~",
-				"Wield a ~|lesser runic staff|~", 
-				"Wield a ~|runic staff|~"
-			],
 			"MindAccess[+]": ["Access the mind rune temple with a talisman*", "Access the mind rune temple through the abyss*"],
 			"MissingMyMummyPartial[+]": ["~|Missing My Mummy|~ 5b", "~|Missing My Mummy|~ 5c", "~|Missing My Mummy|~ 5d1", "~|Missing My Mummy|~ 5d2", "~|Missing My Mummy|~ 5d3", "~|Missing My Mummy|~ 5e1", "~|Missing My Mummy|~ 5e2", "~|Missing My Mummy|~ 5e3", "~|Missing My Mummy|~ 5e4", "~|Missing My Mummy|~ 5f3a", "~|Missing My Mummy|~ 5f3b2", "~|Missing My Mummy|~ 5g3", "~|Missing My Mummy|~ 5h"],
 			"More Fletcher than Sumona[+]": ["Easy Desert tasks ~|More Fletcher than Sumona|~ (Arrows)*", "Easy Desert tasks ~|More Fletcher than Sumona|~ (Bolts)*"],
@@ -243688,7 +243577,6 @@
 			"Kili'sKnowledgeVII[+]": "Any of the Kili's Knowledge VII requests",
 			"LostHerMarblesTargets[+]": "Pickpocket any of the targets for the 'Lost Her Marbles' caper",
 			"LawAccess[+]": "Any way to access the law rune temple",
-			"MagicWeapon[+]": "Any magic weapon you can wield",
 			"MindAccess[+]": "Any way to access the mind rune temple",
 			"MissingMyMummyPartial[+]": "Any partial restoration of Senliten",
 			"More Fletcher than Sumona[+]": "Any subtask for More Fletcher than Sumona",
@@ -245203,13 +245091,10 @@
 			"Flash Factory Reward Shop": true,
 			"Rewards (Barbarian Assault)": true,
 			"Stanley Limelight Traders": true,
-			"Wizard Finix's Runecrafting Shop": true,
-			"Wizard Rinsit's Runecrafting Shop": true,
 			"Herby Werby Reward Shop": true,
 			"Agility Arena Ticket Exchange": true,
 			"Honest Jimmy's House of Stuff": true,
 			"Reward Shop (Big Chinchompa)": true,
-			"Dodgy Derek's Dirty Deals#Reward Shop": true,
 			"Stealing Creation Reward Shop": true,
 			"Cabbage Facepunch Bonanza Rewards": true,
 			"Reward Shop (Soul Wars)": true,
@@ -351364,6 +351249,103 @@
 			"Pickaxe of Earth and Song": 90,
 			"Primal pickaxe": 100,
 			"Pickaxe of Life and Death": 100		
+		},
+		"Harpoon[+]": {
+			"Harpoon": 1,
+			"Barb-tail harpoon": 35,
+			"Dragon harpoon": 60
+		},
+		"Magic weapon[+]": {
+			"Butterfly net": 1,
+			"Tellervo's net": 1,
+			"Was": 1,
+			"Dramen staff": 1,
+			"Pharaoh's sceptre": 1,
+			"Magic staff": 1,
+			"Skull sceptre": 1,
+			"Staff": 1,
+			"Polypore stick": 1,
+			"Corrupt Zuriel's staff": 20,
+			"White magic staff": 25,
+			"Battlestaff": 30,
+			"Lesser runic staff": 30,
+			"Anicent staff": 50,
+			"Iban's staff": 50,
+			"Lunar staff": 50,
+			"Runic staff": 50,
+			"Slayer staff": 50,
+			"Gravite staff": 55,
+			"Dragon battlestaff": 60,
+			"Guthix staff": 60,
+			"Saradomin staff": 60,
+			"Zamorak staff": 60,
+			"Toktz-mej-tal": 60,
+			"Zamorak staff": 60,
+			"Ahrim's staff": 70,
+			"Blisterwood staff": 70,
+			"Crystal staff": 70,
+			"Greater runic staff": 75,
+			"Polypore staff": 75,
+			"Staff of light": 75,
+			"Zuriel's staff": 78,
+			"Sunspear (magic)": 75,
+			"Chaotic staff": 80,
+			"Inquisitor staff": 80,
+			"Staff of darkness": 85,
+			"Obliteration": 87,
+			"Noxious staff": 90,
+			"Legatus's Emberstaff": 90,
+			"Ruinous staff": 90,
+			"Staff of Sliske": 82,
+			"Fractured Staff of Armadyl": 95,
+			"Eternal magic staff (meagre)": 99,
+			"Masterwork staff": 99,
+			"Staff of air": 1,
+			"Staff of earth": 1,
+			"Staff of fire": 1,
+			"Staff of water": 1,
+			"Caitlin's staff": 1,
+			"Tower mindspike (air)": 1,
+			"Mindspike (air)": 5,
+			"Air battlestaff": 30,
+			"Earth battlestaff": 30,
+			"Fire battlestaff": 30,
+			"Water battlestaff": 30,
+			"Lava battlestaff": 30,
+			"Mud battlestaff": 30,
+			"Steam battlestaff": 30,
+			"Mystic air staff": 40,
+			"Mystic earth staff": 40,
+			"Mystic fire staff": 40,
+			"Mystic water staff": 40,
+			"Earthborne staff": 65,
+			"Armadyl battlestaff": 77,
+			"Mudbourne staff": 78,
+			"Camel staff": 85,
+			"Wizard wand": 1,
+			"Avernic wand": 1,
+			"Imp horn wand": 10,
+			"Spider wand": 20,
+			"Batwing wand": 30,
+			"Splitbark wand": 60,
+			"Mystic wand": 50,
+			"Gravite wand": 55,
+			"Grofilic wand": 60,
+			"Ahrim's wand": 70,
+			"Blisterwood wand": 70,
+			"Crystal wand": 70,
+			"Abyssal wand": 75,
+			"Virtus wand": 80,
+			"Seasinger kiba": 85,
+			"Wand of the Cwyr elders": 85,
+			"Seismic wand": 90,
+			"Wand of the praesul": 92,
+			"Roar of Awakening": 95,
+			"Eternal magic wand (meagre)": 99,
+			"Beginner wand": 45,
+			"Apprentice wand": 50,
+			"Teacher wand": 55,
+			"Master wand": 60
 		}
 	},
 	"slayerEquipment": {
@@ -419618,65 +419600,6 @@
 			"prayer": 0,
 			"accuracy": 0,
 			"has_passive": true
-		},
-		"Vanquish (magic)": {
-			"ranged_damage": 0,
-			"slot": "2h weapon",
-			"prayer": 0,
-			"style": "spell-casting",
-			"ability_damage": 1080,
-			"magic_damage": 0,
-			"melee_damage": 0,
-			"armour": 0,
-			"requirements": {
-				"Magic": 75
-			},
-			"speed": 5,
-			"tier": 75,
-			"lp": 0,
-			"attack_range": 8,
-			"class": "magic",
-			"accuracy": 1694
-		},
-		"Vanquish (melee)": {
-			"ranged_damage": 0,
-			"slot": "2h weapon",
-			"prayer": 0,
-			"style": "stab",
-			"ability_damage": 1080,
-			"magic_damage": 0,
-			"melee_damage": 0,
-			"armour": 0,
-			"requirements": {
-				"Attack": 75
-			},
-			"speed": 5,
-			"tier": 75,
-			"lp": 0,
-			"attack_range": 1,
-			"class": "melee",
-			"accuracy": 1694,
-			"auto_damage": 1676.3
-		},
-		"Vanquish (ranged)": {
-			"ranged_damage": 0,
-			"slot": "2h weapon",
-			"prayer": 0,
-			"style": "thrown",
-			"ability_damage": 1080,
-			"magic_damage": 0,
-			"melee_damage": 0,
-			"armour": 0,
-			"requirements": {
-				"Ranged": 75
-			},
-			"speed": 5,
-			"tier": 75,
-			"lp": 0,
-			"attack_range": 8,
-			"class": "ranged",
-			"accuracy": 1694,
-			"auto_damage": 1676.3
 		},
 		"Varanus's Mercy": {
 			"formatted_name": "Varanus's Mercy",
