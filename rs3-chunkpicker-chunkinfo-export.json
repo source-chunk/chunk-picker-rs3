@@ -406,6 +406,14 @@
 				"Priority": 7,
 				"NoPet": true
 			},
+			"Squeeze through a ~|gap (The Abyss)|~": {
+				"Category": ["Shortcut"],
+				"Chunks": ["The Abyss"],
+				"Level": 30,
+				"Primary": true,
+				"Priority": 7,
+				"NoPet": true
+			},
 			"Pickpocket a ~|farmer|~ for quadruple loot": {
 				"Category": ["Multiple Agility"],
 				"Level": 30,
@@ -2506,7 +2514,7 @@
 				"Priority": 6,
 				"Not F2P": true
 			},
-			"Excavate a ~|orthenglass|~ material cache": {
+			"Excavate an ~|orthenglass|~ material cache": {
 				"Tasks": {
 					"Complete the ~|Archaeology tutorial|~": "Archaeology"
 				},
@@ -3357,7 +3365,7 @@
 				"Primary": true,
 				"Priority": 6
 			},
-			"Excavate a ~|Everlight silvthril|~ material cache": {
+			"Excavate an ~|Everlight silvthril|~ material cache": {
 				"Tasks": {
 					"Complete the ~|Archaeology tutorial|~": "Archaeology"
 				},
@@ -3465,7 +3473,7 @@
 				"Primary": true,
 				"Priority": 4
 			},
-			"Restore a ~|ivory sickle|~": {
+			"Restore an ~|ivory sickle|~": {
 				"Tasks": {
 					"Complete the ~|Archaeology tutorial|~": "Archaeology"
 				},
@@ -4078,7 +4086,7 @@
 				"Primary": true,
 				"Priority": 6
 			},
-			"Restore a ~|animal doll|~": {
+			"Restore an ~|animal doll|~": {
 				"Tasks": {
 					"Complete the ~|Archaeology tutorial|~": "Archaeology"
 				},
@@ -4089,7 +4097,7 @@
 				"Primary": true,
 				"Priority": 7
 			},
-			"Restore a ~|Initiate's kaunake|~": {
+			"Restore an ~|Initiate's kaunake|~": {
 				"Tasks": {
 					"Complete the ~|Archaeology tutorial|~": "Archaeology"
 				},
@@ -4603,7 +4611,7 @@
 				"Primary": true,
 				"Priority": 3
 			},
-			"Restore a ~|engraved ring of kinship|~": {
+			"Restore an ~|engraved ring of kinship|~": {
 				"Tasks": {
 					"Complete the ~|Archaeology tutorial|~": "Archaeology"
 				},
@@ -5031,7 +5039,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Restore a ~|exploratory totem|~": {
+			"Restore an ~|exploratory totem|~": {
 				"Tasks": {
 					"Complete the ~|Archaeology tutorial|~": "Archaeology"
 				},
@@ -5042,7 +5050,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Restore a ~|excavator portal mine|~": {
+			"Restore an ~|excavator portal mine|~": {
 				"Tasks": {
 					"Complete the ~|Archaeology tutorial|~": "Archaeology"
 				},
@@ -8324,7 +8332,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Wield a ~|egg whisk|~": {
+			"Wield an ~|egg whisk|~": {
 				"Items": ["Egg whisk"],
 				"Level": 1,
 				"Primary": false,
@@ -8596,7 +8604,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Wield a ~|intricate decorative sword|~": {
+			"Wield an ~|intricate decorative sword|~": {
 				"Items": ["Intricate decorative sword"],
 				"Level": 30,
 				"Primary": false,
@@ -11217,7 +11225,7 @@
 				"Primary": true,
 				"Priority": 100
 			},
-			"Construct a ~|oak chair|~": {
+			"Construct an ~|oak chair|~": {
 				"Category": ["InsidePOH Primary"],
 				"Items": ["Oak plank*", "Saw", "Hammer"],
 				"Objects": ["Furniture workbench"],
@@ -12376,7 +12384,7 @@
 				"Primary": true,
 				"Priority": 5
 			},
-			"Construct a ~|excalibur (mounted)|~": {
+			"Construct an ~|excalibur (mounted)|~": {
 				"Category": ["InsidePOH Primary"],
 				"Items": ["Teak plank*", "Excalibur", "Saw", "Hammer"],
 				"Objects": ["Furniture workbench"],
@@ -14111,7 +14119,7 @@
 				"Primary": true,
 				"Priority": 5
 			},
-			"Construct a ~|iron railings (2-tile)|~": {
+			"Construct an ~|iron railings (2-tile)|~": {
 				"Category": ["InsidePOH Primary"],
 				"Items": ["Iron bar*", "Limestone brick*", "Saw", "Hammer"],
 				"Objects": ["Furniture workbench"],
@@ -17735,7 +17743,7 @@
 				"Priority": 3,
 				"Partial": true
 			},
-			"Bake a ~|unfinished fruit batta|~": {
+			"Bake an ~|unfinished fruit batta|~": {
 				"Items": ["Half made fruit batta*"],
 				"Objects": ["Cooking range[+]"],
 				"Level": 25,
@@ -17782,7 +17790,7 @@
 				"Priority": 1,
 				"Partial": true
 			},
-			"Bake a ~|unfinished worm batta|~": {
+			"Bake an ~|unfinished worm batta|~": {
 				"Items": ["Half made worm batta*"],
 				"Objects": ["Cooking range[+]"],
 				"Level": 27,
@@ -17831,7 +17839,7 @@
 				"Priority": 3,
 				"Partial": true
 			},
-			"Bake a ~|unfinished veg batta|~": {
+			"Bake an ~|unfinished veg batta|~": {
 				"Items": ["Half made veg batta*"],
 				"Objects": ["Cooking range[+]"],
 				"Level": 28,
@@ -17913,7 +17921,7 @@
 				"Priority": 7,
 				"Partial": true
 			},
-			"Bake a ~|unfinished cheese and tom batta|~": {
+			"Bake an ~|unfinished cheese and tom batta|~": {
 				"Items": ["Half made cheese and tom batta*"],
 				"Objects": ["Cooking range[+]"],
 				"Level": 29,
@@ -18030,7 +18038,7 @@
 				"Priority": 11,
 				"Partial": true
 			},
-			"Bake a ~|unfinished worm bowl|~": {
+			"Bake an ~|unfinished worm bowl|~": {
 				"Items": ["Half made worm bowl*"],
 				"Objects": ["Cooking range[+]"],
 				"Level": 30,
@@ -18311,7 +18319,7 @@
 				"Priority": 8,
 				"Partial": true
 			},
-			"Bake a ~|unfinished veg bowl|~": {
+			"Bake an ~|unfinished veg bowl|~": {
 				"Items": ["Half made veg bowl*"],
 				"Objects": ["Cooking range[+]"],
 				"Level": 35,
@@ -18489,7 +18497,7 @@
 				"Priority": 2,
 				"Partial": true
 			},
-			"Bake a ~|unfinished choc bowl|~": {
+			"Bake an ~|unfinished choc bowl|~": {
 				"Items": ["Half made choc bowl*"],
 				"Objects": ["Cooking range[+]"],
 				"Level": 42,
@@ -18859,7 +18867,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Make a ~|uncooked curry|~": {
+			"Make an ~|uncooked curry|~": {
 				"Category": ["Token"],
 				"Items": ["Uncooked stew*", "CurryLeaf[+]*"],
 				"Level": 60,
@@ -19992,7 +20000,7 @@
 				"Not F2P": true,
 				"Partial": true
 			},
-			"Assemble a ~|Inquisitor staff|~": {
+			"Assemble an ~|Inquisitor staff|~": {
 				"Items": ["Praetorian staff*", "Inquisitor's staff ornament*", "Inquisitor's staff rod*", "Inquisitor's staff censer*"],
 				"Level": 1,
 				"Output": "Inquisitor staff",
@@ -24693,7 +24701,7 @@
 				"Not F2P": true,
 				"Partial": true
 			},
-			"Blow a ~|empty light orb|~": {
+			"Blow an ~|empty light orb|~": {
 				"Items": ["Molten glass*", "Glassblowing pipe"],
 				"Level": 87,
 				"Output": "Empty light orb",
@@ -25583,7 +25591,7 @@
 				"Primary": true,
 				"Priority": 4
 			},
-			"Design, draft and craft a ~|apex hide body|~": {
+			"Design, draft and craft an ~|apex hide body|~": {
 				"Items": ["Apex leather*", "Apex sinew*", "Steel studs*", "Steel bar*", "Thread*", "Needle"],
 				"Level": 100,
 				"Objects": ["Pattern table", "Drafting table", "Tailor's dummy"],
@@ -25665,7 +25673,7 @@
 				"Priority": 3,
 				"Partial": true
 			},
-			"Complete a ~|exquisite mining urn|~": {
+			"Complete an ~|exquisite mining urn|~": {
 				"Items": ["Exquisite mining urn (no rune)*", "Earth rune*"],
 				"Level": 102,
 				"Skills": {
@@ -25701,7 +25709,7 @@
 				"Priority": 3,
 				"Partial": true
 			},
-			"Complete a ~|exquisite cooking urn|~": {
+			"Complete an ~|exquisite cooking urn|~": {
 				"Items": ["Exquisite cooking urn (no rune)*", "Fire rune*"],
 				"Level": 102,
 				"Skills": {
@@ -25746,7 +25754,7 @@
 				"Priority": 4,
 				"Partial": true
 			},
-			"Complete a ~|exquisite fishing urn|~": {
+			"Complete an ~|exquisite fishing urn|~": {
 				"Items": ["Exquisite fishing urn (no rune)*", "Water rune*"],
 				"Level": 104,
 				"Skills": {
@@ -25791,7 +25799,7 @@
 				"Priority": 4,
 				"Partial": true
 			},
-			"Complete a ~|exquisite smithing urn|~": {
+			"Complete an ~|exquisite smithing urn|~": {
 				"Items": ["Exquisite smithing urn (no rune)*", "Fire rune*"],
 				"Level": 105,
 				"Skills": {
@@ -25852,7 +25860,7 @@
 				"Priority": 102,
 				"Partial": true
 			},
-			"Complete a ~|exquisite woodcutting urn|~": {
+			"Complete an ~|exquisite woodcutting urn|~": {
 				"Items": ["Exquisite woodcutting urn (no rune)*", "Earth rune*"],
 				"Level": 106,
 				"Skills": {
@@ -25888,7 +25896,7 @@
 				"Priority": 3,
 				"Partial": true
 			},
-			"Complete a ~|exquisite runecrafting urn|~": {
+			"Complete an ~|exquisite runecrafting urn|~": {
 				"Items": ["Exquisite runecrafting urn (no rune)*", "Pure essence*"],
 				"Level": 107,
 				"Skills": {
@@ -25941,7 +25949,7 @@
 				"Priority": 5,
 				"Partial": true
 			},
-			"Complete a ~|exquisite divination urn|~": {
+			"Complete an ~|exquisite divination urn|~": {
 				"Items": ["Exquisite divination urn (no rune)*", "Mind rune*"],
 				"Level": 108,
 				"Skills": {
@@ -25986,7 +25994,7 @@
 				"Priority": 4,
 				"Partial": true
 			},
-			"Complete a ~|exquisite hunter urn|~": {
+			"Complete an ~|exquisite hunter urn|~": {
 				"Items": ["Exquisite hunter urn (no rune)*", "Mud rune*"],
 				"Level": 109,
 				"Skills": {
@@ -26138,7 +26146,7 @@
 				"Priority": 13,
 				"Partial": true
 			},
-			"Complete a ~|exquisite farming urn|~": {
+			"Complete an ~|exquisite farming urn|~": {
 				"Items": ["Exquisite farming urn (no rune)*", "Nature rune*"],
 				"Level": 110,
 				"Skills": {
@@ -28105,7 +28113,7 @@
 				"NoBoost": true,
 				"Not F2P": true
 			},
-			"Wield a ~|arcane spirit shield|~": {
+			"Wield an ~|arcane spirit shield|~": {
 				"Items": ["Arcane spirit shield"],
 				"Level": 75,
 				"Skills": {
@@ -28129,7 +28137,7 @@
 				"NoBoost": true,
 				"Not F2P": true
 			},
-			"Wield a ~|elysian spirit shield|~": {
+			"Wield an ~|elysian spirit shield|~": {
 				"Items": ["Elysian spirit shield"],
 				"Level": 75,
 				"Skills": {
@@ -29356,7 +29364,7 @@
 			    "NoPet": true,
 			    "Priority": 1000
 			},
-			"Create a ~|attuned portent of restoration I|~": {
+			"Create an ~|attuned portent of restoration I|~": {
 				"Items": ["Pale energy*", "RestoI[+]*"],
 				"Level": 5,
 				"Output": "Attuned portent of restoration I",
@@ -29457,7 +29465,7 @@
 				"Primary": true,
 				"Priority": 4
 			},
-			"Create a ~|attuned portent of restoration II|~": {
+			"Create an ~|attuned portent of restoration II|~": {
 				"Items": ["Flickering energy*", "Trout*"],
 				"Level": 18,
 				"Output": "Attuned portent of restoration II",
@@ -29529,7 +29537,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|attuned portent of restoration III|~": {
+			"Create an ~|attuned portent of restoration III|~": {
 				"Items": ["Bright energy*", "Salmon*"],
 				"Level": 27,
 				"Output": "Attuned portent of restoration III",
@@ -29603,7 +29611,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|attuned portent of restoration IV|~": {
+			"Create an ~|attuned portent of restoration IV|~": {
 				"Items": ["Glowing energy*", "Tuna*"],
 				"Level": 37,
 				"Output": "Attuned portent of restoration IV",
@@ -29689,7 +29697,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|attuned portent of restoration V|~": {
+			"Create an ~|attuned portent of restoration V|~": {
 				"Items": ["Sparkling energy*", "Lobster*"],
 				"Level": 47,
 				"Output": "Attuned portent of restoration V",
@@ -29762,7 +29770,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|attuned portent of restoration VI|~": {
+			"Create an ~|attuned portent of restoration VI|~": {
 				"Items": ["Gleaming energy*", "Swordfish*"],
 				"Level": 57,
 				"Output": "Attuned portent of restoration VI",
@@ -29877,7 +29885,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|attuned portent of restoration VII|~": {
+			"Create an ~|attuned portent of restoration VII|~": {
 				"Items": ["Vibrant energy*", "Monkfish*"],
 				"Level": 67,
 				"Output": "Attuned portent of restoration VII",
@@ -30033,7 +30041,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|attuned portent of degradation I|~": {
+			"Create an ~|attuned portent of degradation I|~": {
 				"Items": ["Elder energy*", "Shark*"],
 				"Level": 77,
 				"Output": "Attuned portent of degradation I",
@@ -30050,7 +30058,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Create a ~|attuned portent of restoration VIII|~": {
+			"Create an ~|attuned portent of restoration VIII|~": {
 				"Items": ["Lustrous energy*", "Shark*"],
 				"Level": 77,
 				"Output": "Attuned portent of restoration VIII",
@@ -30286,7 +30294,7 @@
 				"Primary": true,
 				"Priority": 4
 			},
-			"Create a ~|attuned portent of degradation II|~": {
+			"Create an ~|attuned portent of degradation II|~": {
 				"Items": ["Elder energy*", "Cavefish*"],
 				"Level": 87,
 				"Output": "Attuned portent of degradation II",
@@ -30296,7 +30304,7 @@
 				},
 				"Priority": 1
 			},
-			"Create a ~|attuned portent of restoration IX|~": {
+			"Create an ~|attuned portent of restoration IX|~": {
 				"Items": ["Radiant energy*", "Cavefish*"],
 				"Level": 87,
 				"Output": "Attuned portent of restoration IX",
@@ -30623,7 +30631,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|attuned portent of degradation III|~": {
+			"Create an ~|attuned portent of degradation III|~": {
 				"Items": ["Elder energy*", "Rocktail*"],
 				"Level": 97,
 				"Output": "Attuned portent of degradation III",
@@ -30679,7 +30687,7 @@
 				"Priority": 1000,
 				"Not F2P": true
 			},
-			"Create a ~|attuned portent of restoration X|~": {
+			"Create an ~|attuned portent of restoration X|~": {
 				"Items": ["Incandescent energy*", "Rocktail*"],
 				"Level": 98,
 				"Output": "Attuned portent of restoration X",
@@ -32238,23 +32246,14 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Raise a ~|Rellekkan cream rabbit|~": {
+			"Raise a ~|rabbit (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Small animal pen"],
-				"Items": ["Rellekkan cream rabbit (unchecked)"],
+				"Items": ["VariantRabbit[+]"],
 				"Level": 17,
 				"Output": "RabbitOutput",
 				"Primary": false,
 				"Priority": 3
-			},
-			"Raise a ~|Piscatorian cottontail rabbit|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small animal pen"],
-				"Items": ["Piscatorian cottontail rabbit (unchecked)"],
-				"Level": 17,
-				"Output": "RabbitOutput",
-				"Primary": false,
-				"Priority": 4
 			},
 			"Harvest a ~|delicious honeycomb|~ from a beehive": {
 				"Category": ["Normal Farming"],
@@ -32265,32 +32264,14 @@
 				"Primary": true,
 				"Priority": 6
 			},
-			"Breed a ~|common brown rabbit|~": {
+			"Breed a ~|rabbit (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Breeding paddock"],
 				"Items": ["VariantRabbit[+]"],
 				"Level": 17,
-				"Output": "CommonBrownBreed",
-				"Primary": false,
-				"Priority": 16
-			},
-			"Breed a ~|Rellekkan cream rabbit|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Common brown rabbit (unchecked)", "Piscatorian cottontail rabbit (unchecked)"],
-				"Level": 17,
-				"Output": "RellekkanCreamBreed",
+				"Output": "Variant rabbit breeding+",
 				"Primary": false,
 				"Priority": 17
-			},
-			"Breed a ~|Piscatorian cottontail rabbit|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Common brown rabbit (unchecked)", "Rellekkan cream rabbit (unchecked)"],
-				"Level": 17,
-				"Output": "PiscatorianCottontailBreed",
-				"Primary": false,
-				"Priority": 18
 			},
 			"Muck out ~|mammal droppings|~ from a rabbit": {
 				"Category": ["Normal Farming"],
@@ -32474,86 +32455,23 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Raise a ~|common white hen|~": {
+			"Raise a ~|chicken (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Small animal pen"],
-				"Items": ["CommonWhiteHen[+]"],
+				"Items": ["AllChickens[+]"],
 				"Level": 28,
 				"Output": "HenOutput",
 				"Primary": false,
 				"Priority": 3
 			},
-			"Raise a ~|rooster|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small animal pen"],
-				"Items": ["Rooster[+]"],
-				"Level": 28,
-				"Output": "Feather",
-				"Primary": false,
-				"Priority": 4
-			},
-			"Raise a ~|bandosian bantam hen|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small animal pen"],
-				"Items": ["Bandosian bantam hen (unchecked)"],
-				"Level": 28,
-				"Output": "HenOutput",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Raise a ~|varrockian red hen|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small animal pen"],
-				"Items": ["Varrockian red hen (unchecked)"],
-				"Level": 28,
-				"Output": "HenOutput",
-				"Primary": false,
-				"Priority": 6
-			},
-			"Raise a ~|oomlie hen|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small animal pen"],
-				"Items": ["Oomlie hen (unchecked)"],
-				"Level": 28,
-				"Output": "HenOutput",
-				"Primary": false,
-				"Priority": 7
-			},
-			"Breed a ~|common white hen|~": {
+			"Breed a ~|chicken (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Breeding paddock"],
-				"Items": ["VariantChicken[+]"],
+				"Items": ["AllChickens[+]"],
 				"Level": 28,
-				"Output": "CommonWhiteBreed",
+				"Output": "Chicken breeding+",
 				"Primary": false,
 				"Priority": 8
-			},
-			"Breed a ~|bandosian bantam hen|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Rooster[+]", "CommonWhiteHen[+]"],
-				"Level": 28,
-				"Output": "BandosianBantanBreed",
-				"Primary": false,
-				"Priority": 9
-			},
-			"Breed a ~|varrockian red hen|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Rooster[+]", "CommonWhiteHen[+]"],
-				"Level": 28,
-				"Output": "VarrockianRedBreed",
-				"Primary": false,
-				"Priority": 10
-			},
-			"Breed a ~|oomlie hen|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Rooster[+]", "CommonWhiteHen[+]"],
-				"Level": 28,
-				"Output": "OomlieBreed",
-				"Primary": false,
-				"Priority": 11
 			},
 			"Muck out ~|bird droppings|~ from a chicken": {
 				"Category": ["Normal Farming"],
@@ -32614,13 +32532,6 @@
 				"Level": 30,
 				"Primary": true,
 				"Priority": 4
-			},
-			"Cultivate a ~|rose bush|~": {
-				"Objects": ["Rose bush"],
-				"Level": 30,
-				"Output": "CultivateHetBush",
-				"Primary": true,
-				"Priority": 5
 			},
 			"Harvest a ~|rose bush|~": {
 				"Objects": ["Rose bush"],
@@ -32708,7 +32619,7 @@
 			"Raise a ~|white sheep|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["WhiteSheep[+]"],
+				"Items": ["White ewe (unchecked)"],
 				"Level": 35,
 				"Output": "Wool",
 				"Primary": false,
@@ -32717,7 +32628,7 @@
 			"Raise a ~|black sheep|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["BlackSheep[+]"],
+				"Items": ["Black ewe (unchecked)"],
 				"Level": 35,
 				"Output": "Black wool",
 				"Primary": false,
@@ -32726,7 +32637,7 @@
 			"Raise a ~|fallfaced sheep|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["FallfacedSheep[+]"],
+				"Items": ["Fallfaced ewe (unchecked)"],
 				"Level": 35,
 				"Output": "Fallfaced wool",
 				"Primary": false,
@@ -32735,7 +32646,7 @@
 			"Raise a ~|springsheared sheep|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["SpringshearedSheep[+]"],
+				"Items": ["Springsheared ewe (unchecked)"],
 				"Level": 35,
 				"Output": "Springsheared wool",
 				"Primary": false,
@@ -32744,7 +32655,7 @@
 			"Raise a ~|summerdown sheep|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["SummerdownSheep[+]"],
+				"Items": ["Summerdown ewe (unchecked)"],
 				"Level": 35,
 				"Output": "Summerdown wool",
 				"Primary": false,
@@ -32753,18 +32664,18 @@
 			"Raise a ~|winterwold sheep|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["WinterwoldSheep[+]"],
+				"Items": ["Winterwold ewe (unchecked)"],
 				"Level": 35,
 				"Output": "Winterwold wool",
 				"Primary": false,
 				"Priority": 7
 			},
-			"Breed a ~|white sheep|~": {
+			"Breed a ~|sheep (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Breeding paddock"],
-				"Items": ["VariantEwe[+]", "VariantRam[+]"],
+				"Items": ["AllSheep[+]"],
 				"Level": 35,
-				"Output": "WhiteSheepBreed",
+				"Output": "Sheep breeding+",
 				"Primary": false,
 				"Priority": 8
 			},
@@ -32777,46 +32688,10 @@
 				"Primary": false,
 				"Priority": 9
 			},
-			"Breed a ~|fallfaced sheep|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["White ewe (unchecked)", "White ram (unchecked)"],
-				"Level": 35,
-				"Output": "FallfacedSheepBreed",
-				"Primary": false,
-				"Priority": 10
-			},
-			"Breed a ~|springsheared sheep|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["White ewe (unchecked)", "White ram (unchecked)"],
-				"Level": 35,
-				"Output": "SpringshearedSheepBreed",
-				"Primary": false,
-				"Priority": 11
-			},
-			"Breed a ~|summerdown sheep|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["White ewe (unchecked)", "White ram (unchecked)"],
-				"Level": 35,
-				"Output": "SummerdownSheepBreed",
-				"Primary": false,
-				"Priority": 12
-			},
-			"Breed a ~|winterwold sheep|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["White ewe (unchecked)", "White ram (unchecked)"],
-				"Level": 35,
-				"Output": "WinterwoldSheepBreed",
-				"Primary": false,
-				"Priority": 13
-			},
 			"Harvest ~|manure|~ from a sheep": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["ManureSheep[+]", "Bucket"],
+				"Items": ["AllSheep[+]", "Bucket"],
 				"Level": 35,
 				"Output": "Manure",
 				"Primary": false,
@@ -32825,7 +32700,7 @@
 			"Muck out ~|manure|~ from a sheep": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["ManureSheep[+]"],
+				"Items": ["AllSheep[+]"],
 				"Level": 35,
 				"Primary": false,
 				"Priority": 15
@@ -32833,7 +32708,7 @@
 			"Harvest ~|green manure|~ from a sheep": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["ManureSheep[+]", "Bucket"],
+				"Items": ["AllSheep[+]", "Bucket"],
 				"Level": 35,
 				"Output": "Green manure",
 				"Primary": false,
@@ -32950,77 +32825,23 @@
 				"Priority": 1,
 				"Not F2P": true
 			},
-			"Raise a ~|common green frog|~": {
+			"Raise a ~|frog (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Small dinosaur pen"],
-				"Items": ["Common green frog (unchecked)"],
+				"Items": ["AllFrogs[+]"],
 				"Level": 42,
 				"Output": "Poison slime",
 				"Primary": false,
 				"Priority": 5
 			},
-			"Raise a ~|phantasmal poison frog|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small dinosaur pen"],
-				"Items": ["Phantasmal poison frog (unchecked)"],
-				"Level": 42,
-				"Output": "Poison slime",
-				"Primary": false,
-				"Priority": 6
-			},
-			"Raise a ~|sky-blue poison frog|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small dinosaur pen"],
-				"Items": ["Sky-blue poison frog (unchecked)"],
-				"Level": 42,
-				"Output": "Poison slime",
-				"Primary": false,
-				"Priority": 7
-			},
-			"Raise a ~|golden poison frog|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small dinosaur pen"],
-				"Items": ["Golden poison frog (unchecked)"],
-				"Level": 42,
-				"Output": "Poison slime",
-				"Primary": false,
-				"Priority": 8
-			},
-			"Breed a ~|common green frog|~": {
+			"Breed a ~|frog (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantFrog[+]"],
+				"Items": ["AllFrogs[+]"],
 				"Level": 42,
-				"Output": "GreenFrogBreed",
+				"Output": "Frog breeding+",
 				"Primary": false,
 				"Priority": 9
-			},
-			"Breed a ~|phantasmal poison frog|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common green frog (unchecked)"],
-				"Level": 42,
-				"Output": "PhantasmalFrogBreed",
-				"Primary": false,
-				"Priority": 10
-			},
-			"Breed a ~|sky-blue poison frog|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common green frog (unchecked)"],
-				"Level": 42,
-				"Output": "SkyblueFrogBreed",
-				"Primary": false,
-				"Priority": 11
-			},
-			"Breed a ~|golden poison frog|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common green frog (unchecked)"],
-				"Level": 42,
-				"Output": "GoldenFrogBreed",
-				"Primary": false,
-				"Priority": 12
 			},
 			"Build a small dinosaur pen in your ~|Ranch out of Time|~": {
 				"Chunks": ["14659"],
@@ -33176,46 +32997,19 @@
 				"Primary": false,
 				"Priority": 5
 			},
-			"Breed a ~|Kandarin cow|~": {
+			"Breed a ~|cow (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Breeding paddock"],
-				"Items": ["VariantCow[+]"],
+				"Items": ["AllCows[+]"],
 				"Level": 49,
-				"Output": "KandarinCowBreed",
+				"Output": "Cow breeding+",
 				"Primary": false,
 				"Priority": 6
-			},
-			"Breed a ~|chocolate cow|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Kandarin cow (unchecked)"],
-				"Level": 49,
-				"Output": "ChocolateCowBreed",
-				"Primary": false,
-				"Priority": 7
-			},
-			"Breed a ~|strawberry cow|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Kandarin cow (unchecked)"],
-				"Level": 49,
-				"Output": "StrawberryCowBreed",
-				"Primary": false,
-				"Priority": 8
-			},
-			"Breed a ~|vanilla cow|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Kandarin cow (unchecked)"],
-				"Level": 49,
-				"Output": "VanillaCowBreed",
-				"Primary": false,
-				"Priority": 9
 			},
 			"Harvest ~|manure|~ from a cow": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large animal pen"],
-				"Items": ["ManureCow[+]", "Bucket"],
+				"Items": ["AllCows[+]", "Bucket"],
 				"Level": 49,
 				"Output": "Manure",
 				"Primary": false,
@@ -33224,7 +33018,7 @@
 			"Muck out ~|manure|~ from a cow": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large animal pen"],
-				"Items": ["ManureCow[+]"],
+				"Items": ["AllCows[+]"],
 				"Level": 49,
 				"Primary": false,
 				"Priority": 11
@@ -33232,7 +33026,7 @@
 			"Harvest ~|green manure|~ from a cow": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large animal pen"],
-				"Items": ["ManureCow[+]", "Bucket"],
+				"Items": ["AllCows[+]", "Bucket"],
 				"Level": 49,
 				"Output": "Green manure",
 				"Primary": false,
@@ -33262,13 +33056,6 @@
 				"Output": "Grimy avantoe",
 				"Primary": false,
 				"Priority": 1
-			},
-			"Cultivate an ~|iris bush|~": {
-				"Objects": ["Iris bush"],
-				"Level": 50,
-				"Output": "CultivateHetBush",
-				"Primary": true,
-				"Priority": 2
 			},
 			"Harvest an ~|iris bush|~": {
 				"Objects": ["Iris bush"],
@@ -33400,7 +33187,7 @@
 				"Primary": false,
 				"Priority": 4
 			},
-			"Raise a ~|azure chinchompa|~": {
+			"Raise an ~|azure chinchompa|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Small animal pen"],
 				"Items": ["Azure chinchompa (unchecked)"],
@@ -33607,113 +33394,23 @@
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|spirit spider|~": {
+			"Raise a ~|spider (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
-				"Items": ["SpiritSpider[+]"],
+				"Items": ["AllSpiders[+]"],
 				"Level": 64,
 				"Output": "SpiderOutput",
 				"Primary": false,
 				"Priority": 2
 			},
-			"Raise a ~|night spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Medium animal pen"],
-				"Items": ["Night spider (unchecked)"],
-				"Level": 64,
-				"Output": "SpiderOutput",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Raise a ~|corpse spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Medium animal pen"],
-				"Items": ["Corpse spider (unchecked)"],
-				"Level": 64,
-				"Output": "SeasonalSpiderOutput",
-				"Primary": false,
-				"Priority": 4
-			},
-			"Raise an ~|ice spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Medium animal pen"],
-				"Items": ["Ice spider (unchecked)"],
-				"Level": 64,
-				"Output": "SeasonalSpiderOutput",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Raise a ~|fever spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Medium animal pen"],
-				"Items": ["Fever spider (unchecked)"],
-				"Level": 64,
-				"Output": "SeasonalSpiderOutput",
-				"Primary": false,
-				"Priority": 6
-			},
-			"Raise a ~|giant spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Medium animal pen"],
-				"Items": ["Giant spider (unchecked)"],
-				"Level": 64,
-				"Output": "SeasonalSpiderOutput",
-				"Primary": false,
-				"Priority": 7
-			},
-			"Breed a ~|spirit spider|~": {
+			"Breed a ~|spider (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Breeding paddock"],
-				"Items": ["VariantSpider[+]"],
+				"Items": ["AllSpiders[+]"],
 				"Level": 64,
-				"Output": "SpiritSpiderBreed",
+				"Output": "Spider breeding+",
 				"Primary": false,
 				"Priority": 8
-			},
-			"Breed a ~|night spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["SpiritSpider[+]"],
-				"Level": 64,
-				"Output": "NightSpiderBreed",
-				"Primary": false,
-				"Priority": 9
-			},
-			"Breed a ~|corpse spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["SpiritSpider[+]"],
-				"Level": 64,
-				"Output": "CorpseSpiderBreed",
-				"Primary": false,
-				"Priority": 10
-			},
-			"Breed an ~|ice spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["SpiritSpider[+]"],
-				"Level": 64,
-				"Output": "IceSpiderBreed",
-				"Primary": false,
-				"Priority": 11
-			},
-			"Breed a ~|fever spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["SpiritSpider[+]"],
-				"Level": 64,
-				"Output": "FeverSpiderBreed",
-				"Primary": false,
-				"Priority": 12
-			},
-			"Breed a ~|giant spider|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["SpiritSpider[+]"],
-				"Level": 64,
-				"Output": "GiantSpiderBreed",
-				"Primary": false,
-				"Priority": 13
 			},
 			"Grow a ~|grimy argway|~": {
 				"Category": ["Normal Farming"],
@@ -33793,13 +33490,6 @@
 				"Primary": true,
 				"Priority": 3
 			},
-			"Cultivate a ~|hydrangea bush|~": {
-				"Objects": ["Hydrangea bush"],
-				"Level": 70,
-				"Output": "CultivateHetBush",
-				"Primary": true,
-				"Priority": 4
-			},
 			"Harvest a ~|hydrangea bush|~": {
 				"Objects": ["Hydrangea bush"],
 				"Level": 70,
@@ -33840,28 +33530,19 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Breed a ~|Fremennik yak|~": {
+			"Breed a ~|yak (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Breeding paddock"],
-				"Items": ["Spirit yak (unchecked)"],
+				"Items": ["AllYaks[+]"],
 				"Level": 71,
-				"Output": "YakBreed",
+				"Output": "Yak breeding+",
 				"Primary": false,
 				"Priority": 4
-			},
-			"Breed a ~|spirit yak|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["Fremennik yak (unchecked)"],
-				"Level": 71,
-				"Output": "SpiritYakBreed",
-				"Primary": false,
-				"Priority": 5
 			},
 			"Harvest ~|manure|~ from a yak": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large animal pen"],
-				"Items": ["ManureYak[+]", "Bucket"],
+				"Items": ["AllYaks[+]", "Bucket"],
 				"Level": 71,
 				"Output": "Manure",
 				"Primary": false,
@@ -33870,7 +33551,7 @@
 			"Muck out ~|manure|~ from a yak": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large animal pen"],
-				"Items": ["ManureYak[+]"],
+				"Items": ["AllYaks[+]"],
 				"Level": 71,
 				"Primary": false,
 				"Priority": 7
@@ -33878,7 +33559,7 @@
 			"Harvest ~|green manure|~ from a yak": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large animal pen"],
-				"Items": ["ManureYak[+]", "Bucket"],
+				"Items": ["AllYaks[+]", "Bucket"],
 				"Level": 71,
 				"Output": "Green manure",
 				"Primary": false,
@@ -34085,95 +33766,14 @@
 				"Primary": false,
 				"Priority": 11
 			},
-			"Breed a ~|common jadinko|~": {
+			"Breed a ~|jadinko (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantJadinko[+]"],
+				"Items": ["AllJadinkos[+]"],
 				"Level": 76,
-				"Output": "CommonJadinkoBreed",
+				"Output": "Jadinko breeding+",
 				"Primary": false,
 				"Priority": 12
-			},
-			"Breed an ~|amphibious jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "AmphibiousJadinkoBreed",
-				"Primary": false,
-				"Priority": 13
-			},
-			"Breed an ~|aquatic jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "AquaticJadinkoBreed",
-				"Primary": false,
-				"Priority": 14
-			},
-			"Breed a ~|camouflaged jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "CamouflagedJadinkoBreed",
-				"Primary": false,
-				"Priority": 15
-			},
-			"Breed a ~|cannibal jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "CannibalJadinkoBreed",
-				"Primary": false,
-				"Priority": 16
-			},
-			"Breed a ~|carrion jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "CarrionJadinkoBreed",
-				"Primary": false,
-				"Priority": 17
-			},
-			"Breed a ~|diseased jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "DiseasedJadinkoBreed",
-				"Primary": false,
-				"Priority": 18
-			},
-			"Breed a ~|draconic jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "DraconicJadinkoBreed",
-				"Primary": false,
-				"Priority": 19
-			},
-			"Breed an ~|igneous jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "IgneousJadinkoBreed",
-				"Primary": false,
-				"Priority": 20
-			},
-			"Breed a ~|shadow jadinko|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Common jadinko (unchecked)"],
-				"Level": 76,
-				"Output": "ShadowJadinkoBreed",
-				"Primary": false,
-				"Priority": 21
 			},
 			"Grow a ~|grimy shengo|~": {
 				"Category": ["Normal Farming"],
@@ -34294,7 +33894,7 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Raise a ~|arcspore zygomite|~": {
+			"Raise an ~|arcspore zygomite|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Medium animal pen"],
 				"Items": ["Arcspore zygomite (unchecked)"],
@@ -34303,32 +33903,14 @@
 				"Primary": false,
 				"Priority": 4
 			},
-			"Breed a ~|zanarian zygomite|~": {
+			"Breed a ~|zygomite (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Breeding paddock"],
-				"Items": ["ZanarianZygoParents[+]"],
+				"Items": ["AllZygomites[+]"],
 				"Level": 81,
-				"Output": "ZanarianZygoBreed",
+				"Output": "Zygomite breeding+",
 				"Primary": false,
 				"Priority": 5
-			},
-			"Breed a ~|daemoncap zygomite|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["DaemonZygoParents[+]"],
-				"Level": 81,
-				"Output": "DaemonZygoBreed",
-				"Primary": false,
-				"Priority": 6
-			},
-			"Breed a ~|arcspore zygomite|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Breeding paddock"],
-				"Items": ["ArcZygoParents[+]"],
-				"Level": 81,
-				"Output": "ArcZygoBreed",
-				"Primary": false,
-				"Priority": 7
 			},
 			"Grow a ~|lampenflora|~": {
 				"Items": ["Lampenflora seed*", "Seed dibber"],
@@ -34737,13 +34319,6 @@
 				"Primary": true,
 				"Priority": 7
 			},
-			"Cultivate a ~|hollyhock bush|~": {
-				"Objects": ["Hollyhock bush"],
-				"Level": 90,
-				"Output": "CultivateHetBush",
-				"Primary": true,
-				"Priority": 8
-			},
 			"Harvest a ~|hollyhock bush|~": {
 				"Objects": ["Hollyhock bush"],
 				"Level": 90,
@@ -34979,32 +34554,14 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Breed a ~|feral dinosaur|~": {
+			"Breed a ~|varanusaur (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantVaranusaur[+]"],
+				"Items": ["AllVaranusaurs[+]"],
 				"Level": 97,
-				"Output": "FeralDinosaurBreed",
+				"Output": "Varanusaur breeding+",
 				"Primary": false,
 				"Priority": 4
-			},
-			"Breed a ~|venomous dinosaur|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Feral dinosaur (unchecked)"],
-				"Level": 97,
-				"Output": "VenomousDinosaurBreed",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Breed a ~|ripper dinosaur|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantVaranusaur[+]"],
-				"Level": 97,
-				"Output": "RipperDinosaurBreed",
-				"Primary": false,
-				"Priority": 6
 			},
 			"Feed a ~|starved ancient effigy|~ with farming": {
 				"Items": ["Starved ancient effigy (farming/fishing)"],
@@ -35053,59 +34610,23 @@
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise an ~|arcane apoterrasaur|~": {
+			"Raise an ~|arcane apoterrasaur (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Arcane apoterrasaur (unchecked)"],
+				"Items": ["AllArcaneApoterrasaurs[+]"],
 				"Level": 98,
 				"Output": "Beak snot",
 				"Primary": false,
 				"Priority": 2
 			},
-			"Raise an ~|arcane apoterrasaur natura|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Arcane apoterrasaur natura (unchecked)"],
-				"Level": 98,
-				"Output": "Beak snot",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Raise an ~|arcane apoterrasaur iratum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Arcane apoterrasaur iratum (unchecked)"],
-				"Level": 98,
-				"Output": "Beak snot",
-				"Primary": false,
-				"Priority": 4
-			},
-			"Breed an ~|arcane apoterrasaur|~": {
+			"Breed an ~|arcane apoterrasaur (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantApoterrasaur[+]"],
+				"Items": ["AllArcaneApoterrasaurs[+]"],
 				"Level": 98,
-				"Output": "ArcaneApoterrasaurBreed",
+				"Output": "Arcane apoterrasaur breeding+",
 				"Primary": false,
 				"Priority": 5
-			},
-			"Breed an ~|arcane apoterrasaur natura|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Arcane apoterrasaur (unchecked)"],
-				"Level": 98,
-				"Output": "ApoterrasaurNaturaBreed",
-				"Primary": false,
-				"Priority": 6
-			},
-			"Breed an ~|arcane apoterrasaur iratum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Arcane apoterrasaur (unchecked)"],
-				"Level": 98,
-				"Output": "ApoterrasaurIratumBreed",
-				"Primary": false,
-				"Priority": 7
 			},
 			"Grow an ~|avocado bush|~": {
 				"Category": ["Normal Farming"],
@@ -35125,59 +34646,23 @@
 				"NoBoost": true,
 				"Priority": 3
 			},
-			"Raise a ~|brutish dinosaur|~": {
+			"Raise a ~|brutish dinosaur (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Brutish dinosaur (unchecked)"],
+				"Items": ["AllBrutishDinosaurs[+]"],
 				"Level": 100,
 				"Output": "Spark chitin",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|beach dinosaur|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Beach dinosaur (unchecked)"],
-				"Level": 100,
-				"Output": "Spark chitin",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise a ~|forest dinosaur|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Forest dinosaur (unchecked)"],
-				"Level": 100,
-				"Output": "Spark chitin",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Breed a ~|brutish dinosaur|~": {
+			"Breed a ~|brutish dinosaur (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantBrutishDino[+]"],
+				"Items": ["AllBrutishDinosaurs[+]"],
 				"Level": 100,
-				"Output": "BrutishDinoBreed",
+				"Output": "Brutish dinosaur breeding+",
 				"Primary": false,
 				"Priority": 4
-			},
-			"Breed a ~|beach dinosaur|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Brutish dinosaur (unchecked)"],
-				"Level": 100,
-				"Output": "BeachDinoBreed",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Breed a ~|forest dinosaur|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Brutish dinosaur (unchecked)"],
-				"Level": 100,
-				"Output": "ForestDinoBreed",
-				"Primary": false,
-				"Priority": 6
 			},
 			"Grow a ~|starbloom flower|~": {
 				"Category": ["Normal Farming"],
@@ -35213,77 +34698,23 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Raise a ~|green salamander|~": {
+			"Raise a ~|salamander (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Small dinosaur pen"],
-				"Items": ["Green salamander (unchecked)"],
+				"Items": ["AllSalamanders[+]"],
 				"Level": 102,
 				"Output": "Swamp tar",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise an ~|orange salamander|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small dinosaur pen"],
-				"Items": ["Orange salamander (unchecked)"],
-				"Level": 102,
-				"Output": "Swamp tar",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise a ~|red salamander|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small dinosaur pen"],
-				"Items": ["Red salamander (unchecked)"],
-				"Level": 102,
-				"Output": "Swamp tar",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Raise a ~|black salamander|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Small dinosaur pen"],
-				"Items": ["Black salamander (unchecked)"],
-				"Level": 102,
-				"Output": "Swamp tar",
-				"Primary": false,
-				"Priority": 4
-			},
-			"Breed a ~|green salamander|~": {
+			"Breed a ~|salamander (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantSalamander[+]"],
+				"Items": ["AllSalamanders[+]"],
 				"Level": 102,
-				"Output": "GreenSalamanderBreed",
+				"Output": "Salamander breeding+",
 				"Primary": false,
 				"Priority": 5
-			},
-			"Breed an ~|orange salamander|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Green salamander (unchecked)"],
-				"Level": 102,
-				"Output": "OrangeSalamanderBreed",
-				"Primary": false,
-				"Priority": 6
-			},
-			"Breed a ~|red salamander|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Green salamander (unchecked)"],
-				"Level": 102,
-				"Output": "RedSalamanderBreed",
-				"Primary": false,
-				"Priority": 7
-			},
-			"Breed a ~|black salamander|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Green salamander (unchecked)"],
-				"Level": 102,
-				"Output": "BlackSalamanderBreed",
-				"Primary": false,
-				"Priority": 8
 			},
 			"Grow a ~|stinkshroom|~": {
 				"Category": ["Normal Farming"],
@@ -35310,59 +34741,23 @@
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|scimitops|~": {
+			"Raise a ~|scimitops (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Scimitops (unchecked)"],
+				"Items": ["AllScimitops[+]"],
 				"Level": 104,
 				"Output": "Spark chitin",
 				"Primary": false,
 				"Priority": 2
 			},
-			"Raise a ~|scimitops palus|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Scimitops palus (unchecked)"],
-				"Level": 104,
-				"Output": "Spark chitin",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Raise a ~|scimitops blavum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Scimitops blavum (unchecked)"],
-				"Level": 104,
-				"Output": "Spark chitin",
-				"Primary": false,
-				"Priority": 4
-			},
-			"Breed a ~|scimitops|~": {
+			"Breed a ~|scimitops (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantScimitops[+]"],
+				"Items": ["AllScimitops[+]"],
 				"Level": 104,
-				"Output": "ScimitopsBreed",
+				"Output": "Scimitops breeding+",
 				"Primary": false,
 				"Priority": 5
-			},
-			"Breed a ~|scimitops palus|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Scimitops (unchecked)"],
-				"Level": 104,
-				"Output": "ScimitopsPalusBreed",
-				"Primary": false,
-				"Priority": 6
-			},
-			"Breed a ~|scimitops blavum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Scimitops (unchecked)"],
-				"Level": 104,
-				"Output": "ScimitopsBlavumBreed",
-				"Primary": false,
-				"Priority": 7
 			},
 			"Grow a ~|mango bush|~": {
 				"Category": ["Normal Farming"],
@@ -35373,59 +34768,23 @@
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|bagrada rex|~": {
+			"Raise a ~|bagrada rex (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Bagrada rex (unchecked)"],
+				"Items": ["AllBagradaRex[+]"],
 				"Level": 106,
 				"Output": "Bottled dinosaur roar",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|bagrada nemus|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Bagrada nemus (unchecked)"],
-				"Level": 106,
-				"Output": "Bottled dinosaur roar",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise a ~|bagrada purpura|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Bagrada purpura (unchecked)"],
-				"Level": 106,
-				"Output": "Bottled dinosaur roar",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Breed a ~|bagrada rex|~": {
+			"Breed a ~|bagrada rex (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantBagrada[+]"],
+				"Items": ["AllBagradaRex[+]"],
 				"Level": 106,
-				"Output": "BagradaRexBreed",
+				"Output": "Bagrada rex breeding+",
 				"Primary": false,
 				"Priority": 4
-			},
-			"Breed a ~|bagrada nemus|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Bagrada rex (unchecked)"],
-				"Level": 106,
-				"Output": "BagradaNemusBreed",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Breed a ~|bagrada purpura|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Bagrada rex (unchecked)"],
-				"Level": 106,
-				"Output": "BagradaPurpuraBreed",
-				"Primary": false,
-				"Priority": 6
 			},
 			"Plant a ~|guarana seedling|~": {
 				"Category": ["Normal Farming"],
@@ -35452,59 +34811,23 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Raise a ~|spicati apoterrasaur|~": {
+			"Raise a ~|spicati apoterrasaur (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Spicati apoterrasaur (unchecked)"],
+				"Items": ["AllSpicatiApoterrasaurs[+]"],
 				"Level": 108,
 				"Output": "Beak snot",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|spicati apoterrasaur tilia|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Spicati apoterrasaur tilia (unchecked)"],
-				"Level": 108,
-				"Output": "Beak snot",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise a ~|spicati apoterrasaur purpura|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Spicati apoterrasaur purpura (unchecked)"],
-				"Level": 108,
-				"Output": "Beak snot",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Breed a ~|spicati apoterrasaur|~": {
+			"Breed a ~|spicati apoterrasaur|~ (player-owned farm)": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantSpicatiApoterrasaur[+]"],
+				"Items": ["AllSpicatiApoterrasaurs[+]"],
 				"Level": 108,
-				"Output": "SpicatiApoterrasaurBreed",
+				"Output": "Spicati apoterrasaur breeding+",
 				"Primary": false,
 				"Priority": 4
-			},
-			"Breed a ~|spicati apoterrasaur tilia|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Spicati apoterrasaur (unchecked)"],
-				"Level": 108,
-				"Output": "ApoterrasaurTiliaBreed",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Breed a ~|spicati apoterrasaur purpura|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Spicati apoterrasaur (unchecked)"],
-				"Level": 108,
-				"Output": "ApoterrasaurPurpuraBreed",
-				"Primary": false,
-				"Priority": 6
 			},
 			"Grow a ~|tombshroom|~": {
 				"Category": ["Normal Farming"],
@@ -35515,59 +34838,23 @@
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise an ~|asciatops|~": {
+			"Raise an ~|asciatops (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Asciatops (unchecked)"],
+				"Items": ["AllAsciatops[+]"],
 				"Level": 110,
 				"Output": "Spark chitin",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise an ~|asciatops acta|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Asciatops acta (unchecked)"],
-				"Level": 110,
-				"Output": "Spark chitin",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise an ~|asciatops aurum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Asciatops aurum (unchecked)"],
-				"Level": 110,
-				"Output": "Spark chitin",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Breed an ~|asciatops|~": {
+			"Breed an ~|asciatops (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantAsciatops[+]"],
+				"Items": ["AllAsciatops[+]"],
 				"Level": 110,
-				"Output": "AsciatopsBreed",
+				"Output": "Asciatops breeding+",
 				"Primary": false,
 				"Priority": 4
-			},
-			"Breed an ~|asciatops acta|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Asciatops (unchecked)"],
-				"Level": 110,
-				"Output": "AsciatopsActaBreed",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Breed an ~|asciatops aurum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Asciatops (unchecked)"],
-				"Level": 110,
-				"Output": "AsciatopsAurumBreed",
-				"Primary": false,
-				"Priority": 6
 			},
 			"Grow a ~|lychee bush|~": {
 				"Category": ["Normal Farming"],
@@ -35578,39 +34865,21 @@
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|corbicula rex|~": {
+			"Raise a ~|corbicula rex (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Corbicula rex (unchecked)"],
+				"Items": ["AllCorbiculaRex[+]"],
 				"Level": 112,
 				"Output": "Bottled dinosaur roar",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|corbicula gelum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Corbicula gelum (unchecked)"],
-				"Level": 112,
-				"Output": "Bottled dinosaur roar",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise a ~|corbicula malum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Corbicula malum (unchecked)"],
-				"Level": 112,
-				"Output": "Bottled dinosaur roar",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Breed a ~|corbicula rex|~": {
+			"Breed a ~|corbicula rex (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantCorbicula[+]"],
+				"Items": ["AllCorbiculaRex[+]"],
 				"Level": 112,
-				"Output": "CorbiculaRexBreed",
+				"Output": "Corbicula rex breeding+",
 				"Primary": false,
 				"Priority": 4
 			},
@@ -35657,59 +34926,23 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Raise an ~|oculi apoterrasaur|~": {
+			"Raise an ~|oculi apoterrasaur (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Oculi apoterrasaur (unchecked)"],
+				"Items": ["AllOculiApoterrasaur[+]"],
 				"Level": 115,
 				"Output": "Beak snot",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise an ~|oculi apoterrasaur oceanum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Oculi apoterrasaur oceanum (unchecked)"],
-				"Level": 115,
-				"Output": "Beak snot",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise an ~|oculi apoterrasaur glacies|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Oculi apoterrasaur glacies (unchecked)"],
-				"Level": 115,
-				"Output": "Beak snot",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Breed an ~|oculi apoterrasaur|~": {
+			"Breed an ~|oculi apoterrasaur (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantOculiApoterrasaur[+]"],
+				"Items": ["AllOculiApoterrasaur[+]"],
 				"Level": 115,
-				"Output": "OculiApoterrasaurBreed",
+				"Output": "Oculi apoterrasaur breeding+",
 				"Primary": false,
 				"Priority": 4
-			},
-			"Breed an ~|oculi apoterrasaur oceanum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Oculi apoterrasaur (unchecked)"],
-				"Level": 115,
-				"Output": "ApoterrasaurOceanumBreed",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Breed an ~|oculi apoterrasaur glacies|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Oculi apoterrasaur (unchecked)"],
-				"Level": 115,
-				"Output": "ApoterrasaurGlaciesBreed",
-				"Primary": false,
-				"Priority": 6
 			},
 			"Grow a ~|golden dragonfruit cactus|~": {
 				"Category": ["Normal Farming"],
@@ -35720,113 +34953,41 @@
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|malletops|~": {
+			"Raise a ~|malletops (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Malletops (unchecked)"],
+				"Items": ["AllMalletops[+]"],
 				"Level": 117,
 				"Output": "Spark chitin",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|malletops palus|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Malletops palus (unchecked)"],
-				"Level": 117,
-				"Output": "Spark chitin",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise a ~|malletops purpura|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Malletops purpura (unchecked)"],
-				"Level": 117,
-				"Output": "Spark chitin",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Breed a ~|malletops|~": {
+			"Breed a ~|malletops (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantMalletops[+]"],
+				"Items": ["AllMalletops[+]"],
 				"Level": 117,
-				"Output": "MalletopsBreed",
+				"Output": "Malletops breeding+",
 				"Primary": false,
 				"Priority": 4
 			},
-			"Breed a ~|malletops palus|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Malletops (unchecked)"],
-				"Level": 117,
-				"Output": "MalletopsPalusBreed",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Breed a ~|malletops purpura|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Malletops (unchecked)"],
-				"Level": 117,
-				"Output": "MalletopsPurpuraBreed",
-				"Primary": false,
-				"Priority": 6
-			},
-			"Raise a ~|pavosaurus rex|~": {
+			"Raise a ~|pavosaurus rex (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Large dinosaur pen"],
-				"Items": ["Pavosaurus rex (unchecked)"],
-				"Level": 112,
+				"Items": ["AllPavosaurusRex[+]"],
+				"Level": 118,
 				"Output": "Bottled dinosaur roar",
 				"Primary": false,
 				"Priority": 1
 			},
-			"Raise a ~|pavosaurus nemus|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Pavosaurus nemus (unchecked)"],
-				"Level": 118,
-				"Output": "Bottled dinosaur roar",
-				"Primary": false,
-				"Priority": 2
-			},
-			"Raise a ~|pavosaurus desertum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Large dinosaur pen"],
-				"Items": ["Pavosaurus desertum (unchecked)"],
-				"Level": 118,
-				"Output": "Bottled dinosaur roar",
-				"Primary": false,
-				"Priority": 3
-			},
-			"Breed a ~|pavosaurus rex|~": {
+			"Breed a ~|pavosaurus rex (player-owned farm)|~": {
 				"Category": ["Normal Farming"],
 				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["VariantPavosaurus[+]"],
+				"Items": ["AllPavosaurusRex[+]"],
 				"Level": 118,
-				"Output": "PavosaurusRexBreed",
+				"Output": "Pavosaurus rex breeding+",
 				"Primary": false,
 				"Priority": 4
-			},
-			"Breed a ~|pavosaurus nemus|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Pavosaurus rex (unchecked)"],
-				"Level": 118,
-				"Output": "PavosaurusNemusBreed",
-				"Primary": false,
-				"Priority": 5
-			},
-			"Breed a ~|pavosaurus desertum|~": {
-				"Category": ["Normal Farming"],
-				"Objects": ["Dinosaur breeding pen"],
-				"Items": ["Pavosaurus rex (unchecked)"],
-				"Level": 118,
-				"Output": "PavosaurusDesertumBreed",
-				"Primary": false,
-				"Priority": 6
 			},
 			"Grow a ~|money tree|~": {
 				"Category": ["Normal Farming"],
@@ -35858,7 +35019,8 @@
 				"Priority": 1
 			},
 			"Add ~|normal logs|~ to a bonfire": {
-				"Items": ["Logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Logs*"],
 				"Level": 1,
 				"Primary": true,
 				"Priority": 2
@@ -35872,7 +35034,8 @@
 				"Priority": 3
 			},
 			"Add ~|achey tree logs|~ to a bonfire": {
-				"Items": ["Achey tree logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Achey tree logs*"],
 				"Level": 1,
 				"Primary": true,
 				"Priority": 4
@@ -36094,7 +35257,8 @@
 				"Priority": 1
 			},
 			"Add ~|oak logs|~ to a bonfire": {
-				"Items": ["Oak logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Oak logs*"],
 				"Level": 15,
 				"Primary": true,
 				"Priority": 2
@@ -36280,7 +35444,8 @@
 				"Priority": 1
 			},
 			"Add ~|willow logs|~ to a bonfire": {
-				"Items": ["Willow logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Willow logs*"],
 				"Level": 30,
 				"Primary": true,
 				"Priority": 2
@@ -36319,7 +35484,7 @@
 				"Primary": true,
 				"Priority": 6
 			},
-			"Burn away boils in the ~|abyss|~": {
+			"Burn down a ~|boil (The Abyss)|~": {
 				"Chunks": ["The Abyss"],
 				"Items": ["Tinderbox"],
 				"Level": 30,
@@ -36350,7 +35515,8 @@
 				"Priority": 1
 			},
 			"Add ~|teak logs|~ to a bonfire": {
-				"Items": ["Teak logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Teak logs*"],
 				"Level": 35,
 				"Primary": true,
 				"Priority": 2
@@ -36546,7 +35712,8 @@
 				"Priority": 1
 			},
 			"Add ~|arctic pine logs|~ to a bonfire": {
-				"Items": ["Arctic pine logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Arctic pine logs*"],
 				"Level": 42,
 				"Primary": true,
 				"Priority": 2
@@ -36580,7 +35747,8 @@
 				"Priority": 1
 			},
 			"Add ~|maple logs|~ to a bonfire": {
-				"Items": ["Maple logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Maple logs*"],
 				"Level": 45,
 				"Primary": true,
 				"Priority": 2
@@ -36679,7 +35847,8 @@
 				"Priority": 6
 			},
 			"Add ~|acadia logs|~ to a bonfire": {
-				"Items": ["Acadia logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Acadia logs*"],
 				"Level": 47,
 				"Primary": true,
 				"Priority": 7
@@ -36750,7 +35919,8 @@
 				"Priority": 1
 			},
 			"Add ~|mahogany logs|~ to a bonfire": {
-				"Items": ["Mahogany logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Mahogany logs*"],
 				"Level": 50,
 				"Primary": true,
 				"Priority": 2
@@ -36984,7 +36154,8 @@
 				"Priority": 1
 			},
 			"Add ~|eucalyptus logs|~ to a bonfire": {
-				"Items": ["Eucalyptus logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Eucalyptus logs*"],
 				"Level": 58,
 				"Primary": true,
 				"Priority": 2
@@ -37015,7 +36186,8 @@
 				"Priority": 1
 			},
 			"Add ~|yew logs|~ to a bonfire": {
-				"Items": ["Yew logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Yew logs*"],
 				"Level": 60,
 				"Primary": true,
 				"Priority": 2
@@ -37386,7 +36558,8 @@
 				"Priority": 1
 			},
 			"Add ~|magic logs|~ to a bonfire": {
-				"Items": ["Magic logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Magic logs*"],
 				"Level": 75,
 				"Primary": true,
 				"Priority": 2
@@ -37434,7 +36607,8 @@
 				"Priority": 7
 			},
 			"Add ~|corrupted magic logs|~ to a bonfire": {
-				"Items": ["Corrupted magic logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Corrupted magic logs*"],
 				"Level": 75,
 				"Primary": true,
 				"Priority": 8
@@ -37448,7 +36622,8 @@
 				"Priority": 1
 			},
 			"Add ~|blisterwood logs|~ to a bonfire": {
-				"Items": ["Blisterwood logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Blisterwood logs*"],
 				"Level": 76,
 				"Primary": true,
 				"Priority": 2
@@ -37580,7 +36755,8 @@
 				"Priority": 1
 			},
 			"Add ~|cursed magic logs|~ to a bonfire": {
-				"Items": ["Cursed magic logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Cursed magic logs*"],
 				"Level": 82,
 				"Primary": true,
 				"Priority": 2
@@ -37664,7 +36840,8 @@
 				"Priority": 1
 			},
 			"Add ~|elder logs|~ to a bonfire": {
-				"Items": ["Elder logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Elder logs*"],
 				"Level": 90,
 				"Primary": true,
 				"Priority": 2
@@ -37769,7 +36946,8 @@
 				"Priority": 6
 			},
 			"Add ~|driftwood|~ to a bonfire": {
-				"Items": ["Driftwood*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Driftwood*"],
 				"Level": 92,
 				"Primary": true,
 				"Priority": 7
@@ -38001,7 +37179,8 @@
 				"Priority": 1
 			},
 			"Add ~|eternal magic logs|~ to a bonfire": {
-				"Items": ["Eternal magic logs*", "Tinderbox"],
+				"Objects": ["Bonfire[+]"],
+				"Items": ["Eternal magic logs*"],
 				"Level": 100,
 				"Primary": true,
 				"Priority": 2
@@ -38716,6 +37895,15 @@
 				"Primary": true,
 				"Priority": 1
 			},
+			"Catch ~|floating crystals|~": {
+				"Items": ["Small fishing net"],
+				"Level": 75,
+				"Objects": ["Floating crystals"],
+				"Primary": true,
+				"Output": "Crystal fragment",
+				"Priority": 2,
+				"Not F2P": true
+			},
 			"Catch a ~|raw shark|~": {
 				"Items": ["Harpoon[+]"],
 				"Level": 76,
@@ -39124,26 +38312,59 @@
 				"Primary": true,
 				"Priority": 5
 			},
-			"Train Fletching in ~|Daemonheim|~": {
-				"Category": ["Daemonheim training"],
-				"Chunks": ["Dungeons of Daemonheim"],
-				"Level": 1,
-				"Primary": true,
-				"Priority": 6
-			},
-			"Train Fletching in ~|New Varrock|~": {
-				"Chunks": ["New Varrock"],
-				"Level": 1,
-				"Primary": true,
-				"Priority": 1,
-				"Not F2P": true
-			},
 			"Fletch a ~|wood box|~": {
 				"Items": ["Logs*", "Knife"],
 				"Level": 1,
 				"Output": "Wood box",
 				"Primary": true,
-				"Priority": 7
+				"Priority": 6
+			},
+			"Train Fletching in ~|Daemonheim|~": {
+				"Category": ["Daemonheim training"],
+				"Chunks": ["Dungeons of Daemonheim"],
+				"Level": 1,
+				"Primary": true,
+				"Priority": 1000
+			},
+			"Train Fletching in ~|New Varrock|~": {
+				"Chunks": ["New Varrock"],
+				"Level": 1,
+				"Primary": true,
+				"Priority": 1001,
+				"Not F2P": true
+			},
+			"Fletch wooden spears while hunting an ~|arcane apoterrasaur|~": {
+				"NPCs": ["Arcane apoterrasaur"],
+				"Items": ["Raw shark*", "Hatchet[+]", "Knife"],
+				"Level": 1,
+				"SkillsNeeded": {
+					"Slayer": 75,
+					"Hunter": 55
+				},
+				"Primary": true,
+				"Priority": 1002
+			},
+			"Fletch wooden spears while hunting a ~|scimitops|~": {
+				"NPCs": ["Scimitops"],
+				"Items": ["Raw sailfish*", "Hatchet[+]", "Knife"],
+				"Level": 1,
+				"SkillsNeeded": {
+					"Slayer": 75,
+					"Hunter": 55
+				},
+				"Primary": true,
+				"Priority": 1003
+			},
+			"Fletch wooden spears while hunting a ~|bagrada rex|~": {
+				"NPCs": ["Bagrada rex"],
+				"Items": ["Raw manta ray*", "Hatchet[+]", "Knife"],
+				"Level": 1,
+				"SkillsNeeded": {
+					"Slayer": 75,
+					"Hunter": 55
+				},
+				"Primary": true,
+				"Priority": 1004
 			},
 			"Fletch a ~|wooden stock|~": {
 				"Items": ["Logs*", "Knife"],
@@ -39452,7 +38673,7 @@
 				"Priority": 6,
 				"Partial": true
 			},
-			"Fletch a ~|iron crossbow (unstrung)|~": {
+			"Fletch an ~|iron crossbow (unstrung)|~": {
 				"Items": ["Oak stock*", "Iron limbs*"],
 				"Level": 13,
 				"Output": "Iron crossbow (unstrung)",
@@ -39460,7 +38681,7 @@
 				"Priority": 3,
 				"Partial": true
 			},
-			"String a ~|iron crossbow|~": {
+			"String an ~|iron crossbow|~": {
 				"Items": ["Iron crossbow (unstrung)*", "Crossbow string*"],
 				"Level": 13,
 				"Output": "Iron cbows",
@@ -39817,7 +39038,7 @@
 				"Priority": 2,
 				"Partial": true
 			},
-			"Fletch a ~|adamant crossbow (unstrung)|~": {
+			"Fletch an ~|adamant crossbow (unstrung)|~": {
 				"Items": ["Mahogany stock*", "Adamant limbs*"],
 				"Level": 43,
 				"Output": "Adamant crossbow (unstrung)",
@@ -39825,7 +39046,7 @@
 				"Priority": 3,
 				"Partial": true
 			},
-			"String a ~|adamant crossbow|~": {
+			"String an ~|adamant crossbow|~": {
 				"Items": ["Adamant crossbow (unstrung)*", "Crossbow string*"],
 				"Level": 43,
 				"Output": "Adamant cbows",
@@ -40141,7 +39362,7 @@
 				"Priority": 1,
 				"Partial": true
 			},
-			"Fletch a ~|orikalkum crossbow (unstrung)|~": {
+			"Fletch an ~|orikalkum crossbow (unstrung)|~": {
 				"Items": ["Mahogany stock*", "Orikalkum limbs*"],
 				"Level": 63,
 				"Output": "Orikalkum crossbow (unstrung)",
@@ -40149,7 +39370,7 @@
 				"Priority": 2,
 				"Partial": true
 			},
-			"String a ~|orikalkum crossbow|~": {
+			"String an ~|orikalkum crossbow|~": {
 				"Items": ["Orikalkum crossbow (unstrung)*", "Crossbow string*"],
 				"Level": 63,
 				"Output": "Orikalkum cbows",
@@ -41519,14 +40740,14 @@
 				"Primary": true,
 				"Priority": 4
 			},
-			"String a ~|off-hand primal crossbow|~": {
+			"String an ~|off-hand primal crossbow|~": {
 				"Items": ["Primal crossbow (unstrung)*", "Crossbow string*"],
 				"Level": 103,
 				"Output": "Off-hand primal crossbow",
 				"Primary": true,
 				"Priority": 6
 			},
-			"Fletch a ~|off-hand primal crossbow Mk. 5|~": {
+			"Fletch an ~|off-hand primal crossbow Mk. 5|~": {
 				"Items": ["Off-hand primal crossbow*", "Eternal magic logs*"],
 				"Objects": ["Fletching workbench"],
 				"Level": 103,
@@ -42042,9 +41263,9 @@
 			},
 			"Extract poison while hunting an ~|arcane apoterrasaur|~": {
 				"NPCs": ["Arcane apoterrasaur"],
-				"Items": ["Raw shark*"],
+				"Items": ["Raw shark*", "Hatchet[+]", "Knife"],
 				"Level": 1,
-				"Requirements": {
+				"SkillsNeeded": {
 					"Slayer": 75,
 					"Hunter": 55
 				},
@@ -42053,9 +41274,9 @@
 			},
 			"Extract poison while hunting a ~|scimitops|~": {
 				"NPCs": ["Scimitops"],
-				"Items": ["Raw sailfish*"],
+				"Items": ["Raw sailfish*", "Hatchet[+]", "Knife"],
 				"Level": 1,
-				"Requirements": {
+				"SkillsNeeded": {
 					"Slayer": 75,
 					"Hunter": 55
 				},
@@ -42064,9 +41285,9 @@
 			},
 			"Extract poison while hunting a ~|bagrada rex|~": {
 				"NPCs": ["Bagrada rex"],
-				"Items": ["Raw manta ray*"],
+				"Items": ["Raw manta ray*", "Hatchet[+]", "Knife"],
 				"Level": 1,
-				"Requirements": {
+				"SkillsNeeded": {
 					"Slayer": 75,
 					"Hunter": 55
 				},
@@ -44626,7 +43847,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Mix a ~|elder overload salve|~ from an elder overload": {
+			"Mix an ~|elder overload salve|~ from an elder overload": {
 				"Chunks": ["8757"],
 				"Items": ["ElderOverloadPotion[+]*", "PrayerRenewalPotion[+]*", "PrayerPotion[+]*", "SuperAntipoisonPotion[+]*", "AntifirePotion[+]*", "SuperAntifirePotion[+]*"],
 				"Level": 107,
@@ -44637,7 +43858,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Mix a ~|elder overload salve|~ from a supreme overload salve": {
+			"Mix an ~|elder overload salve|~ from a supreme overload salve": {
 				"Chunks": ["8757"],
 				"Items": ["SupremeOverloadSalvePotion[+]*", "Primal extract*", "Clean fellstalk*"],
 				"Level": 107,
@@ -44994,7 +44215,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Catch a ~|orange soporith moth|~": {
+			"Catch an ~|orange soporith moth|~": {
 				"Category": ["DnD"],
 				"Items": ["Protea flower", "Moth jar"],
 				"NPCs": ["Orange soporith moth"],
@@ -45350,7 +44571,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Catch a ~|earth impling|~ without a jar": {
+			"Catch an ~|earth impling|~ without a jar": {
 				"Category": ["Extra implings"],
 				"Chunks": ["Impling spawns[+]"],
 				"Level": 36,
@@ -45516,7 +44737,7 @@
 				"Priority": 1000,
 				"NoPet": true
 			},
-			"Catch a ~|orange salamander|~": {
+			"Catch an ~|orange salamander|~": {
 				"Items": ["Small fishing net", "Rope"],
 				"NPCs": ["Orange salamander"],
 				"Level": 47,
@@ -45874,7 +45095,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Catch a ~|azure skillchompa|~": {
+			"Catch an ~|azure skillchompa|~": {
 				"Items": ["Box trap"],
 				"Monsters": ["Azure skillchompa"],
 				"Level": 68,
@@ -46111,7 +45332,7 @@
 				"Primary": true,
 				"Priority": 6
 			},
-			"Catch a ~|aquatic jadinko|~ in the Herblore Habitat": {
+			"Catch an ~|aquatic jadinko|~ in the Herblore Habitat": {
 				"Items": ["Marasamaw plant", "JujuHunterPotion[+]"],
 				"Chunks": ["11821-1"],
 				"Level": 76,
@@ -46190,7 +45411,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Catch a ~|amphibious jadinko|~ in the Herblore Habitat": {
+			"Catch an ~|amphibious jadinko|~ in the Herblore Habitat": {
 				"Items": ["Marasamaw plant"],
 				"Chunks": ["11821-1"],
 				"Level": 77,
@@ -46393,7 +45614,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Catch a ~|igneous jadinko|~ on Anachronia": {
+			"Catch an ~|igneous jadinko|~ on Anachronia": {
 				"Items": ["Marasamaw plant"],
 				"NPCs": ["Igneous jadinko (Anachronia)"],
 				"Level": 84,
@@ -46458,7 +45679,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Catch a ~|aquatic jadinko|~ on Anachronia": {
+			"Catch an ~|aquatic jadinko|~ on Anachronia": {
 				"Items": ["Marasamaw plant", "JujuHunterPotion[+]"],
 				"NPCs": ["Aquatic jadinko (Anachronia)"],
 				"Level": 86,
@@ -46490,7 +45711,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Catch a ~|amphibious jadinko|~ on Anachronia": {
+			"Catch an ~|amphibious jadinko|~ on Anachronia": {
 				"Items": ["Marasamaw plant"],
 				"NPCs": ["Amphibious jadinko (Anachronia)"],
 				"Level": 87,
@@ -47020,7 +46241,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Catch a ~|azurite moth|~ with a net": {
+			"Catch an ~|azurite moth|~ with a net": {
 				"Objects": ["Hollow tree (Hollow Hill)"],
 				"Items": ["Butterfly jar", "ButterflyNet[+]"],
 				"Level": 98,
@@ -47094,7 +46315,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Barehand catch a ~|azurite moth|~": {
+			"Barehand catch an ~|azurite moth|~": {
 				"Objects": ["Hollow tree (Hollow Hill)"],
 				"Level": 103,
 				"Skills": {
@@ -47779,7 +47000,7 @@
 				"Primary": true,
 				"Priority": 7
 			},
-			"Create a ~|auto-screener v1.080|~": {
+			"Create an ~|auto-screener v1.080|~": {
 				"Items": ["Auto-screener v1.080 blueprint", "Organic parts*", "Tensile parts*", "Crafted parts*", "Variable components*", "Precious components*", "Enhancing components*"],
 				"Objects": ["Inventor's workbench"],
 				"Level": 67,
@@ -49007,6 +48228,14 @@
 				"Output": "Uncut ruby",
 				"Priority": 4
 			},
+			"Mine a ~|rock (The Abyss)|~": {
+				"Chunks": ["The Abyss"],
+				"Items": ["Pickaxe[+]"],
+				"Level": 30,
+				"Primary": true,
+				"Priority": 5,
+				"NoPet": true
+			},
 			"Mine a size 3 ~|crashed star|~": {
 				"Category": ["Shooting Stars", "DnD"],
 				"Items": ["Pickaxe[+]"],
@@ -49761,7 +48990,7 @@
 				"Priority": 8,
 				"Not F2P": true
 			},
-			"Mine a ~|argonite rock|~": {
+			"Mine an ~|argonite rock|~": {
 				"Items": ["Pickaxe[+]"],
 				"Level": 100,
 				"Objects": ["Argonite rock"],
@@ -50933,7 +50162,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Wield a ~|apprentice wand|~": {
+			"Wield an ~|apprentice wand|~": {
 				"Items": ["Apprentice wand"],
 				"Level": 50,
 				"Primary": false,
@@ -53924,7 +53153,7 @@
 				"Primary": true,
 				"Priority": 1001
 			},
-			"Imbue a ~|ascended sapphire|~": {
+			"Imbue an ~|ascended sapphire|~": {
 				"Items": ["Ascended sapphire (unimbued)*"],
 				"Level": 90,
 				"Output": "Ascended sapphire",
@@ -57660,7 +56889,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Wield a ~|off-hand steel crossbow|~": {
+			"Wield an ~|off-hand steel crossbow|~": {
 				"Items": ["Off-hand steel crossbow"],
 				"Level": 20,
 				"Primary": false,
@@ -58466,7 +57695,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Equip a ~|adamant bolt|~": {
+			"Equip an ~|adamant bolt|~": {
 				"Items": ["Adamant bolts"],
 				"Level": 40,
 				"Primary": false,
@@ -61870,7 +61099,7 @@
 				"Priority": 11,
 				"Partial": true
 			},
-			"Craft a ~|ascended sapphire (unimbued)|~": {
+			"Craft an ~|ascended sapphire (unimbued)|~": {
 				"Items": ["Sapphire*", "Ascended essence*"],
 				"Level": 90,
 				"Output": "Ascended sapphire (unimbued)",
@@ -61977,7 +61206,7 @@
 				"Priority": 4,
 				"Not F2P": true
 			},
-			"Assemble a ~|Inquisitor staff|~": {
+			"Assemble an ~|Inquisitor staff|~": {
 				"Items": ["Praetorian staff*", "Inquisitor's staff ornament*", "Inquisitor's staff rod*", "Inquisitor's staff censer*"],
 				"Level": 93,
 				"Output": "Inquisitor staff",
@@ -62519,7 +61748,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Obtain a ~|abyssal minion|~": {
+			"Obtain an ~|abyssal minion|~": {
 				"Category": ["Pets"],
 				"Items": ["Abyssal head"],
 				"Level": 85,
@@ -62728,7 +61957,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Wield a ~|off-hand leaf-bladed sword|~": {
+			"Wield an ~|off-hand leaf-bladed sword|~": {
 				"Items": ["Off-hand leaf-bladed sword"],
 				"Level": 55,
 				"Primary": false,
@@ -66289,7 +65518,7 @@
 				"Primary": true,
 				"Priority": 12
 			},
-			"Sing a ~|attuned crystal weapon|~": {
+			"Sing an ~|attuned crystal weapon|~": {
 				"Items": ["Attuned crystal weapon seed*"],
 				"Objects": ["Signing bowl (Ithell district)"],
 				"Level": 90,
@@ -66964,7 +66193,7 @@
 				"Priority": 103,
 				"Partial": true
 			},
-			"Forge a ~|unfinished masterwork blade|~": {
+			"Forge an ~|unfinished masterwork blade|~": {
 				"Items": ["Primed glorious bar*", "Hammer"],
 				"Level": 110,
 				"Objects": ["Forge[+]", "Anvil[+]"],
@@ -66991,7 +66220,7 @@
 				"Priority": 107,
 				"Partial": true
 			},
-			"Forge a ~|unwrapped masterwork sword grip|~": {
+			"Forge an ~|unwrapped masterwork sword grip|~": {
 				"Items": ["Primed glorious bar*", "Gold bar*", "Hammer"],
 				"Level": 110,
 				"Objects": ["Forge[+]", "Anvil[+]"],
@@ -67018,7 +66247,7 @@
 				"Priority": 110,
 				"Partial": true
 			},
-			"Forge a ~|unsharpened masterwork blade|~": {
+			"Forge an ~|unsharpened masterwork blade|~": {
 				"Items": ["Shaped masterwork blade*", "Masterwork sword trim*", "Hammer"],
 				"Level": 110,
 				"Objects": ["Forge[+]", "Anvil[+]"],
@@ -67654,7 +66883,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Wield a ~|Ek-ZekKil|~": {
+			"Wield an ~|Ek-ZekKil|~": {
 				"Items": ["Ek-ZekKil"],
 				"Level": 95,
 				"Primary": false,
@@ -67828,7 +67057,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Obtain a ~|abyssal minion|~": {
+			"Obtain an ~|abyssal minion|~": {
 				"Items": ["Abyssal head"],
 				"Level": 4,
 				"Chunks": ["8493", "9005"],
@@ -68064,7 +67293,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Create a ~|albino rat pouch|~": {
+			"Create an ~|albino rat pouch|~": {
 				"Items": ["Blue charm*", "Raw rat meat*", "Pouch*", "Spirit shards*"],
 				"Level": 23,
 				"Objects": ["Obelisk"],
@@ -68072,7 +67301,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|albino rat scroll (Cheese Feast)|~": {
+			"Create an ~|albino rat scroll (Cheese Feast)|~": {
 				"Items": ["Albino rat pouch*"],
 				"Level": 23,
 				"Objects": ["Obelisk"],
@@ -68080,7 +67309,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Use a ~|albino rat scroll (Cheese Feast)|~": {
+			"Use an ~|albino rat scroll (Cheese Feast)|~": {
 				"Items": ["Albino rat scroll (cheese feast)*"],
 				"Level": 23,
 				"Output": "Cheese",
@@ -68348,7 +67577,7 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Create a ~|evil turnip (familiar) pouch|~": {
+			"Create an ~|evil turnip (familiar) pouch|~": {
 				"Items": ["Crimson charm*", "Carved evil turnip*", "Pouch*", "Spirit shards*"],
 				"Level": 42,
 				"Objects": ["Obelisk"],
@@ -68356,7 +67585,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|evil turnip scroll (Evil Flames)|~": {
+			"Create an ~|evil turnip scroll (Evil Flames)|~": {
 				"Items": ["Evil turnip pouch*"],
 				"Level": 42,
 				"Objects": ["Obelisk"],
@@ -68489,7 +67718,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Create a ~|iron minotaur pouch|~": {
+			"Create an ~|iron minotaur pouch|~": {
 				"Items": ["Blue charm*", "Iron bar*", "Pouch*", "Spirit shards*"],
 				"Level": 46,
 				"Objects": ["Obelisk"],
@@ -68505,7 +67734,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Create a ~|iron minotaur scroll (Iron Bull Rush)|~": {
+			"Create an ~|iron minotaur scroll (Iron Bull Rush)|~": {
 				"Items": ["Iron minotaur pouch*"],
 				"Level": 46,
 				"Objects": ["Obelisk"],
@@ -68664,7 +67893,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Create a ~|abyssal parasite pouch|~": {
+			"Create an ~|abyssal parasite pouch|~": {
 				"Items": ["Green charm*", "Abyssal charm*", "Pouch*", "Spirit shards*"],
 				"Level": 54,
 				"Objects": ["Obelisk"],
@@ -68672,7 +67901,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|abyssal parasite scroll (Abyssal Drain)|~": {
+			"Create an ~|abyssal parasite scroll (Abyssal Drain)|~": {
 				"Items": ["Abyssal parasite pouch*"],
 				"Level": 54,
 				"Objects": ["Obelisk"],
@@ -68696,7 +67925,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Create a ~|ibis pouch|~": {
+			"Create an ~|ibis pouch|~": {
 				"Items": ["Green charm*", "Harpoon*", "Pouch*", "Spirit shards*"],
 				"Level": 56,
 				"Objects": ["Obelisk"],
@@ -68712,7 +67941,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Create a ~|ibis scroll (Fish Rain)|~": {
+			"Create an ~|ibis scroll (Fish Rain)|~": {
 				"Items": ["Ibis pouch*"],
 				"Level": 56,
 				"Objects": ["Obelisk"],
@@ -68728,7 +67957,7 @@
 				"Primary": false,
 				"Priority": 4
 			},
-			"Use a ~|ibis scroll (Fish Rain)|~": {
+			"Use an ~|ibis scroll (Fish Rain)|~": {
 				"Items": ["Ibis scroll (fish rain)*"],
 				"Level": 56,
 				"Output": "Fish rain",
@@ -68836,7 +68065,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Create a ~|abyssal lurker pouch|~": {
+			"Create an ~|abyssal lurker pouch|~": {
 				"Items": ["Green charm*", "Abyssal charm*", "Pouch*", "Spirit shards*"],
 				"Level": 62,
 				"Objects": ["Obelisk"],
@@ -68844,7 +68073,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|abyssal lurker scroll (Abyssal Stealth)|~": {
+			"Create an ~|abyssal lurker scroll (Abyssal Stealth)|~": {
 				"Items": ["Abyssal lurker pouch*"],
 				"Level": 62,
 				"Objects": ["Obelisk"],
@@ -69063,7 +68292,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Create a ~|arctic bear pouch|~": {
+			"Create an ~|arctic bear pouch|~": {
 				"Items": ["Gold charm*", "Polar kebbit fur*", "Pouch*", "Spirit shards*"],
 				"Level": 71,
 				"Objects": ["Obelisk"],
@@ -69071,7 +68300,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|arctic bear scroll (Arctic Blast)|~": {
+			"Create an ~|arctic bear scroll (Arctic Blast)|~": {
 				"Items": ["Arctic bear pouch*"],
 				"Level": 71,
 				"Objects": ["Obelisk"],
@@ -69079,7 +68308,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Obtain a ~|ex-ex-parrot|~": {
+			"Obtain an ~|ex-ex-parrot|~": {
 				"Level": 71,
 				"Chunks": ["14638-1", "14894", "14902"],
 				"Primary": false,
@@ -69111,7 +68340,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Create a ~|obsidian golem pouch|~": {
+			"Create an ~|obsidian golem pouch|~": {
 				"Items": ["Blue charm*", "Obsidian charm*", "Pouch*", "Spirit shards*"],
 				"Level": 73,
 				"Objects": ["Obelisk"],
@@ -69131,7 +68360,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Create a ~|obsidian golem scroll (Volcanic Strength)|~": {
+			"Create an ~|obsidian golem scroll (Volcanic Strength)|~": {
 				"Items": ["Obsidian golem pouch*"],
 				"Level": 73,
 				"Objects": ["Obelisk"],
@@ -69215,7 +68444,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|adamant minotaur pouch|~": {
+			"Create an ~|adamant minotaur pouch|~": {
 				"Items": ["Blue charm*", "Adamant bar*", "Pouch*", "Spirit shards*"],
 				"Level": 76,
 				"Objects": ["Obelisk"],
@@ -69231,7 +68460,7 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Create a ~|adamant minotaur scroll (Adamant Bull Rush)|~": {
+			"Create an ~|adamant minotaur scroll (Adamant Bull Rush)|~": {
 				"Items": ["Adamant minotaur pouch*"],
 				"Level": 76,
 				"Objects": ["Obelisk"],
@@ -69294,7 +68523,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Create a ~|ice titan pouch|~": {
+			"Create an ~|ice titan pouch|~": {
 				"Items": ["Blue charm*", "Air talisman*", "Water talisman*", "Pouch*", "Spirit shards*"],
 				"Level": 79,
 				"Objects": ["Obelisk"],
@@ -69302,7 +68531,7 @@
 				"Primary": true,
 				"Priority": 3
 			},
-			"Create a ~|elemental titan scroll (Titan's Constitution)|~": {
+			"Create an ~|elemental titan scroll (Titan's Constitution)|~": {
 				"Items": ["EleTitanpouch[+]*"],
 				"Level": 79,
 				"Objects": ["Obelisk"],
@@ -69508,7 +68737,7 @@
 				"Primary": false,
 				"Priority": 3
 			},
-			"Create a ~|abyssal demon scroll (Abyssal Block)|~": {
+			"Create an ~|abyssal demon scroll (Abyssal Block)|~": {
 				"Items": ["Binding contract (abyssal demon)*"],
 				"Level": 85,
 				"Objects": ["Obelisk"],
@@ -69549,7 +68778,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|ice nihil pouch|~": {
+			"Create an ~|ice nihil pouch|~": {
 				"Items": ["Elder charm*", "Icyene feather*", "Pouch*", "Elder energy*"],
 				"Level": 87,
 				"Objects": ["Obelisk"],
@@ -69589,7 +68818,7 @@
 				"Primary": false,
 				"Priority": 6
 			},
-			"Create a ~|unicorn stallion pouch|~": {
+			"Create an ~|unicorn stallion pouch|~": {
 				"Items": ["Green charm*", "Unicorn horn*", "Pouch*", "Spirit shards*"],
 				"Level": 88,
 				"Objects": ["Obelisk"],
@@ -69605,7 +68834,7 @@
 				"Primary": true,
 				"Priority": 2
 			},
-			"Create a ~|unicorn stallion scroll (Healing Aura)|~": {
+			"Create an ~|unicorn stallion scroll (Healing Aura)|~": {
 				"Items": ["Unicorn stallion pouch*"],
 				"Level": 88,
 				"Objects": ["Obelisk"],
@@ -69723,7 +68952,7 @@
 				"Primary": false,
 				"Priority": 2
 			},
-			"Create a ~|abyssal titan pouch|~": {
+			"Create an ~|abyssal titan pouch|~": {
 				"Items": ["Green charm*", "Abyssal charm*", "Pouch*", "Spirit shards*"],
 				"Level": 93,
 				"Objects": ["Obelisk"],
@@ -69731,7 +68960,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|abyssal titan scroll (Essence Shipment)|~": {
+			"Create an ~|abyssal titan scroll (Essence Shipment)|~": {
 				"Items": ["Abyssal titan pouch*"],
 				"Level": 93,
 				"Objects": ["Obelisk"],
@@ -69747,7 +68976,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Create a ~|iron titan pouch|~": {
+			"Create an ~|iron titan pouch|~": {
 				"Items": ["Crimson charm*", "Iron ingot*", "Pouch*", "Spirit shards*"],
 				"Level": 95,
 				"Objects": ["Obelisk"],
@@ -69755,7 +68984,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Create a ~|iron titan scroll (Iron Within)|~": {
+			"Create an ~|iron titan scroll (Iron Within)|~": {
 				"Items": ["Iron titan pouch*"],
 				"Level": 95,
 				"Objects": ["Obelisk"],
@@ -70297,6 +69526,13 @@
 				},
 				"Primary": false,
 				"Priority": 1
+			},
+			"Distract ~|eyes (The Abyss)|~": {
+				"Chunks": ["The Abyss"],
+				"Level": 30,
+				"Primary": true,
+				"Priority": 7,
+				"NoPet": true
 			},
 			"Unlock the gate in the ~|Ardougne Sewers|~": {
 				"Level": 31,
@@ -71235,7 +70471,7 @@
 				},
 				"Priority": 1004
 			},
-			"Pickpocket a ~|Iorwerth worker|~": {
+			"Pickpocket an ~|Iorwerth worker|~": {
 				"Level": 91,
 				"NPCs": ["Iorwerth worker"],
 				"Output": "Iorwerth worker",
@@ -71271,7 +70507,7 @@
 				"Primary": true,
 				"Priority": 1
 			},
-			"Pickpocket a ~|Ithell worker|~": {
+			"Pickpocket an ~|Ithell worker|~": {
 				"Level": 92,
 				"NPCs": ["Ithell worker"],
 				"Output": "Ithell worker",
@@ -71291,7 +70527,7 @@
 				"Primary": false,
 				"Priority": 1000
 			},
-			"Pickpocket a ~|Amlodd worker|~": {
+			"Pickpocket an ~|Amlodd worker|~": {
 				"Level": 94,
 				"NPCs": ["Amlodd worker"],
 				"Output": "Amlodd worker",
@@ -72007,6 +71243,39 @@
 				"Primary": true,
 				"Priority": 1010
 			},
+			"Cut jungle logs while hunting an ~|arcane apoterrasaur|~": {
+				"NPCs": ["Arcane apoterrasaur"],
+				"Items": ["Raw shark*", "Hatchet[+]"],
+				"Level": 1,
+				"SkillsNeeded": {
+					"Slayer": 75,
+					"Hunter": 55
+				},
+				"Primary": true,
+				"Priority": 1011
+			},
+			"Cut jungle logs while hunting a ~|scimitops|~": {
+				"NPCs": ["Scimitops"],
+				"Items": ["Raw sailfish*", "Hatchet[+]"],
+				"Level": 1,
+				"SkillsNeeded": {
+					"Slayer": 75,
+					"Hunter": 55
+				},
+				"Primary": true,
+				"Priority": 1012
+			},
+			"Cut jungle logs while hunting a ~|bagrada rex|~": {
+				"NPCs": ["Bagrada rex"],
+				"Items": ["Raw manta ray*", "Hatchet[+]"],
+				"Level": 1,
+				"SkillsNeeded": {
+					"Slayer": 75,
+					"Hunter": 55
+				},
+				"Primary": true,
+				"Priority": 1013
+			},
 			"Cut ~|oak logs|~": {
 				"Items": ["Hatchet[+]"],
 				"Level": 10,
@@ -72124,6 +71393,14 @@
 				"Output": "Willow logs",
 				"Primary": true,
 				"Priority": 3
+			},
+			"Chop ~|tendrils (The Abyss)|~": {
+				"Chunks": ["The Abyss"],
+				"Items": ["Hatchet[+]"],
+				"Level": 30,
+				"Primary": true,
+				"Priority": 4,
+				"NoPet": true
 			},
 			"Chop with a ~|cobalt skillchompa|~": {
 				"Items": ["Cobalt skillchompa"],
@@ -142721,7 +141998,7 @@
 				"Label": "Slayer Collection Log",
 				"Items": ["Bronze defender"]
 			},
-			"(Asgarnia & Misthalin) Obtain a ~|iron defender|~": {
+			"(Asgarnia & Misthalin) Obtain an ~|iron defender|~": {
 				"Category": ["Slayer Collection Log"],
 				"Label": "Slayer Collection Log",
 				"Items": ["Iron defender"]
@@ -142741,7 +142018,7 @@
 				"Label": "Slayer Collection Log",
 				"Items": ["Mithril defender"]
 			},
-			"(Asgarnia & Misthalin) Obtain a ~|adamant defender|~": {
+			"(Asgarnia & Misthalin) Obtain an ~|adamant defender|~": {
 				"Category": ["Slayer Collection Log"],
 				"Label": "Slayer Collection Log",
 				"Items": ["Adamant defender"]
@@ -144685,12 +143962,12 @@
 				"Label": "Boss Collection Log",
 				"Items": ["Spectral sigil"]
 			},
-			"(Corporeal Beast) Obtain a ~|arcane sigil|~": {
+			"(Corporeal Beast) Obtain an ~|arcane sigil|~": {
 				"Category": ["Boss Collection Log"],
 				"Label": "Boss Collection Log",
 				"Items": ["Arcane sigil"]
 			},
-			"(Corporeal Beast) Obtain a ~|elysian sigil|~": {
+			"(Corporeal Beast) Obtain an ~|elysian sigil|~": {
 				"Category": ["Boss Collection Log"],
 				"Label": "Boss Collection Log",
 				"Items": ["Elysian sigil"]
@@ -144765,7 +144042,7 @@
 				"Label": "Boss Collection Log",
 				"Items": ["Seers' ring"]
 			},
-			"(Dagannoth Kings) Obtain a ~|archers' ring|~": {
+			"(Dagannoth Kings) Obtain an ~|archers' ring|~": {
 				"Category": ["Boss Collection Log"],
 				"Label": "Boss Collection Log",
 				"Items": ["Archers' ring"]
@@ -146046,7 +145323,7 @@
 				"Label": "Boss Collection Log",
 				"Items": ["Roar of Awakening"]
 			},
-			"(Sanctum of Rebirth) Obtain a ~|Ode to Deceit|~": {
+			"(Sanctum of Rebirth) Obtain an ~|Ode to Deceit|~": {
 				"Category": ["Boss Collection Log"],
 				"Label": "Boss Collection Log",
 				"Items": ["Ode to Deceit"]
@@ -146568,7 +145845,7 @@
 				"Chunks": ["10548"],
 				"Items": ["Varrockian red hen (unchecked)"]
 			},
-			"(Chickens) Breed a ~|oomlie hen|~": {
+			"(Chickens) Breed an ~|oomlie hen|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Player-Owned Farm Breeding Log",
 				"Chunks": ["10548"],
@@ -146610,7 +145887,7 @@
 				"Chunks": ["10548"],
 				"Items": ["Viridian chinchompa (unchecked)"]
 			},
-			"(Chinchompas) Breed a ~|azure chinchompa|~": {
+			"(Chinchompas) Breed an ~|azure chinchompa|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Player-Owned Farm Breeding Log",
 				"Chunks": ["10548"],
@@ -146706,7 +145983,7 @@
 				"Chunks": ["10548"],
 				"Items": ["Giant spider (unchecked)"]
 			},
-			"(Spiders) Breed a ~|ice spider|~": {
+			"(Spiders) Breed an ~|ice spider|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Player-Owned Farm Breeding Log",
 				"Chunks": ["10548"],
@@ -146736,7 +146013,7 @@
 				"Chunks": ["10548"],
 				"Items": ["Daemoncap zygomite (unchecked)"]
 			},
-			"(Zygomites) Breed a ~|arcspore zygomite|~": {
+			"(Zygomites) Breed an ~|arcspore zygomite|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Player-Owned Farm Breeding Log",
 				"Chunks": ["10548"],
@@ -146862,7 +146139,7 @@
 				"Chunks": ["14402"],
 				"Items": ["Green salamander (unchecked)"]
 			},
-			"(Salamanders) Breed a ~|orange salamander|~": {
+			"(Salamanders) Breed an ~|orange salamander|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
@@ -146934,7 +146211,7 @@
 				"Chunks": ["14402"],
 				"Items": ["Draconic jadinko (unchecked)"]
 			},
-			"(Jadinkos) Breed a ~|igneous jadinko|~": {
+			"(Jadinkos) Breed an ~|igneous jadinko|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
@@ -147000,25 +146277,25 @@
 				"Chunks": ["14402"],
 				"Items": ["AllBrutishDinosaurs[+]"]
 			},
-			"(Arcane Apoterrasaurs) Breed a ~|arcane apoterrasaur|~": {
+			"(Arcane Apoterrasaurs) Breed an ~|arcane apoterrasaur|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Arcane apoterrasaur (unchecked)"]
 			},
-			"(Arcane Apoterrasaurs) Breed a ~|arcane apoterrasaur natura|~": {
+			"(Arcane Apoterrasaurs) Breed an ~|arcane apoterrasaur natura|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Arcane apoterrasaur natura (unchecked)"]
 			},
-			"(Arcane Apoterrasaurs) Breed a ~|arcane apoterrasaur iratum|~": {
+			"(Arcane Apoterrasaurs) Breed an ~|arcane apoterrasaur iratum|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Arcane apoterrasaur iratum (unchecked)"]
 			},
-			"(Arcane Apoterrasaurs) Breed a ~|arcane apoterrasaur lucidum|~": {
+			"(Arcane Apoterrasaurs) Breed an ~|arcane apoterrasaur lucidum|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
@@ -147048,25 +146325,25 @@
 				"Chunks": ["14402"],
 				"Items": ["AllSpicatiApoterrasaurs[+]"]
 			},
-			"(Oculi Apoterrasaurs) Breed a ~|oculi apoterrasaur|~": {
+			"(Oculi Apoterrasaurs) Breed an ~|oculi apoterrasaur|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Oculi apoterrasaur (unchecked)"]
 			},
-			"(Oculi Apoterrasaurs) Breed a ~|oculi apoterrasaur oceanum|~": {
+			"(Oculi Apoterrasaurs) Breed an ~|oculi apoterrasaur oceanum|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Oculi apoterrasaur oceanum (unchecked)"]
 			},
-			"(Oculi Apoterrasaurs) Breed a ~|oculi apoterrasaur glacies|~": {
+			"(Oculi Apoterrasaurs) Breed an ~|oculi apoterrasaur glacies|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Oculi apoterrasaur glacies (unchecked)"]
 			},
-			"(Oculi Apoterrasaurs) Breed a ~|oculi apoterrasaur lucidum|~": {
+			"(Oculi Apoterrasaurs) Breed an ~|oculi apoterrasaur lucidum|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
@@ -147096,25 +146373,25 @@
 				"Chunks": ["14402"],
 				"Items": ["AllScimitops[+]"]
 			},
-			"(Asciatops) Breed a ~|asciatops|~": {
+			"(Asciatops) Breed an ~|asciatops|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Asciatops (unchecked)"]
 			},
-			"(Asciatops) Breed a ~|asciatops acta|~": {
+			"(Asciatops) Breed an ~|asciatops acta|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Asciatops acta (unchecked)"]
 			},
-			"(Asciatops) Breed a ~|asciatops aurum|~": {
+			"(Asciatops) Breed an ~|asciatops aurum|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
 				"Items": ["Asciatops aurum (unchecked)"]
 			},
-			"(Asciatops) Breed a ~|asciatops lucidum|~": {
+			"(Asciatops) Breed an ~|asciatops lucidum|~": {
 				"Category": ["Breeding Log"],
 				"Label": "Ranch out of Time Breeding Log",
 				"Chunks": ["14402"],
@@ -148512,12 +147789,12 @@
 				"Items": ["The Journal of Fell Arnessen"],
 				"Not F2P": true
 			},
-			"(Elite Dungeons) Obtain a ~|Acolyte of Seiryu headdress|~": {
+			"(Elite Dungeons) Obtain an ~|Acolyte of Seiryu headdress|~": {
 				"Category": ["Untracked Uniques Combat", "Cosmetics"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Acolyte of Seiryu headdress"]
 			},
-			"(Elite Dungeons) Obtain a ~|Acolyte of Seiryu jacket|~": {
+			"(Elite Dungeons) Obtain an ~|Acolyte of Seiryu jacket|~": {
 				"Category": ["Untracked Uniques Combat", "Cosmetics"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Acolyte of Seiryu jacket"]
@@ -148672,12 +147949,12 @@
 				"Items": ["Silver of strength"],
 				"Not F2P": true
 			},
-			"(Ancient Prison) Obtain a ~|ancient ceremonial mask|~": {
+			"(Ancient Prison) Obtain an ~|ancient ceremonial mask|~": {
 				"Category": ["Untracked Uniques Combat"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Ancient ceremonial mask"]
 			},
-			"(Ancient Prison) Obtain a ~|ancient ceremonial top|~": {
+			"(Ancient Prison) Obtain an ~|ancient ceremonial top|~": {
 				"Category": ["Untracked Uniques Combat"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Ancient ceremonial top"]
@@ -148973,7 +148250,7 @@
 				"Items": ["Bloodstained note"],
 				"Not F2P": true
 			},
-			"(Zamorakian Notes) Obtain a ~|elegant note|~": {
+			"(Zamorakian Notes) Obtain an ~|elegant note|~": {
 				"Category": ["Untracked Uniques Combat"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Elegant note"],
@@ -149057,7 +148334,7 @@
 				"Items": ["Bronzed dragon claw"],
 				"Not F2P": true
 			},
-			"(Wilderness Artefacts) Obtain a ~|ancient psaltery bridge|~": {
+			"(Wilderness Artefacts) Obtain an ~|ancient psaltery bridge|~": {
 				"Category": ["Untracked Uniques Combat"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Ancient psaltery bridge"],
@@ -149087,7 +148364,7 @@
 				"Items": ["Zamorak medallion"],
 				"Not F2P": true
 			},
-			"(Wilderness Artefacts) Obtain a ~|Armadyl totem|~": {
+			"(Wilderness Artefacts) Obtain an ~|Armadyl totem|~": {
 				"Category": ["Untracked Uniques Combat"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Armadyl totem"],
@@ -149123,7 +148400,7 @@
 				"Items": ["Zamorak statuette"],
 				"Not F2P": true
 			},
-			"(Wilderness Artefacts) Obtain a ~|Armadyl statuette|~": {
+			"(Wilderness Artefacts) Obtain an ~|Armadyl statuette|~": {
 				"Category": ["Untracked Uniques Combat"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Armadyl statuette"],
@@ -149135,7 +148412,7 @@
 				"Items": ["Seren statuette"],
 				"Not F2P": true
 			},
-			"(Wilderness Artefacts) Obtain a ~|Ancient statuette|~": {
+			"(Wilderness Artefacts) Obtain an ~|Ancient statuette|~": {
 				"Category": ["Untracked Uniques Combat"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Ancient statuette"],
@@ -149153,7 +148430,7 @@
 				"Items": ["Ogre club"],
 				"Not F2P": true
 			},
-			"(Untracked Boss) Obtain a ~|ultra-growth potion (1)|~": {
+			"(Untracked Boss) Obtain an ~|ultra-growth potion (1)|~": {
 				"Category": ["Untracked Uniques Combat"],
 				"Label": "Untracked Combat Uniques",
 				"Items": ["Ultra-growth potion (1)"],
@@ -150891,27 +150168,27 @@
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Detailed decorative sword"]
 			},
-			"(Castle Wars) Obtain a ~|intricate decorative helm|~": {
+			"(Castle Wars) Obtain an ~|intricate decorative helm|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Intricate decorative helm"]
 			},
-			"(Castle Wars) Obtain a ~|intricate decorative shield|~": {
+			"(Castle Wars) Obtain an ~|intricate decorative shield|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Intricate decorative shield"]
 			},
-			"(Castle Wars) Obtain a ~|intricate decorative platelegs|~": {
+			"(Castle Wars) Obtain an ~|intricate decorative platelegs|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Intricate decorative platelegs"]
 			},
-			"(Castle Wars) Obtain a ~|intricate decorative platebody|~": {
+			"(Castle Wars) Obtain an ~|intricate decorative platebody|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Intricate decorative platebody"]
 			},
-			"(Castle Wars) Obtain a ~|intricate decorative sword|~": {
+			"(Castle Wars) Obtain an ~|intricate decorative sword|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Intricate decorative sword"]
@@ -151156,7 +150433,7 @@
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Dominion mine"]
 			},
-			"(Dominion Tower) Obtain a ~|ascendancy mine|~": {
+			"(Dominion Tower) Obtain an ~|ascendancy mine|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Ascendancy mine"]
@@ -151181,7 +150458,7 @@
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Super dominion medallion"]
 			},
-			"(Dominion Tower) Obtain a ~|extreme dominion medallion|~": {
+			"(Dominion Tower) Obtain an ~|extreme dominion medallion|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Extreme dominion medallion"]
@@ -151341,7 +150618,7 @@
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Flame gloves"]
 			},
-			"(All Fired Up) Obtain a ~|inferno adze|~": {
+			"(All Fired Up) Obtain an ~|inferno adze|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Inferno adze"]
@@ -151546,7 +150823,7 @@
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Beginner wand"]
 			},
-			"(Mage Training Arena) Obtain a ~|apprentice wand|~": {
+			"(Mage Training Arena) Obtain an ~|apprentice wand|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Apprentice wand"]
@@ -151601,7 +150878,7 @@
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Soul talisman"] 
 			},
-			"(Shifting Tombs) Obtain a ~|off-hand khopesh of the Kharidian|~": {
+			"(Shifting Tombs) Obtain an ~|off-hand khopesh of the Kharidian|~": {
 				"Category": ["Untracked Uniques Minigames"],
 				"Label": "Untracked Minigame Uniques",
 				"Items": ["Off-hand khopesh of the Kharidian"] 
@@ -152747,17 +152024,17 @@
 				"Label": "Untracked Misc Uniques",
 				"Monsters": ["Chompy bird"]
 			},
-			"(Chompy Hats) Obtain a ~|ogre expert hat|~": {
+			"(Chompy Hats) Obtain an ~|ogre expert hat|~": {
 				"Category": ["Untracked Uniques Misc", "Cosmetics"],
 				"Label": "Untracked Misc Uniques",
 				"Monsters": ["Chompy bird"]
 			},
-			"(Chompy Hats) Obtain a ~|expert hat|~": {
+			"(Chompy Hats) Obtain an ~|expert hat|~": {
 				"Category": ["Untracked Uniques Misc", "Cosmetics"],
 				"Label": "Untracked Misc Uniques",
 				"Monsters": ["Chompy bird"]
 			},
-			"(Chompy Hats) Obtain a ~|ogre dragon archer hat|~": {
+			"(Chompy Hats) Obtain an ~|ogre dragon archer hat|~": {
 				"Category": ["Untracked Uniques Misc", "Cosmetics"],
 				"Label": "Untracked Misc Uniques",
 				"Monsters": ["Chompy bird"]
@@ -152767,12 +152044,12 @@
 				"Label": "Untracked Misc Uniques",
 				"Monsters": ["Chompy bird"]
 			},
-			"(Chompy Hats) Obtain a ~|expert ogre dragon archer hat|~": {
+			"(Chompy Hats) Obtain an ~|expert ogre dragon archer hat|~": {
 				"Category": ["Untracked Uniques Misc", "Cosmetics"],
 				"Label": "Untracked Misc Uniques",
 				"Monsters": ["Chompy bird"]
 			},
-			"(Chompy Hats) Obtain a ~|expert dragon archer hat|~": {
+			"(Chompy Hats) Obtain an ~|expert dragon archer hat|~": {
 				"Category": ["Untracked Uniques Misc", "Cosmetics"],
 				"Label": "Untracked Misc Uniques",
 				"Monsters": ["Chompy bird"]
@@ -153713,7 +152990,7 @@
 				"Label": "Player-Owned Port Scrolls",
 				"Chunks": ["Player-Owned Port"]
 			},
-			"(Other) Obtain a ~|eastern soups|~ scroll": {
+			"(Other) Obtain an ~|eastern soups|~ scroll": {
 				"Category": ["Ports Scrolls"],
 				"Label": "Player-Owned Port Scrolls",
 				"Chunks": ["Player-Owned Port"]
@@ -154058,7 +153335,7 @@
 				"Output": "Ushabti (crawling hand)",
 				"Not F2P": true
 			},
-			"Collect a ~|infernal mage|~ soul": {
+			"Collect an ~|infernal mage|~ soul": {
 				"Category": ["Slayer Souls"],
 				"Label": "Slayer Codex",
 				"Items": ["Ushabti"],
@@ -154600,7 +153877,7 @@
 				"Output": "Ushabti (mithril dragon)",
 				"Not F2P": true
 			},
-			"Collect a ~|aquanite|~ soul": {
+			"Collect an ~|aquanite|~ soul": {
 				"Category": ["Slayer Souls"],
 				"Label": "Slayer Codex",
 				"Items": ["Ushabti"],
@@ -154739,7 +154016,7 @@
 				"Output": "Ushabti (grotworm)",
 				"Not F2P": true
 			},
-			"Collect a ~|automaton|~ soul": {
+			"Collect an ~|automaton|~ soul": {
 				"Category": ["Slayer Souls"],
 				"Label": "Slayer Codex",
 				"Items": ["Ushabti"],
@@ -154995,7 +154272,7 @@
 				"Output": "Ushabti (dragonstone dragon)",
 				"Not F2P": true
 			},
-			"Collect a ~|onyx dragon|~ soul": {
+			"Collect an ~|onyx dragon|~ soul": {
 				"Category": ["Slayer Souls"],
 				"Label": "Slayer Codex",
 				"Items": ["Ushabti"],
@@ -155138,7 +154415,7 @@
 				"Output": "Ushabti (scarab akh)",
 				"Not F2P": true
 			},
-			"Collect a ~|imperial guard akh|~ soul": {
+			"Collect an ~|imperial guard akh|~ soul": {
 				"Category": ["Slayer Souls"],
 				"Label": "Slayer Codex",
 				"Items": ["Ushabti"],
@@ -155385,7 +154662,7 @@
 				"Output": "Ushabti (risen ghost)",
 				"Not F2P": true
 			},
-			"Collect a ~|armoured phantom|~ soul": {
+			"Collect an ~|armoured phantom|~ soul": {
 				"Category": ["Slayer Souls"],
 				"Label": "Slayer Codex",
 				"Items": ["Ushabti"],
@@ -204718,7 +203995,8 @@
 						"Clay rock": 4,
 						"Anvil": 1,
 						"Forge": 1,
-						"Crashed star": 1
+						"Crashed star": 1,
+						"Fire pit (Menaphos)": 1
 					},
 					"NPC": {
 						"Shebit": 1,
@@ -230864,7 +230142,8 @@
 				"Housing tent": 1,
 				"Ancient statue": 1,
 				"Portal": 1,
-				"Bank chest": 1
+				"Bank chest": 1,
+				"Fire (Mazcab)": 1
 			},
 			"Shop": {
 				"Mazcab Emergency Merchants": 2,
@@ -236829,10 +236108,6 @@
 				"Extreme necromancy (4)"
 			],
 			"FairyTaleI9[+]": ["Clean avantoe", "Baby dragon bones", "Blue dragon scale", "Charcoal", "Crushed gem", "Edible seaweed", "Fat snail", "Clean irit", "Grapes", "Jangerberries", "Jogre bones", "King worm", "Lime", "Mort myre fungus", "Mort myre pear", "Mort myre stem", "Nature talisman", "Oyster", "Potato cactus", "Proboscis", "Raw cave eel", "Red spiders' eggs", "Red vine worm", "Slimy eel", "Clean snapdragon", "Snape grass", "Supercompost", "Uncut diamond", "Uncut ruby", "Dragon bones", "White berries"],
-			"FallfacedSheep[+]": [
-				"Fallfaced ewe (unchecked)",
-				"Fallfaced ram (unchecked)"
-			],
 			"Feather[+]": [
 				"Blue feather",
 				"Feather",
@@ -237852,40 +237127,6 @@
 				"Malevolent cuirass",
 				"Malevolent greaves",
 				"Malevolent helm"
-			],
-			"ManureCow[+]": [
-				"Chocolate cow (unchecked)",
-				"Kandarin cow (unchecked)",
-				"Strawberry cow (unchecked)",
-				"Vanilla cow (unchecked)"
-			],
-			"ManureDragon[+]": [
-				"Black dragon (unchecked)",
-				"Black dragon egg (unchecked)",
-				"Blue dragon (unchecked)",
-				"Blue dragon egg (unchecked)",
-				"Green dragon (unchecked)",
-				"Green dragon egg (unchecked)",
-				"Red dragon (unchecked)",
-				"Red dragon egg (unchecked)"
-			],
-			"ManureSheep[+]": [
-				"Black ewe (unchecked)",
-				"Black ram (unchecked)",
-				"Fallfaced ewe (unchecked)",
-				"Fallfaced ram (unchecked)",
-				"Springsheared ewe (unchecked)",
-				"Springsheared ram (unchecked)",
-				"Summerdown ewe (unchecked)",
-				"Summerdown ram (unchecked)",
-				"White ewe (unchecked)",
-				"White ram (unchecked)",
-				"Winterwold ewe (unchecked)",
-				"Winterwold ram (unchecked)"
-			],
-			"ManureYak[+]": [
-				"Fremennik yak (unchecked)",
-				"Spirit yak (unchecked)"
 			],
 			"MapleOrYew[+]": ["Maple logs", "Yew logs"],
 			"MasterworkArmour[+]": [
@@ -239172,10 +238413,6 @@
 				"Splitbark legs",
 				"Splitbark shield"
 			],
-			"SpringshearedSheep[+]": [
-				"Springsheared ewe (unchecked)",
-				"Springsheared ram (unchecked)"
-			],
 			"StaminaPotion[+]": [
 				"Stamina potion (1)",
 				"Stamina potion (2)",
@@ -239322,10 +238559,6 @@
 				"Gown of subjugation",
 				"Hood of subjugation",
 				"Ward of subjugation"
-			],
-			"SummerdownSheep[+]": [
-				"Summerdown ewe (unchecked)",
-				"Summerdown ram (unchecked)"
 			],
 			"SummoningPotion[+]": [
 				"Summoning potion (1)",
@@ -239779,115 +239012,6 @@
 				"Vanguard helm",
 				"Vanguard legs"
 			],
-			"VariantApoterrasaur[+]": [
-				"Arcane apoterrasaur iratum (unchecked)",
-				"Arcane apoterrasaur natura (unchecked)"
-			],
-			"VariantAsciatops[+]": [
-				"Asciatops acta (unchecked)",
-				"Asciatops aurum (unchecked)"
-			],
-			"VariantBagrada[+]": [
-				"Bagrada nemus (unchecked)",
-				"Bagrada purpura (unchecked)"
-			],
-			"VariantBrutishDino[+]": [
-				"Beach dinosaur (unchecked)",
-				"Forest dinosaur (unchecked)"
-			],
-			"VariantChicken[+]": [
-				"Bandosian bantam hen (unchecked)",
-				"Oomlie hen (unchecked)",
-				"Varrockian red hen (unchecked)"
-			],
-			"VariantChin[+]": [
-				"Azure chinchompa (unchecked)",
-				"Volatile chinchompa (unchecked)",
-				"Carnivorous chinchompa (unchecked)",
-				"Cobalt chinchompa (unchecked)",
-				"Crimson chinchompa (unchecked)",
-				"Crystal chinchompa (unchecked)",
-				"Viridian chinchompa (unchecked)"
-			],
-			"VariantCorbicula[+]": [
-				"Corbicula gelum (unchecked)",
-				"Corbicula malum (unchecked)"
-			],
-			"VariantCow[+]": [
-				"Chocolate cow (unchecked)",
-				"Strawberry cow (unchecked)",
-				"Vanilla cow (unchecked)"
-			],
-			"VariantEwe[+]": [
-				"Black ewe (unchecked)",
-				"Fallfaced ewe (unchecked)",
-				"Springsheared ewe (unchecked)",
-				"Summerdown ewe (unchecked)",
-				"Winterwold ewe (unchecked)"
-			],
-			"VariantFrog[+]": [
-				"Golden poison frog (unchecked)",
-				"Phantasmal poison frog (unchecked)",
-				"Sky-blue poison frog (unchecked)"
-			],
-			"VariantJadinko[+]": [
-				"Amphibious jadinko (unchecked)",
-				"Aquatic jadinko (unchecked)",
-				"Camouflaged jadinko (unchecked)",
-				"Cannibal jadinko (unchecked)",
-				"Carrion jadinko (unchecked)",
-				"Diseased jadinko (unchecked)",
-				"Draconic jadinko (unchecked)",
-				"Igneous jadinko (unchecked)",
-				"Shadow jadinko (unchecked)"
-			],
-			"VariantMalletops[+]": [
-				"Malletops palus (unchecked)",
-				"Malletops purpura (unchecked)"
-			],
-			"VariantOculiApoterrasaur[+]": [
-				"Oculi apoterrasaur glacies (unchecked)",
-				"Oculi apoterrasaur oceanum (unchecked)"
-			],
-			"VariantPavosaurus[+]": [
-				"Pavosaurus desertum (unchecked)",
-				"Pavosaurus nemus (unchecked)"
-			],
-			"VariantRabbit[+]": [
-				"Piscatorian cottontail rabbit (unchecked)",
-				"Rellekkan cream rabbit (unchecked)"
-			],
-			"VariantRam[+]": [
-				"Black ram (unchecked)",
-				"Fallfaced ram (unchecked)",
-				"Springsheared ram (unchecked)",
-				"Summerdown ram (unchecked)",
-				"Winterwold ram (unchecked)"
-			],
-			"VariantSalamander[+]": [
-				"Black salamander (unchecked)",
-				"Orange salamander (unchecked)",
-				"Red salamander (unchecked)"
-			],
-			"VariantScimitops[+]": [
-				"Scimitops blavum (unchecked)",
-				"Scimitops palus (unchecked)"
-			],
-			"VariantSpicatiApoterrasaur[+]": [
-				"Spicati apoterrasaur purpura (unchecked)",
-				"Spicati apoterrasaur tilia (unchecked)"
-			],
-			"VariantSpider[+]": [
-				"Corpse spider (unchecked)",
-				"Fever spider (unchecked)",
-				"Giant spider (unchecked)",
-				"Ice spider (unchecked)",
-				"Night spider (unchecked)"
-			],
-			"VariantVaranusaur[+]": [
-				"Ripper dinosaur (unchecked)",
-				"Venomous dinosaur (unchecked)"
-			],
 			"VeracArmour[+]": [
 				"Verac's brassard",
 				"Verac's helm",
@@ -240039,10 +239163,6 @@
 				"White plateskirt",
 				"White sq shield"
 			],
-			"WhiteSheep[+]": [
-				"White ewe (unchecked)",
-				"White ram (unchecked)"
-			],
 			"WhiteWeapon[+]": [
 				"Off-hand white claw",
 				"White 2h sword",
@@ -240059,10 +239179,6 @@
 			"Wingsuit[+]": [
 				"Wingsuit v1",
 				"Wingsuit v2"
-			],
-			"WinterwoldSheep[+]": [
-				"Winterwold ewe (unchecked)",
-				"Winterwold ram (unchecked)"
 			],
 			"WitchDoctorCamo[+]": [
 				"Witchdoctor legs",
@@ -241231,7 +240347,6 @@
 			"Black key[+]": "Any key that can open a Black Chest in the Shades Catacombs",
 			"BlackPlatebody[+]": "Any variant of a black platebody",
 			"BlackPlatelegs[+]": "Any variant of black platelegs",
-			"BlackSheep[+]": "Any kind of breedable black sheep",
 			"BlackWeapon[+]": "Any black melee weapon",
 			"BlisterwoodWeapon[+]": "Any blisterwood melee weapon",
 			"BlueCharmPouch[+]": "Any summoning pouch made using a blue charm",
@@ -241374,7 +240489,6 @@
 			"ExtremeNecromancyPotion[+]": "Any extreme necromancy potion",
 			"EZKWeaponPiece[+]": "Any piece of the Ek-ZekKil",
 			"FairyTaleI9[+]": "Any items needed to enchant the magic secateurs",
-			"FallfacedSheep[+]": "Any breedable fallfaced sheep",
 			"Feather[+]": "Any fletchable feathers",
 			"Ferret[+]": "A ferret or a teasing stick",
 			"FighterHat[+]": "Any fighter hat variant",
@@ -241503,10 +240617,6 @@
 			"MagicPotion[+]": "Any magic potion",
 			"Magic weapon[+]": "Any magic weapon",
 			"MalevolentArmour[+]": "Any piece of malevolent armour",
-			"ManureCow[+]": "Any cow that manure can be harvested from",
-			"ManureDragon[+]": "Any dragon that manure can be harvested from",
-			"ManureSheep[+]": "Any sheep that manure can be harvested from",
-			"ManureYak[+]": "Any yak that manure can be harvested from",
 			"MapleOrYew[+]": "Maple logs or yew logs",
             "Marm's Armoury[+]": "A smithing autoheater, bonecrusher, gem bag, herbicide, or charming imp",
 			"MasterworkArmour[+]": "Any piece of masterwork melee armour",
@@ -241663,7 +240773,6 @@
 			"SpinedArmour[+]": "Any piece of spined armour",
 			"SpiritSpider[+]": "Any breedable spirit spider variant",
 			"SplitbarkArmour[+]": "Any piece of splitbark armour",
-			"SpringshearedSheep[+]": "Any breedable spring-sheared sheep variant",
 			"StaminaPotion[+]": "Any stamina potion",
 			"StarbloomArmour[+]": "Any piece of starbloom armour",
 			"SteelArmour[+]": "Any piece of steel armour",
@@ -241677,7 +240786,6 @@
 			"StrengthPotion[+]": "Any strength potion",
 			"StuddedLeatherArmour[+]": "Any piece of studded leather armour",
 			"SubjugationRobes[+]": "Any piece of subjugation robes",
-			"SummerdownSheep[+]": "Any breedable summerdown sheep variant",
 			"SummoningPotion[+]": "Any summoning potion",
 			"SuperAdrenalinePotion[+]": "Any super adrenaline potion",
 			"SuperAntifirePotion[+]": "Any super anti-fire potion",
@@ -241751,27 +240859,6 @@
 			"Unstrung amulet[+]": "Any unstrung amulet that can be strung using the string amulet spell",
 			"Untuned bane ammo[+]": "Any type of untuned bane ammo",
 			"VanguardArmour[+]": "Any piece of vanguard armour",
-			"VariantApoterrasaur[+]": "Any arcane apoterrasaur variant",
-			"VariantAsciatops[+]": "Any asciatops variant",
-			"VariantBagrada[+]": "Any bagrada variant",
-			"VariantBrutishDino[+]": "Any brutish dinosaur variant",
-			"VariantChicken[+]": "Any chicken variant",
-			"VariantChin[+]": "Any chinchompa variant",
-			"VariantCorbicula[+]": "Any corbicula variant",
-			"VariantCow[+]": "Any cow variant",
-			"VariantEwe[+]": "Any ewe variant",
-			"VariantFrog[+]": "Any poison frog variant",
-			"VariantJadinko[+]": "Any jadinko variant",
-			"VariantMalletops[+]": "Any malletops variant",
-			"VariantOculiApoterrasaur[+]": "Any oculi apoterrasaur variant",
-			"VariantPavosaurus[+]": "Any pavosaurus variant",
-			"VariantRabbit[+]": "Any rabbit variant",
-			"VariantRam[+]": "Any ram variant",
-			"VariantSalamander[+]": "Any salamander variant",
-			"VariantScimitops[+]": "Any scimitops variant",
-			"VariantSpicatiApoterrasaur[+]": "Any spicati apoterrasaur variant",
-			"VariantSpider[+]": "Any spider variant",
-			"VariantVaranusaur[+]": "Any varanusaur variant",
 			"VeracArmour[+]": "Any piece of Verac's armour",
 			"VestmentCloak[+]": "Any god cloak",
 			"Vibrantboon[+]": "Any type of energy that can be used to create a vibrant boon",
@@ -241788,10 +240875,8 @@
 			"WaterTalisman[+]": "Any item that gives access to the water rune temple",
 			"WeaponPoison++Potion[+]": "Any weapon poison++",
 			"WhiteArmour[+]": "Any piece of white armour",
-			"WhiteSheep[+]": "Any breedable white sheep variant",
 			"WhiteWeapon[+]": "Any white melee weapon",
 			"Wingsuit[+]": "Any level of wingsuit",
-			"WinterwoldSheep[+]": "Any breedalbe winterworld sheep variant",
 			"WitchDoctorCamo[+]": "Any piece of the witch doctor camo outfit",
 			"WizardRobes[+]": "Any piece of wizard robes",
 			"WoodcuttingPotion[+]": "Any woodcutting potion",
@@ -242165,16 +241250,17 @@
 			],
 			"AnyFishingSpot[+]": ["Fishing spot (Piscatoris Fishing Colony)", "Fishing spot (barbarian)", "Fishing spot (big fishing net, harpoon)", "Fishing spot (crayfish)", "Fishing spot (frog spawn, eels)", "Fishing spot (ghostly sole)", "Fishing spot (lure, bait)", "Fishing spot (meiyerditch)", "Fishing spot (menaphos)", "Fishing spot (minnow)", "Fishing spot (rocking)", "Fishing spot (slimy eels)", "Fishing spot (small fishing net, bait)", "Fishing spot (waterfall)", "Cavefish shoal", "Rocktail shoal"],
 			"Bank[+]": ["Bank", "Bank boat", "Bank booth", "Bank chest", "Banker"],
+			"Bonfire[+]": ["Player fire", "Bonfire", "Bonfire", "Fire pit (Menaphos)", "Fire (Mazcab)", "Bonfire"],
 			"Cave eel spot[+]": ["Fishing spot (frog spawn, eels)", "Fishing spot (meiyerditch)"],
 			"Coal rock[+]": ["Coal rock", "Coal vein"],
 			"CopperOrTin[+]": ["Copper rock", "Tin rock"],
-			"Cooking object[+]": ["Fire", "Cooking range", "Range", "Clay oven", "Campfire", "Fireplace", "Stove", "Cooking pot", "Sulphur pit", "Player fire", "Oven (City of Um)", "Grill", "Firepit", "Bonfire"],
+			"Cooking object[+]": ["Fire", "Cooking range", "Range", "Clay oven", "Campfire", "Fireplace", "Stove", "Cooking pot", "Sulphur pit", "Player fire", "Oven (City of Um)", "Grill", "Firepit", "Bonfire", "Fire pit (Menaphos)", "Fire (Mazcab)"],
 			"Cooking range[+]": ["Cooking range", "Range", "Stove", "Clay oven", "Oven (City of Um)", "Grill"],
 			"CraftingFurnace[+]": ["Furnace", "Fremennik Furnace"],
 			"CurePatch[+]": ["Allotment", "Flower patch", "Herb patch", "Tree patch", "Fruit tree patch", "Hops patch", "Bush patch"],
 			"Drakolith rock[+]": ["Drakolith rock", "Drakolith vein"],
 			"FarmingPatch[+]": ["Allotment", "Flower patch", "Herb patch", "Potato patch", "Hops patch", "Bush patch", "Tree patch", "Fruit tree patch", "Mushroom patch", "Cactus patch", "Spirit tree patch", "Evil turnip patch", "Nightshade patch", "Calquat patch", "Elder tree patch", "Crystal tree patch", "Vine herb patch", "Vine bush patch", "Vine flower patch", "Fertile soil (patch)", "Money tree patch", "Jade vine patch"],
-			"Fire[+]": ["Fire", "Fireplace", "Player fire", "Campfire", "Bonfire", "Firepit"],
+			"Fire[+]": ["Fire", "Fireplace", "Player fire", "Campfire", "Bonfire", "Firepit", "Fire pit (Menaphos)", "Fire (Mazcab)"],
 			"Fish[+]": ["Fishing spot (minnow)", "Fishing spot (crayfish)", "Fishing spot (small fishing net, bait)"],
 			"Forge[+]": ["Forge", "Fremennik Forge"],
 			"Furnace[+]": ["Furnace", "Lava Furnace", "Fremennik Furnace"],
@@ -242211,7 +241297,10 @@
 		},
 		"objectsPlusNames": {
 			"Anvil[+]": "Any anvil you can forge on",
-			"AnyExcavationSpot[+]": "Any excavation spot where relics can be found",
+			"AnyExcavationSpot[+]": "Any excavation spot where artefacts can be found",
+			"AnyFishingSpot[+]": "Any fishing spot",
+			"Bank[+]": "A bank",
+			"Bonfire[+]": "A bonfire",
 			"Cave eel spot[+]": "Any cave eel fishing spot",
 			"Coal rock[+]": "A coal rock or a coal vein",
 			"CopperOrTin[+]": "A Copper or Tin rock",
@@ -243177,31 +242266,31 @@
 			"CosmicAccess[+]": ["Access the cosmic rune temple with a talisman*", "Access the cosmic rune temple through the abyss*"],
 			"Create a portent[+]": [
 				"Create a ~|portent of restoration I|~",
-				"Create a ~|attuned portent of restoration I|~",
+				"Create an ~|attuned portent of restoration I|~",
 				"Create a ~|portent of restoration II|~",
-				"Create a ~|attuned portent of restoration II|~",
+				"Create an ~|attuned portent of restoration II|~",
 				"Create a ~|portent of restoration III|~",
-				"Create a ~|attuned portent of restoration III|~",
+				"Create an ~|attuned portent of restoration III|~",
 				"Create a ~|portent of restoration IV|~",
-				"Create a ~|attuned portent of restoration IV|~",
+				"Create an ~|attuned portent of restoration IV|~",
 				"Create a ~|portent of restoration V|~",
-				"Create a ~|attuned portent of restoration V|~",
+				"Create an ~|attuned portent of restoration V|~",
 				"Create a ~|portent of restoration VI|~",
-				"Create a ~|attuned portent of restoration VI|~",
+				"Create an ~|attuned portent of restoration VI|~",
 				"Create a ~|portent of restoration VII|~",
-				"Create a ~|attuned portent of restoration VII|~",
+				"Create an ~|attuned portent of restoration VII|~",
 				"Create a ~|portent of restoration VIII|~",
-				"Create a ~|attuned portent of degradation I|~",
+				"Create an ~|attuned portent of degradation I|~",
 				"Create a ~|portent of degradation I|~",
 				"Create a ~|portent of degradation II|~",
 				"Create a ~|portent of restoration IX|~",
-				"Create a ~|attuned portent of degradation II|~",
-				"Create a ~|attuned portent of restoration IX|~",
+				"Create an ~|attuned portent of degradation II|~",
+				"Create an ~|attuned portent of restoration IX|~",
 				"Create a ~|portent of item protection|~",
-				"Create a ~|attuned portent of degradation III|~",
+				"Create an ~|attuned portent of degradation III|~",
 				"Create a ~|portent of degradation III|~",
 				"Create a ~|portent of restoration X|~",
-				"Create a ~|attuned portent of restoration X|~",
+				"Create an ~|attuned portent of restoration X|~",
 				"Create a ~|portent of life|~",
 				"Create a ~|portent of death|~"
 			],
@@ -307201,7 +306290,7 @@
 		},
 		"Farmers' Market": {
 			"Farm totem": true,
-			"Chicken egg (unchecked)": true,
+			"Common white hen (unchecked)": true,
 			"White ewe (unchecked)": true,
 			"White ram (unchecked)": true,
 			"Kandarin cow (unchecked)": true,
@@ -318621,17 +317710,10 @@
 					"1": "Uncommon"
 				}
 			},
-			"CommonBrownBreed": {
-				"Common brown rabbit (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"RellekkanCreamBreed": {
+			"Variant rabbit breeding+": {
 				"Rellekkan cream rabbit (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"PiscatorianCottontailBreed": {
+				},
 				"Piscatorian cottontail rabbit (unchecked)": {
 					"1": "Unknown"
 				}
@@ -318644,32 +317726,21 @@
 					"1": "Always"
 				}
 			},
-			"BandosianBantanBreed": {
-				"Bandosian bantam hen (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"VarrockianRedBreed": {
-				"Varrockian red hen (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"OomlieBreed": {
-				"Oomlie hen (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"CommonWhiteBreed": {
+			"Chicken breeding+": {
 				"Common white hen (unchecked)": {
 					"1": "Unknown"
 				},
 				"Rooster (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"CultivateHetBush": {
-				"Piece of Het": {
-					"1": "Uncommon"
+				},
+				"Oomlie hen (unchecked)": {
+					"1": "Unknown"
+				},
+				"Varrockian red hen (unchecked)": {
+					"1": "Unknown"
+				},
+				"Bandosian bantam hen (unchecked)": {
+					"1": "Unknown"
 				}
 			},
 			"RoseBushYield": {
@@ -318680,7 +317751,7 @@
 					"1": "Rare"
 				},
 				"Piece of Het": {
-					"1": "Rare"
+					"1": "Uncommon"
 				},
 				"Warrior of Het armour": {
 					"1": "Very rare"
@@ -318695,71 +317766,37 @@
 					"1": "Very rare"
 				}
 			},
-			"WhiteSheepBreed": {
+			"Sheep breeding+": {
 				"White ewe (unchecked)": {
 					"1": "Unknown"
 				},
-				"White ram (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"BlackSheepBreed": {
 				"Black ewe (unchecked)": {
 					"1": "Unknown"
 				},
-				"Black ram (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"FallfacedSheepBreed": {
 				"Fallfaced ewe (unchecked)": {
 					"1": "Unknown"
 				},
-				"Fallfaced ram (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"SpringshearedSheepBreed": {
 				"Springsheared ewe (unchecked)": {
 					"1": "Unknown"
 				},
-				"Springsheared ram (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"SummerdownSheepBreed": {
 				"Summerdown ewe (unchecked)": {
 					"1": "Unknown"
 				},
-				"Summerdown ram (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"WinterwoldSheepBreed": {
 				"Winterwold ewe (unchecked)": {
 					"1": "Unknown"
-				},
-				"Winterwold ram (unchecked)": {
-					"1": "Unknown"
 				}
 			},
-			"GreenFrogBreed": {
+			"Frog breeding+": {
 				"Common green frog (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"PhantasmalFrogBreed": {
-				"Phantasmal poison frog (unchecked)": {
+				},
+				"Golden poison frog (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"SkyblueFrogBreed": {
+				},
 				"Sky-blue poison frog (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"GoldenFrogBreed": {
-				"Golden poison frog (unchecked)": {
+				},
+				"Phantasmal poison frog (unchecked)": {
 					"1": "Unknown"
 				}
 			},
@@ -318807,22 +317844,16 @@
 					"1": "Always"
 				}
 			},
-			"KandarinCowBreed": {
+			"Cow breeding+": {
 				"Kandarin cow (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ChocolateCowBreed": {
+				},
 				"Chocolate cow (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"StrawberryCowBreed": {
+				},
 				"Strawberry cow (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"VanillaCowBreed": {
+				},
 				"Vanilla cow (unchecked)": {
 					"1": "Unknown"
 				}
@@ -318835,7 +317866,7 @@
 					"1": "Rare"
 				},
 				"Piece of Het": {
-					"1": "Rare"
+					"1": "Uncommon"
 				},
 				"Warrior of Het armour": {
 					"1": "Very rare"
@@ -318918,14 +317949,6 @@
 				"Spider silk": {
 					"1": "Always"
 				},
-				"Spider fangs": {
-					"1": "Always"
-				}
-			},
-			"SeasonalSpiderOutput": {
-				"Spider silk": {
-					"1": "Always"
-				},
 				"Spider venom": {
 					"1": "Always"
 				},
@@ -318933,32 +317956,22 @@
 					"1": "Always"
 				}
 			},
-			"SpiritSpiderBreed": {
+			"Spider breeding+": {
 				"Spirit spider (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"NightSpiderBreed": {
+				},
 				"Night spider (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"CorpseSpiderBreed": {
+				},
 				"Corpse spider (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"IceSpiderBreed": {
+				},
 				"Ice spider (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"FeverSpiderBreed": {
+				},
 				"Fever spider (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"GiantSpiderBreed": {
+				},
 				"Giant spider (unchecked)": {
 					"1": "Unknown"
 				}
@@ -318971,7 +317984,7 @@
 					"1": "Rare"
 				},
 				"Piece of Het": {
-					"1": "Rare"
+					"1": "Uncommon"
 				},
 				"Warrior of Het armour": {
 					"1": "Very rare"
@@ -319008,63 +318021,43 @@
 					"1": "Always"
 				}
 			},
-			"YakBreed": {
+			"Yak breeding+": {
 				"Fremennik yak (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"SpiritYakBreed": {
+				},
 				"Spirit yak (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"AmphibiousJadinkoBreed": {
+			"Jadinko breeding+": {
+				"Common jadinko (unchecked)": {
+					"1": "Unknown"
+				},
 				"Amphibious jadinko (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"AquaticJadinkoBreed": {
+				},
 				"Aquatic jadinko (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"CamouflagedJadinkoBreed": {
+				},
 				"Camouflaged jadinko (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"CannibalJadinkoBreed": {
+				},
 				"Cannibal jadinko (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"CarrionJadinkoBreed": {
+				},
 				"Carrion jadinko (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"DiseasedJadinkoBreed": {
+				},
 				"Diseased jadinko (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"DraconicJadinkoBreed": {
+				},
 				"Draconic jadinko (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"IgneousJadinkoBreed": {
+				},
 				"Igneous jadinko (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ShadowJadinkoBreed": {
+				},
 				"Shadow jadinko (unchecked)": {
-					"1": "Unknown"
-				}
-			},
-			"CommonJadinkoBreed": {
-				"Common jadinko (unchecked)": {
 					"1": "Unknown"
 				}
 			},
@@ -319150,17 +318143,13 @@
 					"1": "Always"
 				}
 			},
-			"ZanarianZygoBreed": {
+			"Zygomite breeding+": {
 				"Zanarian zygomite (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"DaemonZygoBreed": {
+				},
 				"Daemoncap zygomite (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ArcZygoBreed": {
+				},
 				"Arcspore zygomite (unchecked)": {
 					"1": "Unknown"
 				}
@@ -319270,7 +318259,7 @@
 					"1": "Rare"
 				},
 				"Piece of Het": {
-					"1": "Rare"
+					"1": "Uncommon"
 				},
 				"Warrior of Het armour": {
 					"1": "Very rare"
@@ -319316,187 +318305,137 @@
 					"1": "1/3"
 				}
 			},
-			"FeralDinosaurBreed": {
+			"Varanusaur breeding+": {
 				"Feral dinosaur (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"VenomousDinosaurBreed": {
+				},
 				"Venomous dinosaur (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"RipperDinosaurBreed": {
+				},
 				"Ripper dinosaur (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"ArcaneApoterrasaurBreed": {
+			"Arcane apoterrasaur breed": {
 				"Arcane apoterrasaur (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ApoterrasaurNaturaBreed": {
+				},
 				"Arcane apoterrasaur natura (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ApoterrasaurIratumBreed": {
+				},
 				"Arcane apoterrasaur iratum (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"BrutishDinoBreed": {
+			"Brutish dinosaur breeding+": {
 				"Brutish dinosaur (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"BeachDinoBreed": {
+				},
 				"Beach dinosaur (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ForestDinoBreed": {
+				},
 				"Forest dinosaur (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"GreenSalamanderBreed": {
+			"Salamander breeding+": {
 				"Green salamander (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"OrangeSalamanderBreed": {
+				},
 				"Orange salamander (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"RedSalamanderBreed": {
+				},
 				"Red salamander (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"BlackSalamanderBreed": {
+				},
 				"Black salamander (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"ScimitopsBreed": {
+			"Scimitops breeding+": {
 				"Scimitops (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ScimitopsPalusBreed": {
+				},
 				"Scimitops palus (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ScimitopsBlavumBreed": {
+				},
 				"Scimitops blavum (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"BagradaRexBreed": {
+			"Bagrada rex breed": {
 				"Bagrada rex (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"BagradaNemusBreed": {
+				},
 				"Bagrada nemus (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"BagradaPurpuraBreed": {
+				},
 				"Bagrada purpura (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"SpicatiApoterrasaurBreed": {
+			"Spicati apoterrasaur breeding+": {
 				"Spicati apoterrasaur (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ApoterrasaurTiliaBreed": {
+				},
 				"Spicati apoterrasaur tilia (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ApoterrasaurPurpuraBreed": {
+				},
 				"Spicati apoterrasaur purpura (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"AsciatopsBreed": {
+			"Asciatops breeding+": {
 				"Asciatops (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"AsciatopsActaBreed": {
+				},
 				"Asciatops acta (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"AsciatopsAurumBreed": {
+				},
 				"Asciatops aurum (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"CorbiculaRexBreed": {
+			"Corbicula rex breeding+": {
 				"Corbicula rex (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"CorbiculaGelumBreed": {
+				},
 				"Corbicula gelum (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"CorbiculaMalumBreed": {
+				},
 				"Corbicula malum (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"OculiApoterrasaurBreed": {
+			"Oculi apoterrasaur breeding+": {
 				"Oculi apoterrasaur (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ApoterrasaurOceanumBreed": {
+				},
 				"Oculi apoterrasaur oceanum (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"ApoterrasaurGlaciesBreed": {
+				},
 				"Oculi apoterrasaur glacies (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"MalletopsBreed": {
+			"Malletops breeding+": {
 				"Malletops (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"MalletopsPalusBreed": {
+				},
 				"Malletops palus (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"MalletopsPurpuraBreed": {
+				},
 				"Malletops purpura (unchecked)": {
 					"1": "Unknown"
 				}
 			},
-			"PavosaurusRexBreed": {
+			"Pavosaurus rex breeding+": {
 				"Pavosaurus rex (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"PavosaurusNemusBreed": {
+				},
 				"Pavosaurus nemus (unchecked)": {
 					"1": "Unknown"
-				}
-			},
-			"PavosaurusDesertumBreed": {
+				},
 				"Pavosaurus desertum (unchecked)": {
 					"1": "Unknown"
 				}
