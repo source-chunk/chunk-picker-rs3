@@ -38643,16 +38643,9 @@
 			"Feather ~|bronze darts|~": {
 				"Items": ["Bronze dart tip*", "Feather[+]*"],
 				"Level": 11,
-				"Output": "Bronze dart",
+				"Output": "Bronze darts+",
 				"Primary": true,
 				"Priority": 3
-			},
-			"Feather ~|off-hand bronze darts|~": {
-				"Items": ["Bronze dart tip*", "Feather[+]*"],
-				"Level": 11,
-				"Output": "Off-hand bronze dart",
-				"Primary": true,
-				"Priority": 4
 			},
 			"Craft a ~|clockwork box trap|~": {
 				"Items": ["Box trap*", "Clockwork"],
@@ -38780,16 +38773,9 @@
 			"Feather ~|iron darts|~": {
 				"Items": ["Iron dart tip*", "Feather[+]*"],
 				"Level": 22,
-				"Output": "Iron dart",
+				"Output": "Iron darts+",
 				"Primary": true,
 				"Priority": 1
-			},
-			"Feather ~|off-hand iron darts|~": {
-				"Items": ["Iron dart tip*", "Feather[+]*"],
-				"Level": 22,
-				"Output": "Off-hand iron dart",
-				"Primary": true,
-				"Priority": 2
 			},
 			"Fletch a ~|willow stock|~": {
 				"Items": ["Willow logs*", "Knife"],
@@ -38953,16 +38939,9 @@
 			"Feather ~|steel darts|~": {
 				"Items": ["Steel dart tip*", "Feather[+]*"],
 				"Level": 37,
-				"Output": "Steel dart",
+				"Output": "Steel darts+",
 				"Primary": true,
 				"Priority": 1
-			},
-			"Feather ~|off-hand steel darts|~": {
-				"Items": ["Steel dart tip*", "Feather[+]*"],
-				"Level": 37,
-				"Output": "Off-hand steel dart",
-				"Primary": true,
-				"Priority": 2
 			},
 			"Tip ~|black brutal|~ arrows": {
 				"Items": ["Black nails*", "Flighted ogre arrow*"],
@@ -39172,16 +39151,9 @@
 			"Feather ~|mithril darts|~": {
 				"Items": ["Mithril dart tip*", "Feather[+]*"],
 				"Level": 52,
-				"Output": "Mithril dart",
+				"Output": "Mithril darts+",
 				"Primary": true,
 				"Priority": 2
-			},
-			"Feather ~|off-hand mithril darts|~": {
-				"Items": ["Mithril dart tip*", "Feather[+]*"],
-				"Level": 52,
-				"Output": "Off-hand mithril dart",
-				"Primary": true,
-				"Priority": 3
 			},
 			"Fletch an ~|acadia stock|~": {
 				"Items": ["Acadia logs*", "Knife"],
@@ -39458,16 +39430,9 @@
 			"Feather ~|adamant darts|~": {
 				"Items": ["Adamant dart tip*", "Feather[+]*"],
 				"Level": 67,
-				"Output": "Adamant dart",
+				"Output": "Adamant darts+",
 				"Primary": true,
 				"Priority": 1
-			},
-			"Feather ~|off-hand adamant darts|~": {
-				"Items": ["Adamant dart tip*", "Feather[+]*"],
-				"Level": 67,
-				"Output": "Off-hand adamant dart",
-				"Primary": true,
-				"Priority": 2
 			},
 			"Fletch ~|shafts|~ using yew logs": {
 				"Items": ["Yew logs*", "Knife"],
@@ -39795,16 +39760,9 @@
 			"Feather ~|rune darts|~": {
 				"Items": ["Rune dart tip*", "Feather[+]*"],
 				"Level": 81,
-				"Output": "Rune dart",
+				"Output": "Rune darts+",
 				"Primary": true,
 				"Priority": 1
-			},
-			"Feather ~|off-hand rune darts|~": {
-				"Items": ["Rune dart tip*", "Feather[+]*"],
-				"Level": 81,
-				"Output": "Off-hand rune dart",
-				"Primary": true,
-				"Priority": 2
 			},
 			"Fletch a ~|magic stock|~": {
 				"Items": ["Magic logs*", "Knife"],
@@ -40228,33 +40186,17 @@
 				"Items": ["Ancient bones*", "Ascension shard*"],
 				"Level": 92,
 				"Objects": ["Port workshop"],
-				"Output": "Death Lotus dart",
+				"Output": "Death Lotus darts+",
 				"Primary": true,
 				"Priority": 8
-			},
-			"Fletch ~|off-hand Death Lotus darts|~": {
-				"Items": ["Ancient bones*", "Ascension shard*"],
-				"Level": 92,
-				"Objects": ["Port workshop"],
-				"Output": "Off-hand Death Lotus dart",
-				"Primary": true,
-				"Priority": 9
 			},
 			"Fletch ~|elite Death Lotus darts|~": {
 				"Items": ["Lacquer*", "Death Lotus dart*", "Death lotus extract*"],
 				"Level": 92,
 				"Objects": ["Port workshop"],
-				"Output": "Elite Death Lotus dart",
+				"Output": "Elite Death Lotus darts+",
 				"Primary": true,
 				"Priority": 10
-			},
-			"Fletch ~|off-hand elite Death Lotus darts|~": {
-				"Items": ["Lacquer*", "Off-hand Death Lotus dart*", "Death lotus extract*"],
-				"Level": 92,
-				"Objects": ["Port workshop"],
-				"Output": "Off-hand elite Death Lotus dart",
-				"Primary": true,
-				"Priority": 11
 			},
 			"Tip ~|pearl bakriminel bolts|~": {
 				"Items": ["Bakriminel bolts*", "Pearl bolt tips*"],
@@ -40333,16 +40275,9 @@
 			"Feather ~|dragon darts|~": {
 				"Items": ["Dragon dart tip*", "Feather[+]*"],
 				"Level": 95,
-				"Output": "Dragon dart",
+				"Output": "Dragon darts+",
 				"Primary": true,
 				"Priority": 1
-			},
-			"Feather ~|off-hand dragon darts|~": {
-				"Items": ["Dragon dart tip*", "Feather[+]*"],
-				"Level": 95,
-				"Output": "Off-hand dragon dart",
-				"Primary": true,
-				"Priority": 2
 			},
 			"Create a ~|scrimshaw of ranging|~": {
 				"Items": ["Ancient bones*"],
@@ -320202,6 +320137,86 @@
 				},
 				"ForgottenPaintingPiece+": {
 					"1": "1/15"
+				}
+			},
+			"Bronze darts+": {
+				"Bronze dart": {
+					"1": "Always"
+				},
+				"Off-hand bronze dart": {
+					"1": "Always"
+				}
+			},
+			"Iron darts+": {
+				"Iron dart": {
+					"1": "Always"
+				},
+				"Off-hand iron dart": {
+					"1": "Always"
+				}
+			},
+			"Steel darts+": {
+				"Steel dart": {
+					"1": "Always"
+				},
+				"Off-hand steel dart": {
+					"1": "Always"
+				}
+			},
+			"Black darts+": {
+				"Black dart": {
+					"1": "Always"
+				},
+				"Off-hand black dart": {
+					"1": "Always"
+				}
+			},
+			"Mithril darts+": {
+				"Mithril dart": {
+					"1": "Always"
+				},
+				"Off-hand mithril dart": {
+					"1": "Always"
+				}
+			},
+			"Adamant darts+": {
+				"Adamant dart": {
+					"1": "Always"
+				},
+				"Off-hand adamant dart": {
+					"1": "Always"
+				}
+			},
+			"Rune darts+": {
+				"Rune dart": {
+					"1": "Always"
+				},
+				"Off-hand rune dart": {
+					"1": "Always"
+				}
+			},
+			"Dragon darts+": {
+				"Dragon dart": {
+					"1": "Always"
+				},
+				"Off-hand dragon dart": {
+					"1": "Always"
+				}
+			},
+			"Death Lotus darts+": {
+				"Death Lotus dart": {
+					"1": "Always"
+				},
+				"Off-hand Death Lotus dart": {
+					"1": "Always"
+				}
+			},
+			"Elite Death Lotus darts+": {
+				"Elite Death Lotus dart": {
+					"1": "Always"
+				},
+				"Off-hand Elite Death Lotus dart": {
+					"1": "Always"
 				}
 			}
 		},
