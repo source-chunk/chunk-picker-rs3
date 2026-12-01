@@ -319,25 +319,24 @@ const modalContents = {
     `,
     'patchNotesModal': `
         <div id="patch-notes-title" class="patch-notes-title noscroll">Patch Notes</div>
-        <div id="patch-notes-subtitle" class="patch-notes-subtitle noscroll">May 31, 2026 (6.9.48.1)</div>
+        <div id="patch-notes-subtitle" class="patch-notes-subtitle noscroll">Dec 2nd, 2026 (6.10.12.1)</div>
         <div id="patch-notes-data" class="patch-notes-data noscroll">
             <div><i>Note that not every update to the Chunk Picker has a corresponding Patch Notes entry. Check out the <a class='noscroll link' href='https://github.com/source-chunk/chunk-picker-rs3/commits/gh-pages/' target='_blank'>Github Repository</a> to see when the Chunk Picker was last updated.</i></div>
             <br />
             <h2 class='noscroll'>Major Changes & New Features</h2>
             <ul class='noscroll'>
-                <li class='noscroll'><b>BIS overhaul</b> - The BIS calculation has been overhauled in order to fit the RS3 combat system better. Previously, we were using the following formula, inspired by the original OSRS Power Approximation Quotient (PAQ):
-				<br /><br /><img style="width: 80%;display: flex;margin: auto;" src="https://i.imgur.com/Vx0JjSn.png" /><br /><i style="display:block;text-align: center;">The old PAQ formulae</i></li>
-				<br />A quirk of RS3 is that off-handed weapon accuracy never matters, so the PAQ for off-hand weapons was just equal to their ability damage value.
-				<br /><br />This formula was impractical for our game because of the way the accuracy and ability damage of weapons scales. In effect, ability damage scales linearly with weapon tier, whereas accuracy scales with the <b>cube</b> of the weapon tier. This means that the accuracy term far outweighs the ability damage, despite ultimately being less relevant to increasing your damage.
-				<br /><br />To bring the BIS calc of our picker more in-line with the actual power level of items, we've moved to calculations based on <b>weapon tier</b> instead of individual stats:
-				<br /><img style="width: 80%;display: flex;margin: auto;" src="https://i.imgur.com/qMVhPne.png" /><br /><i style="display:block;text-align: center;">The new PAQ formulae</i></li>
-				<br />Where accuracy gets scaled down slightly since generally, in the current state of the game, it has a lower impact on DPS. Most monsters have low enough defence that you can hit 100% damage potential quite easily.
-				<br />The "PT" term stands for "Power Term". It's calculated as follows:
-				<li class='noscroll'>If the weapon is augmentable and the Invention Guild is unlocked, add 10 to the Power Term.</li>
-				<li class='noscroll'>If the weapon has a special attack, add 2 to the Power Term.</li>
-				<li class='noscroll'>If the weapon has a passive <b>that is always relevant</b>, add 5 to the Power Term.</li>
-				<br />We're only counting passives that are always or almost always relevant (e.g. poison passive on the wyvern crossbow, the bleed increase on the Masterwork Spear of Annihilation) to stick to the spirit of the OSRS PAQ, that is, to show you the best-in-slot "general use" weapon.
-				<br /><br />At present, these changes <b>do not affect armour pieces.</b> Armour augmentability and set effects are something I'd like to implement in the future as well, but they are out of scope for this update.
+                <li class='noscroll'><b>Return of the Empty Toolbelt</b> - With the Remastered Journey (part 1) update, the toolbelt is now empty for new accounts.
+				<ul class='noscroll'>
+					<li class='noscroll'>All tasks (including Skill Tasks, Quest Tasks, and Achievement Tasks) have been updated to now require the appropriate tools. </li>
+					<li class='noscroll'>If you're using an existing picker map, please make sure to <b>manually add your toolbelted tools</b>!</li>
+					<li class='noscroll'><b>A new rule</b> has also been added to the "Overall Skill" section, which will automatically add the tutorial tools to your picker.</li>
+					<li class='noscroll'>Necessarily, since the toolbelt has been default-filled for the past decade, I've had to make a handful of <b>"intuitive assumptions"</b> about the tool requirements for content released in that period of time.
+					<br>If you find any tasks that have been implemented wrong, be that due to them missing required tools or due to them wrongfully requiring tools in the picker, please report it as a bug using the in-picker report feature (top right btw)!</li>
+				</ul></li>
+				<li class='noscroll'><b>Updated world map</b> - The entire world map has been manually updated to the most recent in-game version.
+				<br><br>Please do note that Anachronia was shifted down and to the left one (1) chunk a couple of patches ago. If you have any chunks unlocked on the island, you'll need to manually re-adjust them.</li>
+				<li class='noscroll'><b>The Remastered Journey is huge and touches on a vast amount of content.</b> The day-of-release picker update has in large part been prepared beforehand going by the different previews we've been given in the weeks preceding. 
+				<br><br>I'll be spending the next weeks implementing and further investigating any (hidden) changes to the game that came along with this update. If you'd like to help out in that endeavour, please feel free to report any undocumented changes you come across using the bug report button (again, top right btw)!</li>
 			</ul>
             <h3 class='noscroll'>As always, if you experience any issues with your map or anything wrong related to this update, please contact me on Discord at <i class='noscroll hover-copy' onclick="navigator.clipboard.writeText('whitecatblack')">whitecatblack  <i class="fa-solid fa-copy noscroll"></i></i> or submit a bug report <a class='noscroll link' href='https://docs.google.com/forms/d/e/1FAIpQLSdw8Eg-NvwPCAX3zxTSJPKtnSFUxDlrqkKGrrTc3pzbYkvCRg/viewform?usp=sf_link' target='_blank'>here</a>.</h3>
             <h4><a href='?patch-notes' target="_blank">Patch Notes Archive</a></h4>

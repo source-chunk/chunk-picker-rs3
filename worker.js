@@ -3902,6 +3902,7 @@ let calcChallengesWork = function(chunks, baseChunkData, oldTempItemSkill) {
 	let shops = {...baseChunkData['shops']};
     let valids = {};
     let wrongThings = [];
+	let toolLevelChallenges = {};
     extraOutputItems = {};
     multiTasks = {};
     craftedBisOverride = {};

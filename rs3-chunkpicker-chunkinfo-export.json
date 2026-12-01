@@ -111289,7 +111289,7 @@
 			},
 			"~|Fremennik Achievements#Elite|~ First Stryke": {
 				"Description": "Kill an ice strykewyrm (you do not need to be assigned these as your slayer target to complete this Task).",
-				"Chunks": ["Ice strykewyrm cave"],
+				"Monsters": ["Ice strykewyrm"],
 				"Skills": {
 					"Slayer": 93
 				},
@@ -265247,6 +265247,12 @@
 			"Bronze spear": {
 				"1": "4/128"
 			},
+			"Bronze sword": {
+				"1 (F2P)": "2/128"
+			},
+			"Bronze off hand sword": {
+				"1 (F2P)": "2/128"
+			},
 			"Bronze square shield": {
 				"1": "3/128"
 			},
@@ -265361,6 +265367,12 @@
 			"Bronze spear": {
 				"1": "9/128"
 			},
+			"Bronze sword": {
+				"1": "9/256"
+			},
+			"Bronze off hand sword": {
+				"1": "9/256"
+			},
 			"Bronze scimitar": {
 				"1": "1/128"
 			},
@@ -265460,6 +265472,12 @@
 			},
 			"Bronze spear": {
 				"1": "9/128"
+			},
+			"Bronze sword": {
+				"1": "9/256"
+			},
+			"Bronze off hand sword": {
+				"1": "9/256"
 			},
 			"Bronze scimitar": {
 				"1": "1/128"
@@ -265654,6 +265672,12 @@
 			"Bronze spear": {
 				"1": "4/128"
 			},
+			"Bronze sword": {
+				"1": "2/128"
+			},
+			"Bronze off hand sword": {
+				"1": "2/128"
+			},
 			"Bronze kiteshield": {
 				"1": "1/128"
 			},
@@ -265774,10 +265798,10 @@
 			"Bronze spear": {
 				"1": "9/101"
 			},
-			"Bronze dagger": {
+			"Bronze sword": {
 				"1": "5/202"
 			},
-			"Bronze off hand dagger": {
+			"Bronze off hand sword": {
 				"1": "5/202"
 			},
 			"Bronze full helm": {
@@ -333477,7 +333501,7 @@
 			"Lava strykewyrm": {
 				"Searing ashes": {
 					"1": "Always",
-					"5 (noted)": "8/128"
+					"2 (noted)": "8/128"
 				},
 				"Wyrm spike": {
 					"1": "1/12288"

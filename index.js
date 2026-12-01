@@ -1631,7 +1631,7 @@ let topbarElements = {
 
 let currentVersion = '6.10.10';
 let currentEnforcedVersion = '6.9.45';
-let patchNotesVersion = '6.9.48';
+let patchNotesVersion = '6.10.12.1';
 let updateLevel = 'createdPOF-fix';
 
 // Patreon Test Server Data
