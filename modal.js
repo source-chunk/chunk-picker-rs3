@@ -335,7 +335,7 @@ const modalContents = {
 				</ul></li>
 				<li class='noscroll'><b>Updated world map</b> - The entire world map has been manually updated to the most recent in-game version.
 				<br><br>Please do note that Anachronia was shifted down and to the left one (1) chunk a couple of patches ago. If you have any chunks unlocked on the island, you'll need to manually re-adjust them.</li>
-				<li class='noscroll'><b>The Remastered Journey is huge and touches on a vast amount of content.</b> The day-of-release picker update has in large part been prepared beforehand going by the different previews we've been given in the weeks preceding. 
+				<li class='noscroll'><b>The Remastered Journey is huge and touches on a vast amount of content.</b> The day-of-release picker update includes everything that's been prepared beforehand going by the different previews we've been given in the weeks preceding. 
 				<br><br>I'll be spending the next weeks implementing and further investigating any (hidden) changes to the game that came along with this update. If you'd like to help out in that endeavour, please feel free to report any undocumented changes you come across using the bug report button (again, top right btw)!</li>
 			</ul>
             <h3 class='noscroll'>As always, if you experience any issues with your map or anything wrong related to this update, please contact me on Discord at <i class='noscroll hover-copy' onclick="navigator.clipboard.writeText('whitecatblack')">whitecatblack  <i class="fa-solid fa-copy noscroll"></i></i> or submit a bug report <a class='noscroll link' href='https://docs.google.com/forms/d/e/1FAIpQLSdw8Eg-NvwPCAX3zxTSJPKtnSFUxDlrqkKGrrTc3pzbYkvCRg/viewform?usp=sf_link' target='_blank'>here</a>.</h3>

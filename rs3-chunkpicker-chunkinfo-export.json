@@ -20410,7 +20410,7 @@
 				"Priority": 3
 			},
 			"Fletch a ~|birdhouse|~": {
-				"Items": ["Logs*", "Clockwork", "Knife"],
+				"Items": ["Logs*", "Clockwork"],
 				"Level": 5,
 				"Skills": {
 					"Fletching": 10
@@ -20539,7 +20539,7 @@
 				"Not F2P": true
 			},
 			"Fletch an ~|oak birdhouse|~": {
-				"Items": ["Oak logs*", "Clockwork", "Knife"],
+				"Items": ["Oak logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Fletching": 10
@@ -21267,7 +21267,7 @@
 				"Partial": true
 			},
 			"Fletch a ~|willow birdhouse|~": {
-				"Items": ["Willow logs*", "Clockwork", "Knife"],
+				"Items": ["Willow logs*", "Clockwork"],
 				"Level": 20,
 				"Skills": {
 					"Fletching": 10
@@ -21679,7 +21679,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|teak birdhouse|~": {
-				"Items": ["Teak logs*", "Clockwork", "Knife"],
+				"Items": ["Teak logs*", "Clockwork"],
 				"Level": 30,
 				"Skills": {
 					"Fletching": 10
@@ -22189,7 +22189,7 @@
 				"Priority": 9
 			},
 			"Fletch a ~|maple birdhouse|~": {
-				"Items": ["Maple logs*", "Clockwork", "Knife"],
+				"Items": ["Maple logs*", "Clockwork"],
 				"Level": 40,
 				"Skills": {
 					"Fletching": 10
@@ -22672,7 +22672,7 @@
 				"Partial": true
 			},
 			"Fletch an ~|acadia birdhouse|~": {
-				"Items": ["Acadia logs*", "Clockwork", "Knife"],
+				"Items": ["Acadia logs*", "Clockwork"],
 				"Level": 50,
 				"Skills": {
 					"Fletching": 10
@@ -23197,7 +23197,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|mahogany birdhouse|~": {
-				"Items": ["Mahogany logs*", "Clockwork", "Knife"],
+				"Items": ["Mahogany logs*", "Clockwork"],
 				"Level": 60,
 				"Skills": {
 					"Fletching": 10
@@ -23568,7 +23568,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|yew birdhouse|~": {
-				"Items": ["Yew logs*", "Clockwork", "Knife"],
+				"Items": ["Yew logs*", "Clockwork"],
 				"Level": 70,
 				"Skills": {
 					"Fletching": 10
@@ -24209,7 +24209,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|magic birdhouse|~": {
-				"Items": ["Magic logs*", "Clockwork", "Knife"],
+				"Items": ["Magic logs*", "Clockwork"],
 				"Level": 80,
 				"Skills": {
 					"Fletching": 10
@@ -24998,7 +24998,7 @@
 				"Priority": 30
 			},
 			"Fletch an ~|elder birdhouse|~": {
-				"Items": ["Elder logs*", "Clockwork", "Knife"],
+				"Items": ["Elder logs*", "Clockwork"],
 				"Level": 90,
 				"Skills": {
 					"Fletching": 10
@@ -25621,7 +25621,7 @@
 				"Partial": true
 			},
 			"Fletch an ~|eternal magic birdhouse|~": {
-				"Items": ["Eternal magic logs*", "Clockwork", "Knife"],
+				"Items": ["Eternal magic logs*", "Clockwork"],
 				"Level": 100,
 				"Skills": {
 					"Fletching": 10
@@ -38505,7 +38505,7 @@
 				"Priority": 5
 			},
 			"Fletch a ~|birdhouse|~": {
-				"Items": ["Logs*", "Clockwork", "Knife"],
+				"Items": ["Logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 5
@@ -38516,7 +38516,7 @@
 				"Not F2P": true
 			},
 			"Fletch an ~|oak birdhouse|~": {
-				"Items": ["Oak logs*", "Clockwork", "Knife"],
+				"Items": ["Oak logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 10
@@ -38527,7 +38527,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|willow birdhouse|~": {
-				"Items": ["Willow logs*", "Clockwork", "Knife"],
+				"Items": ["Willow logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 20
@@ -38538,7 +38538,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|teak birdhouse|~": {
-				"Items": ["Teak logs*", "Clockwork", "Knife"],
+				"Items": ["Teak logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 30
@@ -38549,7 +38549,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|maple birdhouse|~": {
-				"Items": ["Maple logs*", "Clockwork", "Knife"],
+				"Items": ["Maple logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 40
@@ -38560,7 +38560,7 @@
 				"Not F2P": true
 			},
 			"Fletch an ~|acadia birdhouse|~": {
-				"Items": ["Acadia logs*", "Clockwork", "Knife"],
+				"Items": ["Acadia logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 50
@@ -38571,7 +38571,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|mahogany birdhouse|~": {
-				"Items": ["Mahogany logs*", "Clockwork", "Knife"],
+				"Items": ["Mahogany logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 60
@@ -38582,7 +38582,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|yew birdhouse|~": {
-				"Items": ["Yew logs*", "Clockwork", "Knife"],
+				"Items": ["Yew logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 70
@@ -38593,7 +38593,7 @@
 				"Not F2P": true
 			},
 			"Fletch a ~|magic birdhouse|~": {
-				"Items": ["Magic logs*", "Clockwork", "Knife"],
+				"Items": ["Magic logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 80
@@ -38604,7 +38604,7 @@
 				"Not F2P": true
 			},
 			"Fletch an ~|elder birdhouse|~": {
-				"Items": ["Elder logs*", "Clockwork", "Knife"],
+				"Items": ["Elder logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 90
@@ -38615,7 +38615,7 @@
 				"Not F2P": true
 			},
 			"Fletch an ~|eternal magic birdhouse|~": {
-				"Items": ["Eternal magic logs*", "Clockwork", "Knife"],
+				"Items": ["Eternal magic logs*", "Clockwork"],
 				"Level": 10,
 				"Skills": {
 					"Crafting": 10
@@ -129114,7 +129114,9 @@
 					"Stormguard gerege",
 					"Wingsuit v1",
 					"'Friendship bracelet'",
-					"Double ammo mould"
+					"Double ammo mould",
+					"Incense burner",
+					"Tongs"
 				],
 				"Skills": {
 					"Archaeology": 95,
@@ -201743,7 +201745,8 @@
 						"Guard (Falador)": 10
 					},
 					"Spawn": {
-						"Bronze pickaxe": 1
+						"Bronze pickaxe": 1,
+						"Tongs": 1
 					},
 					"Shop": {
 						"Artisans' Workshop Reward Shop": true,
@@ -302679,6 +302682,9 @@
 			"Slayer Equipment": {
 				"13111": [{
 					"~|Unwelcome Guests|~ Complete the quest": "Quest"
+				}],
+				"13358-1": [{
+					"~|Smoking Kills|~ Complete the quest": "Quest"
 				}]
 			},
 			"Slayer Equipment^Unfinished broad bolts": {
