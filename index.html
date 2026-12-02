@@ -9,7 +9,7 @@
 
     gtag('config', 'G-8P0V9GSFJ2');
   </script>
-  <link rel="stylesheet" href="./index.css?v=6.10.12" />
+  <link rel="stylesheet" href="./index.css?v=6.10.13" />
   <meta charset="UTF-8">
   <meta name="description" content="The Chunk Picker RS3 is an all-in-one companion tool to the Runescape 3 unofficial gamemode: OneChunkMan. The site allows you to randomly roll chunks, get chunk tasks, and track and share your progress with others.">
   <meta name="author" content="Source Chunk">
@@ -58,14 +58,14 @@
 <span style="font-family: Roboto Condensed; visibility: hidden">Roboto Condensed</span>
 
 <img class='background-img' draggable='false' src='./Background-chunk.PNG' />
-<img id='mapImg' style="display:none" src='./runescape_world_map.png?v=6.10.12' />
+<img id='mapImg' style="display:none" src='./runescape_world_map.png?v=6.10.13' />
 
 <div class='loading'><div class='loading-inner'></div><div class='loading-hint-1'>Chunk Picker RS3</div><div class='loading-hint-2'></div></div>
 
 <div class='body' data-role="page" ondragstart="() => {return false;}" ondrop="() => {return false;}">
-  <script src="./tooltip.js?v=6.10.12"></script>
-  <script src="./modal.js?v=6.10.12"></script>
-  <script src="./index.js?v=6.10.12"></script>
+  <script src="./tooltip.js?v=6.10.13"></script>
+  <script src="./modal.js?v=6.10.13"></script>
+  <script src="./index.js?v=6.10.13"></script>
   <ul class='active-context-menu'>
     <li onclick="switchActiveContext(event, 'backlog')">Backlog</li>
     <li onclick="switchActiveContext(event, 'backlog note')">Backlog Options</li>
@@ -427,8 +427,10 @@
       </p>
       <br />
       <span class='password-line'><input class='pin new' placeholder='Password' type='password' /><span class='show-eye' onclick="toggleChangePinCreateVis()"><i class="change-pin-eye0 fa-solid fa-eye"></i></span></span>
+      <div class='create-pin-err'>Invalid password.</div>
       <div class='home text'>Re-type Password</div>
       <span class='password-line'><input class='pin2 new' placeholder='Re-type Password' type='password' /><span class='show-eye' onclick="toggleChangePinConfirmCreateVis()"><i class="change-pin-eye02 fa-solid fa-eye"></i></span></span>
+      <div class='create-pin-2-err'>Passwords must match.</div>
       <p class='password-reqs'>
         <b>Passwords must be between 4 and 16 letters long, and can consist of uppercase letters, lowercase letters, numbers, and special characters.</b>
       </p>
@@ -472,8 +474,10 @@
     <div class='pin-err'>Password is incorrect.</div>
     <div class='home text2'>New password:</div>
     <span class='password-line'><input class='pin old2 second' placeholder='Password' type='password' /><span class='show-eye' onclick="toggleChangePinNewVis()"><i class="change-pin-eye2 fa-solid fa-eye"></i></span></span>
+    <div class='new-pin-err'>Invalid password.</div>
     <div class='home text2'>Re-type new password:</div>
     <span class='password-line'><input class='pin old2 third' placeholder='Re-type Password' type='password' /><span class='show-eye' onclick="toggleChangePin2NewVis()"><i class="change-pin-eye3 fa-solid fa-eye"></i></span></span>
+    <div class='new-pin-2-err'>Passwords must match.</div>
     <p class='password-reqs'>
       <b>Passwords must be between 4 and 16 letters long, and can consist of uppercase letters, lowercase letters, numbers, and special characters.</b>
     </p>
