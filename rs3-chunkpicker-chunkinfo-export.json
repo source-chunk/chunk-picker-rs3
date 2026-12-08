@@ -10279,7 +10279,7 @@
 		    },
 			"Unlock and use the ~|Vital Drain|~ ability": {
 				"Category": ["Unlock Abilities", "Sigil Abilities"],
-				"Items": ["Vital drain ability codex"],
+				"Items": ["Vital Drain ability codex"],
 				"Level": 74,
 				"Primary": false,
 				"Priority": 1
@@ -10357,9 +10357,9 @@
 		        "Priority": 11
 
 		    },
-			"Unlock and use the ~|Vampyric Slayer|~ ability": {
+			"Unlock and use the ~|Vampyre Slayer|~ ability": {
 				"Category": ["Unlock Abilities", "Sigil Abilities"],
-				"Items": ["Vampyric slayer ability codex"],
+				"Items": ["Vampyre Slayer ability codex"],
 				"Level": 82,
 				"Primary": false,
 				"Priority": 1
@@ -13362,7 +13362,7 @@
 				"Primary": true,
 				"Priority": 5
 			},
-			"Construct a ~|banquet|~": {
+			"Construct a ~|banquet table|~": {
 				"Category": ["InsidePOH Primary"],
 				"Items": ["Mahogany plank*", "Gold leaf*", "Steel bar*", "Saw", "Hammer"],
 				"Objects": ["Furniture workbench"],
@@ -29607,24 +29607,24 @@
 				"Output": "Senntisten scroll",
 				"NoPet": true
 			},
-			"Weave a ~|sanguine offering ability codex|~": {
+			"Weave a ~|Sanguine Offering ability codex|~": {
 				"Items": ["Remnant energy*", "Crimson ichor*"],
 				"Level": 65,
-				"Output": "Sanguine offering ability codex",
+				"Output": "Sanguine Offering ability codex",
 				"Primary": true,
 				"Priority": 4
 			},
-			"Weave a ~|vampyric slayer ability codex|~": {
+			"Weave a ~|Vampyre Slayer ability codex|~": {
 				"Items": ["Remnant energy*", "Crimson ichor*"],
 				"Level": 65,
-				"Output": "Vampyric slayer ability codex",
+				"Output": "Vampyre Slayer ability codex",
 				"Primary": true,
 				"Priority": 5
 			},
-			"Weave a ~|vital drain ability codex|~": {
+			"Weave a ~|Vital Drain ability codex|~": {
 				"Items": ["Remnant energy*", "Crimson ichor*"],
 				"Level": 65,
-				"Output": "Vital drain ability codex",
+				"Output": "Vital Drain ability codex",
 				"Primary": true,
 				"Priority": 6
 			},
@@ -52809,8 +52809,8 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Wield a ~|Legatus's Emberstaff|~": {
-				"Items": ["Legatus's Emberstaff"],
+			"Wield a ~|legatus's emberstaff|~": {
+				"Items": ["Legatus's emberstaff"],
 				"Level": 90,
 				"Primary": false,
 				"Priority": 13,
@@ -53187,9 +53187,9 @@
 				"Primary": true,
 				"Priority": 4
 			},
-			"Unlock and use the ~|Sanguine offering|~ ability": {
+			"Unlock and use the ~|Sanguine Offering|~ ability": {
 				"Category": ["Unlock Abilities", "Sigil Abilities"],
-				"Items": ["Sanguine offering ability codex"],
+				"Items": ["Sanguine Offering ability codex"],
 				"Level": 96,
 				"Primary": false,
 				"Priority": 5
@@ -54084,8 +54084,8 @@
 				"Output": "Ensouled spectral lens",
 				"Priority": 12
 			},
-			"Equip ~|The Devourer's Nexus|~": {
-				"Items": ["The Devourer's Nexus"],
+			"Equip ~|The Devourer's nexus|~": {
+				"Items": ["The Devourer's nexus"],
 				"Level": 80,
 				"Primary": false,
 				"Priority": 13,
@@ -141229,7 +141229,7 @@
 				"Requirements": {
 					"Constitution": 74
 				},
-				"Items": ["Vital drain ability codex"],
+				"Items": ["Vital Drain ability codex"],
 				"NoBoost": true
 			},
 			"(Sigil) Unlock the ~|Dragon Slayer|~ ability": {
@@ -141247,13 +141247,13 @@
 				"Label": "Unlockable Abilities",
 				"Items": ["Undead Slayer ability codex"]
 			},
-			"(Sigil) Unlock the ~|Vampyric Slayer|~ ability": {
+			"(Sigil) Unlock the ~|Vampyre Slayer|~ ability": {
 				"Category": ["Unlock Abilities", "Sigil Abilities"],
 				"Label": "Unlockable Abilities",
 				"Requirements": {
 					"Constitution": 82
 				},
-				"Items": ["Vampyric slayer ability codex"],
+				"Items": ["Vampyre Slayer ability codex"],
 				"NoBoost": true
 			},
 			"(Sigil) Unlock the ~|Golden Touch|~ ability": {
@@ -141265,13 +141265,13 @@
 				"Items": ["Golden Touch ability codex"],
 				"NoBoost": true
 			},
-			"(Sigil) Unlock the ~|Sanguine offering|~ ability": {
+			"(Sigil) Unlock the ~|Sanguine Offering|~ ability": {
 				"Category": ["Unlock Abilities", "Sigil Abilities"],
 				"Label": "Unlockable Abilities",
 				"Requirements": {
 					"Magic": 96
 				},
-				"Items": ["Sanguine offering ability codex"],
+				"Items": ["Sanguine Offering ability codex"],
 				"NoBoost": true
 			},
 			"Unlock the ~|Knight Waves training ground|~ prayers": {
@@ -141394,10 +141394,10 @@
 				"Label": "Skilling Collection Log",
 				"Items": ["Gloomfire bow"]
 			},
-			"(Heists) Obtain a ~|Legatus's Emberstaff|~": {
+			"(Heists) Obtain a ~|legatus's emberstaff|~": {
 				"Category": ["Skilling Collection Log"],
 				"Label": "Skilling Collection Log",
-				"Items": ["Legatus's Emberstaff"]
+				"Items": ["Legatus's emberstaff"]
 			},
 			"(Heists) Obtain ~|Misalionar's death mask|~": {
 				"Category": ["Skilling Collection Log"],
@@ -143096,10 +143096,10 @@
 				"Label": "Boss Collection Log",
 				"Items": ["Devourer's Guard"]
 			},
-			"(Amascut, the Devourer) Obtain ~|The Devourer's Nexus|~": {
+			"(Amascut, the Devourer) Obtain ~|The Devourer's nexus|~": {
 				"Category": ["Boss Collection Log"],
 				"Label": "Boss Collection Log",
-				"Items": ["The Devourer's Nexus"]
+				"Items": ["The Devourer's nexus"]
 			},
 			"(Amascut, the Devourer) Obtain ~|Tumeken's Light|~": {
 				"Category": ["Boss Collection Log"],
@@ -149043,7 +149043,7 @@
 					"~|Combat Mastery achievements#Hard|~ Thrashing Around": "Diary",
 					"~|Combat Mastery achievements#Hard|~ I Think You Forgot Something": "Diary",
 					"~|Combat Mastery achievements#Hard|~ Time Flies III": "Diary",
-					"~|Combat Mastery achievements#Hard|~ T'is But a Flesh Wound": "Diary",
+					"~|Combat Mastery achievements#Hard|~ 'Tis But a Flesh Wound": "Diary",
 					"~|Combat Mastery achievements#Hard|~ Too Close for Comfort": "Diary",
 					"~|Combat Mastery achievements#Hard|~ Too Mushroom I": "Diary",
 					"~|Combat Mastery achievements#Hard|~ Too Hot To Touch": "Diary",
@@ -237021,7 +237021,7 @@
 				"Staff of darkness",
 				"Obliteration",
 				"Noxious staff",
-				"Legatus's Emberstaff",
+				"Legatus's emberstaff",
 				"Ruinous staff",
 				"Staff of Sliske",
 				"Fractured Staff of Armadyl",
@@ -246274,7 +246274,7 @@
 			"Devourer's Guard": {
 				"1": "1/4800"
 			},
-			"The Devourer's Nexus": {
+			"The Devourer's nexus": {
 				"1": "1/750"
 			},
 			"Tumeken's Light": {
@@ -345568,7 +345568,7 @@
 				"Gloomfire bow": {
 					"1": "1/108"
 				},
-				"Legatus's Emberstaff": {
+				"Legatus's emberstaff": {
 					"1": "1/108"
 				},
 				"Misalionar's death mask": {
@@ -350838,7 +350838,7 @@
 			"Staff of darkness": 85,
 			"Obliteration": 87,
 			"Noxious staff": 90,
-			"Legatus's Emberstaff": 90,
+			"Legatus's emberstaff": 90,
 			"Ruinous staff": 90,
 			"Staff of Sliske": 82,
 			"Fractured Staff of Armadyl": 95,
@@ -376013,8 +376013,8 @@
 			"has_spec": true,
 			"has_passive": true
 		},
-		"The Devourer's Nexus": {
-			"formatted_name": "The Devourer's Nexus",
+		"The Devourer's nexus": {
+			"formatted_name": "The Devourer's nexus",
 			"ranged_damage": 0,
 			"requirements": {
 				"Necromancy": 80
@@ -388948,8 +388948,7 @@
 			"prayer": 0,
 			"accuracy": 0
 		},
-		"Legatus's Emberstaff": {
-			"formatted_name": "Legatus's Emberstaff",
+		"Legatus's emberstaff": {
 			"ranged_damage": 0,
 			"melee_damage": 0,
 			"prayer": 0,
