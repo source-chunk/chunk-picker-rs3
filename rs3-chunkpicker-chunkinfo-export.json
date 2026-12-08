@@ -233705,8 +233705,8 @@
 			},
 			"Wyrm heart": {
 				"Lava strykewyrm": {
-					"OnTask": "1/256",
-					"OffTask": "1/1280",
+					"OnTask": "1/768",
+					"OffTask": "1/3840",
 					"Tasks": {
 						"Lava strykewyrm task": "Nonskill"
 					}
@@ -233714,8 +233714,8 @@
 			},
 			"Wyrm scalp": {
 				"Lava strykewyrm": {
-					"OnTask": "1/256",
-					"OffTask": "1/1280",
+					"OnTask": "1/768",
+					"OffTask": "1/3840",
 					"Tasks": {
 						"Lava strykewyrm task": "Nonskill"
 					}
@@ -233723,8 +233723,8 @@
 			},
 			"Wyrm spike": {
 				"Lava strykewyrm": {
-					"OnTask": "1/256",
-					"OffTask": "1/1280",
+					"OnTask": "1/768",
+					"OffTask": "1/3840",
 					"Tasks": {
 						"Lava strykewyrm task": "Nonskill"
 					}
