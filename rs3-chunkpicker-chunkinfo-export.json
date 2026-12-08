@@ -201480,7 +201480,8 @@
 						"Grum's Gold Exchange": true,
 						"Betty's Magic Emporium": true,
 						"Brian's Battleaxe Bazaar": true,
-						"Wydin's Food Store": true
+						"Wydin's Food Store": true,
+						"Farmer's Supplies": true
 					},
 					"Quest": {
 						"Bringing Home the Bacon": "step",
