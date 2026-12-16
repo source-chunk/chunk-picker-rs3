@@ -1628,7 +1628,7 @@ let topbarElements = {
     'Sandbox Mode': `<div><span class='noscroll' onclick="enableTestMode()"><i class="gosandbox fa-solid fa-flask" title='Sandbox Mode'></i></span></div>`,
 };
 
-let currentVersion = '6.10.13';
+let currentVersion = '6.10.13.1';
 let currentEnforcedVersion = '6.9.45';
 let patchNotesVersion = '6.10.12.1';
 let updateLevel = 'createdPOF-fix';
@@ -1735,6 +1735,7 @@ let recentFancyRollTime = 0;
 let createdPOF = false;
 let localRevision = -1;
 let saveTimeout = null;
+let mapsData = [];
 let searchActiveTasksFocused = false;
 let removeCanvasDarkness = false;
 let tasksMap = {};
@@ -1910,7 +1911,7 @@ mapImg.addEventListener("load", e => {
         centerCanvas('quick');
     }
 });
-mapImg.src = "runescape_world_map.png?v=6.10.13";
+mapImg.src = "runescape_world_map.png?v=6.10.13.1";
 
 // Rounded rectangle
 CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h, r) {
@@ -3847,7 +3848,7 @@ let calcCurrentChallengesCanvas = function(useOld, proceed, fromLoadData, inputT
         setCalculating('.panel-active', useOld);
         setCurrentChallenges(['No tasks currently backlogged.'], ['No tasks currently completed.'], true, true);
         myWorker.terminate();
-        myWorker = new Worker("./worker.js?v=6.10.13");
+        myWorker = new Worker("./worker.js?v=6.10.13.1");
         myWorker.onmessage = workerOnMessage;
         myWorker.postMessage({
             type: 'current',
@@ -4208,8 +4209,8 @@ $(document).ready(function() {
 // ------------------------------------------------------------
 
 // Recieve message from worker
-let myWorker = new Worker("./worker.js?v=6.10.13");
-let myWorker2 = new Worker("./worker.js?v=6.10.13");
+let myWorker = new Worker("./worker.js?v=6.10.13.1");
+let myWorker2 = new Worker("./worker.js?v=6.10.13.1");
 let workerOnMessage = function(e) {
     if (e.data.type === 'reload') {
         window.location.reload();
@@ -7429,7 +7430,7 @@ let calcFutureChallenges = function() {
     }
     tempSections = combineJSONs(tempSections, manualSections);
     myWorker2.terminate();
-    myWorker2 = new Worker("./worker.js?v=6.10.13");
+    myWorker2 = new Worker("./worker.js?v=6.10.13.1");
     myWorker2.onmessage = workerOnMessage;
     myWorker2.postMessage({
         type: 'future',
@@ -8569,10 +8570,19 @@ let searchingPlayerMaps = function() {
 
 // Searches for player maps by player username
 let searchPlayerMaps = function() {
-    databaseRef.child('highscores/players/' + $('#searchPlayerMaps').val().toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' ')).once('value', function(snap) {
-        if (!!snap.val()) {
+    let url = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTP57544bnNzkYGJUFMsqdQjoD4L1o0viPaR1QiUlnBflLLZ72KK1TQGQ_PZcAK0Y0QcjTejFft3MK1/pub?gid=234934178&single=true&output=csv';
+    fetch(url)
+    .then(response => response.text())
+    .then(data => {
+        let formattedData = {};
+        data.split('\n').forEach((row, i) => {
+            if (i !== 0) {
+                formattedData[row.split(',')[0].toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' ')] = { 'mapcode': row.split(',')[1] };
+            }
+        });
+        if (formattedData.hasOwnProperty($('#searchPlayerMaps').val().toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' '))) {
             $('#searchPlayerMaps').removeClass('wrong');
-            window.location.assign(window.location.href.split('?')[0] + '?' + snap.val());
+            window.location.assign(window.location.href.split('?')[0] + '?' + formattedData[$('#searchPlayerMaps').val().toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' ')].mapcode);
         } else if (contentCreators.hasOwnProperty($('#searchPlayerMaps').val().toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' '))) {
             $('#searchPlayerMaps').removeClass('wrong');
             window.location.assign(window.location.href.split('?')[0] + '?' + contentCreators[$('#searchPlayerMaps').val().toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' ')]);
@@ -9107,6 +9117,44 @@ let searchActiveTasksFunc = function() {
     } else {
         $('.panel-active .marker').show();
         $('.not-doubletab').removeClass('not-doubletab');
+    }
+}
+
+// Loads maps data from google sheet
+let loadMapsData = function() {
+    $('#searchMaps').val('').focus();
+    let url = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTP57544bnNzkYGJUFMsqdQjoD4L1o0viPaR1QiUlnBflLLZ72KK1TQGQ_PZcAK0Y0QcjTejFft3MK1/pub?gid=234934178&single=true&output=csv';
+    fetch(url)
+    .then(response => response.text())
+    .then(data => {
+        let formattedData = {};
+        data.split('\n').forEach((row, i) => {
+            if (i !== 0) {
+                formattedData[row.split(',')[0]] = { 'mapcode': row.split(',')[1] };
+            }
+        });
+        mapsData = formattedData;
+        searchMaps();
+    });
+}
+
+// Searches the maps data
+let searchMaps = function() {
+    let searchTemp = $('#searchMaps').val().toLowerCase();
+    $('.maps-list').empty();
+    let tableData = '';
+    if (!!mapsData) {
+        $('.maps-list-number').html(Object.keys(mapsData).filter((username) => username.toLowerCase().includes(searchTemp) || mapsData[username].mapcode.toLowerCase().includes(searchTemp)).length + ' users');
+        Object.keys(mapsData).filter((username) => username.toLowerCase().includes(searchTemp) || mapsData[username].mapcode.toLowerCase().includes(searchTemp)).forEach((username) => {
+            tableData += `<tr><td>${username}</td><td><a href="https://source-chunk.github.io/chunk-picker-rs3/?${mapsData[username].mapcode}" target="_blank">${mapsData[username].mapcode.toUpperCase()}</a></td><td><a href="https://rs.runescape.com/hiscores/player/${username}" target="_blank">Stats (Hiscores)</a></td></tr>`;
+        });
+        if (tableData.length === 0) {
+            $('.maps-list').append(`<div class="noscroll results"><span class="noscroll holder"><span class="noscroll topline">No results found (0)</span></span></div>`);
+        } else {
+            $('.maps-list').append(`<table><tr><th>Username</th><th>Chunk Picker Map</th><th>Hiscores</th></tr>${tableData}</table>`);
+        }
+    } else {
+        $('.maps-list').append(`<div class="noscroll results"><span class="noscroll holder"><span class="noscroll topline">No results found (0)</span></span></div>`);
     }
 }
 
@@ -11584,7 +11632,7 @@ let showAlternatives = function(challenge, skill) {
             }
         } else if (skill === 'Extra' && !!chunkInfo['challenges']['Extra'][challenge] && chunkInfo['challenges']['Extra'][challenge]['Label'] === 'Every Drop') {
             if (globalEveryDropAltMap[challenge.split('|')[1]].includes(chal)) {
-                $('#alts-data').append(`<div class="alt-challenge noscroll ${skill + '-alt-challenge'}"><label class="radio noscroll ${(!testMode && (viewOnly || inEntry || locked)) ? "radio--disabled" : ''}"><span class="radio__input noscroll"><input type="radio" name="radio" ${(chal === challenge) ? "checked" : ''} class='noscroll' onclick="checkOffAltChallenge('${skill}', '${encodeRFC5987ValueChars(chal)}', '${encodeRFC5987ValueChars(challenge)}')" ${(!testMode && (viewOnly || inEntry || locked)) ? "disabled" : ''}><span class="radio__control noscroll"><svg viewBox='0 0 24 24' aria-hidden="true" focusable="false"><path fill='currentColor' stroke='currentColor' d='M 12 12 m -7.5 0 a 7.5 7.5 90 1 0 15 0 a 7.5 7.5 90 1 0 -15 0' /></svg></span></span><span class="radio__label noscroll"><b class="noscroll"><span class="inner noscroll">${'Other Tasks'}</b>: ${chal.split('~')[0]}<a class='link noscroll' href="${"https://oldschool.runescape.wiki/w/" + encodeForUrl((chal.split('|')[1]))}" target="_blank">${chal.split('~')[1].split('|').join('')}</a>${chal.split('~')[2]}</span></span></label></div>`);
+                $('#alts-data').append(`<div class="alt-challenge noscroll ${skill + '-alt-challenge'}"><label class="radio noscroll ${(!testMode && (viewOnly || inEntry || locked)) ? "radio--disabled" : ''}"><span class="radio__input noscroll"><input type="radio" name="radio" ${(chal === challenge) ? "checked" : ''} class='noscroll' onclick="checkOffAltChallenge('${skill}', '${encodeRFC5987ValueChars(chal)}', '${encodeRFC5987ValueChars(challenge)}')" ${(!testMode && (viewOnly || inEntry || locked)) ? "disabled" : ''}><span class="radio__control noscroll"><svg viewBox='0 0 24 24' aria-hidden="true" focusable="false"><path fill='currentColor' stroke='currentColor' d='M 12 12 m -7.5 0 a 7.5 7.5 90 1 0 15 0 a 7.5 7.5 90 1 0 -15 0' /></svg></span></span><span class="radio__label noscroll"><b class="noscroll"><span class="inner noscroll">${'Other Tasks'}</b>: ${chal.split('~')[0]}<a class='link noscroll' href="${"https://runescape.wiki/w/" + encodeForUrl((chal.split('|')[1]))}" target="_blank">${chal.split('~')[1].split('|').join('')}</a>${chal.split('~')[2]}</span></span></label></div>`);
             }
         } else if (globalValids[skill][chal] === globalValids[skill][challenge]) {
             $('#alts-data').empty();
@@ -13039,7 +13087,7 @@ let checkMID = function(mid) {
         $('#pin-menu').show();
         $('.mid-old').focus();
         $('html, body').addClass('change-password');
-        document.title = 'Change Password - Chunk Picker V2';
+        document.title = 'Change Password - Chunk Picker RS3';
     } else if (mid === 'about') {
         atHome = true;
         $('.loading, .ui-loader-header').remove();
@@ -13048,7 +13096,7 @@ let checkMID = function(mid) {
         onMobile && $('#about-menu').addClass('mobile');
         $('#about-menu').show();
         $('html, body').addClass('about');
-        document.title = 'About - Chunk Picker V2';
+        document.title = 'About - Chunk Picker RS3';
     } else if (mid === 'patch-notes') {
         atHome = true;
         $('.loading, .ui-loader-header').remove();
@@ -13057,7 +13105,17 @@ let checkMID = function(mid) {
         onMobile && $('#patch-menu').addClass('mobile');
         $('#patch-menu').show();
         $('html, body').addClass('patch');
-        document.title = 'Patch Notes Archive - Chunk Picker V2';
+        document.title = 'Patch Notes Archive - Chunk Picker RS3';
+    } else if (mid === 'maps-list') {
+        atHome = true;
+        $('.loading, .ui-loader-header').remove();
+        $('.menu, .menu2, .menu3, .menu4, .menu5, .menu6, .menu7, .menu8, .menu9, .menu10, .settings-menu, .topnav, #beta, .hiddenInfo, #entry-menu, #highscore-menu, #highscore-menu2, #import-menu, #help-menu, .canvasDiv, .menu11, .menu12, .menu13, .menu14').hide();
+        $('#home-menu, .entry-home-menu-container, .entry-home-menu-extra').hide();
+        onMobile && $('#maps-menu').addClass('mobile');
+        $('#maps-menu').show();
+        $('html, body').addClass('maps');
+        document.title = 'Maps List - Chunk Picker RS3';
+        loadMapsData();
     } else if (mid === '404') {
         atHome = true;
         $('.loading, .ui-loader-header').remove();
@@ -13067,7 +13125,7 @@ let checkMID = function(mid) {
         $('#a404-menu').show();
         $('html, body').addClass('a404');
         $('.a404-address').text(window.location.href.split('?')[1]);
-        document.title = '404 - Chunk Picker V2';
+        document.title = '404 - Chunk Picker RS3';
     } else if (mid && !['.', '#', '$', '[', ']'].some((char) => mid.includes(char))) {
         if (mid.split('-')[1] === 'view') {
             mid = mid.split('-')[0];
@@ -13083,24 +13141,37 @@ let checkMID = function(mid) {
             } else {
                 databaseRef.child('maps/' + mid).once('value', function(snap2) {
                     if (!snap2.val()) {
-                        if (contentCreators.hasOwnProperty(mid.toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' '))) {
-                            window.location.assign(window.location.href.split('?')[0] + '?' + contentCreators[mid.toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' ')] + (viewOnly ? '-view' : ''));
-                        } else {
-                            databaseRef.child('mapids/' + mid.toLowerCase()).once('value', function(snap4) {
-                                if (!!snap4.val()) {
-                                    window.location.replace(window.location.href.split('?')[0] + '?' + mid.toLowerCase() + (viewOnly ? '-view' : ''));
-                                } else {
-                                    atHome = true;
-                                    $('.loading, .ui-loader-header').remove();
-                                    $('.menu, .menu2, .menu3, .menu4, .menu5, .menu6, .menu7, .menu8, .menu9, .menu10, .menu11, .settings-menu, .topnav, #beta, .hiddenInfo, #entry-menu, #highscore-menu, #highscore-menu2, #import-menu, #help-menu, .canvasDiv, .gomobiletasks, .menu12, .menu13, .menu14').hide();
-                                    $('#home-menu, .entry-home-menu-container, .entry-home-menu-extra').hide();
-                                    onMobile && $('#a404-menu').addClass('mobile');
-                                    $('#a404-menu').show();
-                                    $('html, body').addClass('a404');
-                                    $('.a404-address').text(window.location.href.split('?')[1]);
+                        let url = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTP57544bnNzkYGJUFMsqdQjoD4L1o0viPaR1QiUlnBflLLZ72KK1TQGQ_PZcAK0Y0QcjTejFft3MK1/pub?gid=234934178&single=true&output=csv';
+                        fetch(url)
+                        .then(response => response.text())
+                        .then(data => {
+                            let formattedData = {};
+                            data.split('\n').forEach((row, i) => {
+                                if (i !== 0) {
+                                    formattedData[row.split(',')[0].toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' ')] = { 'mapcode': row.split(',')[1] };
                                 }
                             });
-                        }
+                            if (formattedData.hasOwnProperty(mid.toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' '))) {
+                                window.location.replace(window.location.href.split('?')[0] + '?' + formattedData[mid.toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' ')].mapcode + (viewOnly ? '-view' : ''));
+                            } else  if (contentCreators.hasOwnProperty(mid.toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' '))) {
+                                window.location.assign(window.location.href.split('?')[0] + '?' + contentCreators[mid.toLowerCase().replaceAll('%20', ' ').replaceAll('_', ' ').replaceAll('-', ' ').replaceAll('[+]', ' ').replaceAll('+', ' ')] + (viewOnly ? '-view' : ''));
+                            } else {
+                                databaseRef.child('mapids/' + mid.toLowerCase()).once('value', function(snap4) {
+                                    if (!!snap4.val()) {
+                                        window.location.replace(window.location.href.split('?')[0] + '?' + mid.toLowerCase() + (viewOnly ? '-view' : ''));
+                                    } else {
+                                        atHome = true;
+                                        $('.loading, .ui-loader-header').remove();
+                                        $('.menu, .menu2, .menu3, .menu4, .menu5, .menu6, .menu7, .menu8, .menu9, .menu10, .settings-menu, .topnav, #beta, .hiddenInfo, #entry-menu, #highscore-menu, #highscore-menu2, #import-menu, #help-menu, .canvasDiv, .menu11, .menu12, .menu13, .menu14').hide();
+                                        $('#home-menu, .entry-home-menu-container, .entry-home-menu-extra').hide();
+                                        onMobile && $('#a404-menu').addClass('mobile');
+                                        $('#a404-menu').show();
+                                        $('html, body').addClass('a404');
+                                        $('.a404-address').text(window.location.href.split('?')[1]);
+                                    }
+                                });
+                            }
+                        });
                     } else {
                         myRef = firebase.database().ref('maps/' + mid);
                         atHome = false;
