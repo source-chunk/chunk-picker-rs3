@@ -942,12 +942,16 @@ let calcChallenges = function(chunks, baseChunkData) {
                                     if (dropTables[drop][item].split('@')[1].includes(' (noted)')) {
                                         if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                             calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (F2P)';
+                                        } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                            calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (P2P)';
                                         } else {
                                             calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted)';
                                         }
                                     } else {
                                         if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                             calcedQuantity = dropTables[drop][item].split('@')[1].split(' (F2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (F2P)')[0] : dropTables[drop][item].split('@')[1].split(' (F2P)')[0] * quantity + ' (F2P)';
+                                        } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                            calcedQuantity = dropTables[drop][item].split('@')[1].split(' (P2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (P2P)')[0] : dropTables[drop][item].split('@')[1].split(' (P2P)')[0] * quantity + ' (P2P)';
                                         } else {
                                             calcedQuantity = dropTables[drop][item].split('@')[1].includes('-') ? dropTables[drop][item].split('@')[1] : dropTables[drop][item].split('@')[1] * quantity;
                                         }
@@ -1369,6 +1373,21 @@ let calcChallenges = function(chunks, baseChunkData) {
             !!dropTablesGlobal[monster] && Object.keys(dropTablesGlobal[monster]).forEach((item) => {
                 !!dropTablesGlobal[monster][item] && Object.keys(dropTablesGlobal[monster][item]).forEach((quantity) => {
                     if (quantity.includes('(F2P)') && baseChunkData['monsters'].hasOwnProperty(monster) && !Object.keys(baseChunkData['monsters'][monster]).some(chunk => { return chunkInfo['walkableChunksF2P'].includes(chunk.split('-')[0]) })) {
+                        delete dropTablesGlobal[monster][item][quantity];
+                        if (!dropTablesGlobal[monster][item] || Object.keys(dropTablesGlobal[monster][item]).length === 0) {
+                            delete dropTablesGlobal[monster][item];
+                            if (!dropTablesGlobal[monster] || Object.keys(dropTablesGlobal[monster]).length === 0) {
+                                delete dropTablesGlobal[monster];
+                            }
+                            delete dropRatesGlobal[monster][item];
+                            if (!!baseChunkData['items'] && !!baseChunkData['items'][item] && !!baseChunkData['items'][item][monster]) {
+                                delete baseChunkData['items'][item][monster];
+                                if (!baseChunkData['items'][item] || Object.keys(baseChunkData['items'][item]).length === 0) {
+                                    delete baseChunkData['items'][item];
+                                }
+                            }
+                        }
+                    } else if (quantity.includes('(P2P)') && rules['F2P']) {
                         delete dropTablesGlobal[monster][item][quantity];
                         if (!dropTablesGlobal[monster][item] || Object.keys(dropTablesGlobal[monster][item]).length === 0) {
                             delete dropTablesGlobal[monster][item];
@@ -2498,12 +2517,16 @@ let calcChallenges = function(chunks, baseChunkData) {
                                         if (dropTables[drop][item].split('@')[1].includes(' (noted)')) {
                                             if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                                 calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (F2P)';
+                                            } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                                calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (P2P)';
                                             } else {
                                                 calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted)';
                                             }
                                         } else {
                                             if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                                 calcedQuantity = dropTables[drop][item].split('@')[1].split(' (F2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (F2P)')[0] : dropTables[drop][item].split('@')[1].split(' (F2P)')[0] * quantity + ' (F2P)';
+                                            } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                                calcedQuantity = dropTables[drop][item].split('@')[1].split(' (P2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (P2P)')[0] : dropTables[drop][item].split('@')[1].split(' (P2P)')[0] * quantity + ' (P2P)';
                                             } else {
                                                 calcedQuantity = dropTables[drop][item].split('@')[1].includes('-') ? dropTables[drop][item].split('@')[1] : dropTables[drop][item].split('@')[1] * quantity;
                                             }
@@ -3320,6 +3343,21 @@ let calcChallenges = function(chunks, baseChunkData) {
                 !!dropTablesGlobal[monster] && Object.keys(dropTablesGlobal[monster]).forEach((item) => {
                     !!dropTablesGlobal[monster][item] && Object.keys(dropTablesGlobal[monster][item]).forEach((quantity) => {
                         if (quantity.includes('(F2P)') && baseChunkData['monsters'].hasOwnProperty(monster) && !Object.keys(baseChunkData['monsters'][monster]).some(chunk => { return chunkInfo['walkableChunksF2P'].includes(chunk.split('-')[0]) })) {
+                            delete dropTablesGlobal[monster][item][quantity];
+                            if (!dropTablesGlobal[monster][item] || Object.keys(dropTablesGlobal[monster][item]).length === 0) {
+                                delete dropTablesGlobal[monster][item];
+                                if (!dropTablesGlobal[monster] || Object.keys(dropTablesGlobal[monster]).length === 0) {
+                                    delete dropTablesGlobal[monster];
+                                }
+                                delete dropRatesGlobal[monster][item];
+                                if (!!baseChunkData['items'] && !!baseChunkData['items'][item] && !!baseChunkData['items'][item][monster]) {
+                                    delete baseChunkData['items'][item][monster];
+                                    if (!baseChunkData['items'][item] || Object.keys(baseChunkData['items'][item]).length === 0) {
+                                        delete baseChunkData['items'][item];
+                                    }
+                                }
+                            }
+                        } else if (quantity.includes('(P2P)') && rules['F2P']) {
                             delete dropTablesGlobal[monster][item][quantity];
                             if (!dropTablesGlobal[monster][item] || Object.keys(dropTablesGlobal[monster][item]).length === 0) {
                                 delete dropTablesGlobal[monster][item];
@@ -5339,12 +5377,16 @@ let calcChallengesWork = function(chunks, baseChunkData, oldTempItemSkill) {
                             if (dropTables[item][drop].split('@')[1].includes(' (noted)')) {
                                 if (dropTables[item][drop].split('@')[1].includes(' (F2P)')) {
                                     calcedQuantity = (dropTables[item][drop].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[item][drop].split('@')[1].split(' (noted)')[0] : dropTables[item][drop].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (F2P)';
+                                } else if (dropTables[item][drop].split('@')[1].includes(' (P2P)')) {
+                                    calcedQuantity = (dropTables[item][drop].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[item][drop].split('@')[1].split(' (noted)')[0] : dropTables[item][drop].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (P2P)';
                                 } else {
                                     calcedQuantity = (dropTables[item][drop].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[item][drop].split('@')[1].split(' (noted)')[0] : dropTables[item][drop].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted)';
                                 }
                             } else {
                                 if (dropTables[item][drop].split('@')[1].includes(' (F2P)')) {
                                     calcedQuantity = dropTables[item][drop].split('@')[1].split(' (F2P)')[0].includes('-') ? dropTables[item][drop].split('@')[1].split(' (F2P)')[0] : dropTables[item][drop].split('@')[1].split(' (F2P)')[0] * quantity + ' (F2P)';
+                                } else if (dropTables[item][drop].split('@')[1].includes(' (P2P)')) {
+                                    calcedQuantity = dropTables[item][drop].split('@')[1].split(' (P2P)')[0].includes('-') ? dropTables[item][drop].split('@')[1].split(' (P2P)')[0] : dropTables[item][drop].split('@')[1].split(' (P2P)')[0] * quantity + ' (P2P)';
                                 } else {
                                     calcedQuantity = dropTables[item][drop].split('@')[1].includes('-') ? dropTables[item][drop].split('@')[1] : dropTables[item][drop].split('@')[1] * quantity;
                                 }
@@ -10252,12 +10294,16 @@ let gatherChunksInfo = function(chunksIn) {
                                     if (dropTables[drop][item].split('@')[1].includes(' (noted)')) {
                                         if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                             calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (F2P)';
+                                        } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                            calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (P2P)';
                                         } else {
                                             calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted)';
                                         }
                                     } else {
                                         if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                             calcedQuantity = dropTables[drop][item].split('@')[1].split(' (F2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (F2P)')[0] : dropTables[drop][item].split('@')[1].split(' (F2P)')[0] * quantity + ' (F2P)';
+                                        } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                            calcedQuantity = dropTables[drop][item].split('@')[1].split(' (P2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (P2P)')[0] : dropTables[drop][item].split('@')[1].split(' (P2P)')[0] * quantity + ' (P2P)';
                                         } else {
                                             calcedQuantity = dropTables[drop][item].split('@')[1].includes('-') ? dropTables[drop][item].split('@')[1] : dropTables[drop][item].split('@')[1] * quantity;
                                         }
@@ -10400,12 +10446,16 @@ let gatherChunksInfo = function(chunksIn) {
                                     if (dropTables[drop][item].split('@')[1].includes(' (noted)')) {
                                         if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                             calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (F2P)';
+                                        } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                            calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (P2P)';
                                         } else {
                                             calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted)';
                                         }
                                     } else {
                                         if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                             calcedQuantity = dropTables[drop][item].split('@')[1].split(' (F2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (F2P)')[0] : dropTables[drop][item].split('@')[1].split(' (F2P)')[0] * quantity + ' (F2P)';
+                                        } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                            calcedQuantity = dropTables[drop][item].split('@')[1].split(' (P2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (P2P)')[0] : dropTables[drop][item].split('@')[1].split(' (P2P)')[0] * quantity + ' (P2P)';
                                         } else {
                                             calcedQuantity = dropTables[drop][item].split('@')[1].includes('-') ? dropTables[drop][item].split('@')[1] : dropTables[drop][item].split('@')[1] * quantity;
                                         }
@@ -10569,12 +10619,16 @@ let gatherChunksInfo = function(chunksIn) {
                             if (dropTables[drop][item].split('@')[1].includes(' (noted)')) {
                                 if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                     calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (F2P)';
+                                } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                    calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (P2P)';
                                 } else {
                                     calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted)';
                                 }
                             } else {
                                 if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                     calcedQuantity = dropTables[drop][item].split('@')[1].split(' (F2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (F2P)')[0] : dropTables[drop][item].split('@')[1].split(' (F2P)')[0] * quantity + ' (F2P)';
+                                } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                    calcedQuantity = dropTables[drop][item].split('@')[1].split(' (P2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (P2P)')[0] : dropTables[drop][item].split('@')[1].split(' (P2P)')[0] * quantity + ' (P2P)';
                                 } else {
                                     calcedQuantity = dropTables[drop][item].split('@')[1].includes('-') ? dropTables[drop][item].split('@')[1] : dropTables[drop][item].split('@')[1] * quantity;
                                 }
@@ -10653,12 +10707,16 @@ let gatherChunksInfo = function(chunksIn) {
                                 if (dropTables[drop][item].split('@')[1].includes(' (noted)')) {
                                     if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                         calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (F2P)';
+                                    } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                        calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted) (P2P)';
                                     } else {
                                         calcedQuantity = (dropTables[drop][item].split('@')[1].split(' (noted)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (noted)')[0] : dropTables[drop][item].split('@')[1].split(' (noted)')[0] * quantity) + ' (noted)';
                                     }
                                 } else {
                                     if (dropTables[drop][item].split('@')[1].includes(' (F2P)')) {
                                         calcedQuantity = dropTables[drop][item].split('@')[1].split(' (F2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (F2P)')[0] : dropTables[drop][item].split('@')[1].split(' (F2P)')[0] * quantity + ' (F2P)';
+                                    } else if (dropTables[drop][item].split('@')[1].includes(' (P2P)')) {
+                                        calcedQuantity = dropTables[drop][item].split('@')[1].split(' (P2P)')[0].includes('-') ? dropTables[drop][item].split('@')[1].split(' (P2P)')[0] : dropTables[drop][item].split('@')[1].split(' (P2P)')[0] * quantity + ' (P2P)';
                                     } else {
                                         calcedQuantity = dropTables[drop][item].split('@')[1].includes('-') ? dropTables[drop][item].split('@')[1] : dropTables[drop][item].split('@')[1] * quantity;
                                     }
