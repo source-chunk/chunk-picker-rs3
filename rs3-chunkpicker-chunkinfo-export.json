@@ -89290,7 +89290,7 @@
 				"NoBoost": true
 			},
 			"~|Kili's Knowledge|~ Complete the lore activity": {
-				"BaseQuest": "Kindred Spirits",
+				"BaseQuest": "Kili's Knowledge",
 				"Chunks": ["14131"],
 				"Tasks": {
 					"~|Kili's Knowledge|~ VII": "Quest",
@@ -165306,7 +165306,7 @@
 			"Dragonkin Lair": {
 				"UnlocksArea": true,
 				"Tasks": {
-					"~|Hero's Welcome|~ Complete the quest": "Quest"
+					"~|Hero's Welcome|~ 6": "Quest"
 				}
 			},
 			"Old Crypt": {
