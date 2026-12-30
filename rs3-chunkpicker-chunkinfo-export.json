@@ -64072,6 +64072,13 @@
 				"Priority": 1002,
 				"ManualNonProcessing": true
 			},
+			"Forge ~|bronze|~ in New Varrock": {
+				"Chunks": ["New Varrock"],
+				"Level": 1,
+				"Output": "New Varrock Bronze+",
+				"Primary": false,
+				"Priority": 1003
+			},
 			"Complete a ~|cracked smithing urn|~": {
 				"Category": ["Token"],
 				"Items": ["Cracked smithing urn (no rune)*", "Fire rune*"],
@@ -64260,6 +64267,13 @@
 				"Priority": 1000,
 				"ManualNonProcessing": true
 			},
+			"Forge ~|iron|~ in New Varrock": {
+				"Chunks": ["New Varrock"],
+				"Level": 10,
+				"Output": "New Varrock Iron+",
+				"Primary": false,
+				"Priority": 1001
+			},
 			"Smith a piece of ~|Death Skull equipment#tier 20|~": {
 				"Objects": ["Soul forge"],
 				"Chunks": ["City of Um"],
@@ -64416,6 +64430,13 @@
 				"Output": "Silver bar",
 				"Priority": 1001,
 				"ManualNonProcessing": true
+			},
+			"Forge ~|steel|~ in New Varrock": {
+				"Chunks": ["New Varrock"],
+				"Level": 20,
+				"Output": "New Varrock Steel+",
+				"Primary": false,
+				"Priority": 1002
 			},
 			"Smith a piece of ~|Death Skull equipment#tier 30|~": {
 				"Objects": ["Soul forge"],
@@ -343216,6 +343237,36 @@
 					"1": "Always"
 				},
 				"Attuned crystal orb": {
+					"1": "Always"
+				}
+			},
+			"New Varrock Bronze+": {
+				"Bronze pickaxe": {
+					"1": "Always"
+				},
+				"Bronze hatchet": {
+					"1": "Always"
+				}
+			},
+			"New Varrock Iron+": {
+				"Iron pickaxe": {
+					"1": "Always"
+				},
+				"Iron pickaxe + 1": {
+					"1": "Always"
+				},
+				"Iron hatchet": {
+					"1": "Always"
+				}
+			},
+			"New Varrock Steel+": {
+				"Steel pickaxe": {
+					"1": "Always"
+				},
+				"Steel pickaxe + 1": {
+					"1": "Always"
+				},
+				"Steel hatchet": {
 					"1": "Always"
 				}
 			}

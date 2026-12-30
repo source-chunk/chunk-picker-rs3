@@ -6449,6 +6449,7 @@
   "Forge a ~|havensilver halberd|~": "t_122971",
   "Train Smithing in ~|New Varrock|~": "t_117625",
   "Train Smithing in ~|Daemonheim|~": "t_6401",
+  "Forge ~|bronze|~ in New Varrock": "t_124260",
   "Hand in a Smithing-related ~|City Quest|~ item": "t_120858",
   "Forge a ~|bronze spear|~": "t_6403",
   "Forge a ~|bronze hasta|~": "t_6402",
@@ -6460,6 +6461,7 @@
   "Forge an ~|iron ore box|~": "t_6410",
   "Forge an ~|iron spear|~": "t_6408",
   "Forge an ~|iron hasta|~": "t_6407",
+  "Forge ~|iron|~ in New Varrock": "t_124261",
   "Smith a piece of ~|Death Skull equipment#tier 20|~": "t_119377",
   "Smelt a ~|steel bar|~": "t_6382",
   "Forge ~|steel|~": "t_6414",
@@ -6473,6 +6475,7 @@
   "Forge a ~|bronze dart tip|~": "t_6405",
   "Forge an ~|iron dart tip|~": "t_6413",
   "Forge a ~|steel dart tip|~": "t_6421",
+  "Forge ~|steel|~ in New Varrock": "t_124262",
   "Smith a piece of ~|Death Skull equipment#tier 30|~": "t_119378",
   "Smelt a ~|mithril bar|~": "t_6383",
   "Forge ~|mithril|~": "t_6428",
@@ -89818,5 +89821,5 @@
   "Pizazz points: ~|Death rune|~": "t_52854",
   "Pizazz points: ~|Soul rune|~": "t_52856",
   "Pizazz points: ~|Blood rune|~": "t_52857",
-  "currentNextIndex": 124260
+  "currentNextIndex": 124263
 }

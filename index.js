@@ -624,7 +624,7 @@ let ruleNames = {
 	"Timegated": "Time-gated activities that require consistent engagement across multiple weeks count for chunk tasks<span class='rule-asterisk noscroll'>*</span>",
 	"Secondary Bird Nests": "Items from bird nests and geodes gotten through secondary methods (e.g. birdhouses, monster drops) count for chunk tasks",
 	"Speedrunning": "Activities that must be completed under a strict time limit count for chunk tasks<span class='rule-asterisk noscroll'>*</span>",
-	"Tutorial Toolbelt": "Allow filling the toolbelt during the tutorial<span class='tutorialToolbeltRuleTooltip'></span>"
+	"Tutorial Toolbelt": "Allow filling the tool belt during the tutorial<span class='tutorialToolbeltRuleTooltip'></span>"
 };                                                                              // List of rule definitions
 
 let rulePresets = {
