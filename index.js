@@ -13702,10 +13702,6 @@ let loadData = async function() {
             rulesTemp['Secondary Primary Amount'] = "1";
         }
 
-        if (!rulesTemp.hasOwnProperty('Superheat Furnace')) {
-            rulesTemp['Superheat Furnace'] = true;
-        }
-
         if (!rulesTemp.hasOwnProperty('Forestry')) {
             rulesTemp['Forestry'] = true;
         }

@@ -31513,11 +31513,12 @@
 				"Priority": 3
 			},
 			"Fill ~|compost|~ from a bin": {
+				"Category": ["Token"],
 				"Items": ["Bucket", "CompostItem[+]"],
 				"Objects": ["Compost bin"],
 				"Level": 1,
 				"Output": "Compost",
-				"Primary": false,
+				"Primary": true,
 				"Priority": 4
 			},
 			"Apply ~|compost|~ to a farming patch": {
@@ -31529,11 +31530,12 @@
 				"Priority": 5
 			},
 			"Fill ~|supercompost|~ from a bin": {
+				"Category": ["Token"],
 				"Items": ["Bucket", "SupercompostItem[+]"],
 				"Objects": ["Compost bin"],
 				"Level": 1,
 				"Output": "Supercompost",
-				"Primary": false,
+				"Primary": true,
 				"Priority": 6
 			},
 			"Apply ~|supercompost|~ to a farming patch": {
@@ -31545,11 +31547,12 @@
 				"Priority": 7
 			},
 			"Fill ~|ultracompost|~ from a bin": {
+				"Category": ["Token"],
 				"Items": ["Bucket", "Dragon manure"],
 				"Objects": ["Compost bin"],
 				"Level": 1,
 				"Output": "Ultracompost",
-				"Primary": false,
+				"Primary": true,
 				"Priority": 8
 			},
 			"Apply ~|ultracompost|~ to a farming patch": {
@@ -35124,6 +35127,9 @@
 				"Items": ["BalloonLogs[+]*"],
 				"Level": 20,
 				"NPCs": ["Auguste"],
+				"Tasks": {
+					"~|Enlightened Journey|~ Complete the quest": "Quest"
+				},
 				"Primary": true,
 				"Priority": 11
 			},
@@ -35249,6 +35255,9 @@
 				"Items": ["BalloonLogs[+]*"],
 				"Level": 30,
 				"NPCs": ["Auguste"],
+				"Tasks": {
+					"~|Enlightened Journey|~ Complete the quest": "Quest"
+				},
 				"Primary": true,
 				"Priority": 9
 			},
@@ -35446,6 +35455,9 @@
 				"Items": ["BalloonLogs[+]*"],
 				"Level": 40,
 				"NPCs": ["Auguste"],
+				"Tasks": {
+					"~|Enlightened Journey|~ Complete the quest": "Quest"
+				},
 				"Primary": true,
 				"Priority": 11
 			},
@@ -35744,6 +35756,9 @@
 				"Items": ["BalloonLogs[+]*"],
 				"Level": 50,
 				"NPCs": ["Auguste"],
+				"Tasks": {
+					"~|Enlightened Journey|~ Complete the quest": "Quest"
+				},
 				"Primary": true,
 				"Priority": 9
 			},
@@ -35984,6 +35999,9 @@
 				"Items": ["BalloonLogs[+]*"],
 				"Level": 60,
 				"NPCs": ["Auguste"],
+				"Tasks": {
+					"~|Enlightened Journey|~ Complete the quest": "Quest"
+				},
 				"Primary": true,
 				"Priority": 6
 			},
@@ -36585,7 +36603,7 @@
 				"Priority": 1
 			},
 			"Light a fire using ~|elder logs|~": {
-				"Items": ["Elder logs*", "Tinderbox"],
+				"Items": ["Elder logs*"],
 				"Level": 90,
 				"Output": "Ashes",
 				"Output Object": "Player fire",
@@ -37189,7 +37207,7 @@
 				"Priority": 2,
 				"Not F2P": true
 			},
-			"For for a ~|raw mackerel|~ on Havenhythe": {
+			"Fish for a ~|raw mackerel|~ on Havenhythe": {
 				"Items": ["Big fishing net"],
 				"Level": 16,
 				"Chunks": ["17456-2"],
@@ -37198,6 +37216,13 @@
 				"Output": "Havenhythe gathering+",
 				"Priority": 100,
 				"Not F2P": true
+			},
+			"Add a ~|big fishing net|~ to your tool belt": {
+				"Items": ["Big fishing net"],
+				"Level": 16,
+				"Primary": false,
+				"Priority": 101,
+				"NoBoost": true
 			},
 			"Catch a ~|raw trout|~": {
 				"Items": ["Feather[+]*", "Fly fishing rod"],
@@ -37215,6 +37240,13 @@
 				"Primary": false,
 				"Output": "Havenhythe gathering+",
 				"Priority": 100
+			},
+			"Add a ~|fly fishing rod|~ to your tool belt": {
+				"Items": ["Fly fishing rod"],
+				"Level": 20,
+				"Primary": false,
+				"Priority": 101,
+				"NoBoost": true
 			},
 			"Catch a ~|raw cod|~": {
 				"Items": ["Big fishing net"],
@@ -37290,7 +37322,14 @@
 				"Objects": ["Fishing spot (harpoon, rare)"],
 				"Primary": true,
 				"Output": "Havenhythe gathering+",
-				"Priority": 1
+				"Priority": 100
+			},
+			"Add a ~|harpoon|~ to your tool belt": {
+				"Items": ["Harpoon"],
+				"Level": 35,
+				"Primary": false,
+				"Priority": 101,
+				"NoBoost": true
 			},
 			"Catch two ~|raw tuna|~ in one attempt": {
 				"Category": ["Multiple Agility"],
@@ -37338,6 +37377,13 @@
 				"Primary": true,
 				"Output": "Raw lobster",
 				"Priority": 2,
+				"NoBoost": true
+			},
+			"Add a ~|lobster pot|~ to your tool belt": {
+				"Items": ["Lobster pot"],
+				"Level": 40,
+				"Primary": false,
+				"Priority": 100,
 				"NoBoost": true
 			},
 			"Fish with a ~|viridian skillchompa|~": {
@@ -40674,7 +40720,7 @@
 				"Priority": 3
 			},
 			"Mix an ~|attack potion|~ from scratch": {
-				"Items": ["Grimy guam*", "Vial of water", "Eye of newt*"],
+				"Items": ["Grimy guam*", "Vial of water*", "Eye of newt*"],
 				"Level": 1,
 				"Output": "Attack potion (3)",
 				"Primary": true,
@@ -40825,7 +40871,7 @@
 			},
 			"Grind ~|softened fungal shafts|~": {
 				"Category": ["Token"],
-				"Items": ["Onyx dust*", "Tempered fungal shaft*", "Balarak's sash brush (damaged)"],
+				"Items": ["Onyx dust*", "Tempered fungal shaft*", "Pestle and mortar", "Balarak's sash brush (damaged)"],
 				"NPCs": ["Sharrigan"],
 				"Level": 1,
 				"Primary": true,
@@ -40889,7 +40935,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|ranging potion|~ from scratch": {
-				"Items": ["Grimy guam*", "Vial of water", "Redberries*"],
+				"Items": ["Grimy guam*", "Vial of water*", "Redberries*"],
 				"Level": 3,
 				"Output": "Ranging potion (3)",
 				"Primary": true,
@@ -41046,7 +41092,7 @@
 				"Priority": 3
 			},
 			"Mix a ~|magic potion|~ from scratch": {
-				"Items": ["Grimy tarromin*", "Vial of water", "ImpBead[+]*"],
+				"Items": ["Grimy tarromin*", "Vial of water*", "ImpBead[+]*"],
 				"Level": 5,
 				"Output": "Magic potion (3)",
 				"Primary": true,
@@ -41077,7 +41123,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|strength potion|~ from scratch": {
-				"Items": ["Grimy tarromin*", "Vial of water", "Limpwurt root*"],
+				"Items": ["Grimy tarromin*", "Vial of water*", "Limpwurt root*"],
 				"Level": 7,
 				"Output": "Strength potion (3)",
 				"Primary": true,
@@ -41124,7 +41170,7 @@
 				"Priority": 3
 			},
 			"Mix a ~|defence potion|~ from scratch": {
-				"Items": ["Grimy marrentill*", "Vial of water", "Bear fur*"],
+				"Items": ["Grimy marrentill*", "Vial of water*", "Bear fur*"],
 				"Level": 9,
 				"Output": "Defence potion (3)",
 				"Primary": true,
@@ -41168,7 +41214,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|necromancy potion|~ from scratch": {
-				"Items": ["Grimy marrentill*", "Vial of water", "Cadava berries*"],
+				"Items": ["Grimy marrentill*", "Vial of water*", "Cadava berries*"],
 				"Level": 11,
 				"Output": "Necromancy potion (3)",
 				"Primary": true,
@@ -41192,7 +41238,7 @@
 				"Priority": 1
 			},
 			"Mix an ~|antipoison|~ from scratch": {
-				"Items": ["Grimy marrentill*", "Vial of water", "Unicorn horn*"],
+				"Items": ["Grimy marrentill*", "Vial of water*", "Unicorn horn*"],
 				"Level": 13,
 				"Output": "Antipoison (3)",
 				"Primary": true,
@@ -41209,7 +41255,7 @@
 				"Priority": 1
 			},
 			"Mix ~|antisanguine|~ from scratch": {
-				"Items": ["Grimy marrentill*", "Vial of water", "Sanguine matter*"],
+				"Items": ["Grimy marrentill*", "Vial of water*", "Sanguine matter*"],
 				"Level": 15,
 				"Tasks": {
 					"~|Hearts of Sanguine|~ Complete the quest": "Quest"
@@ -41240,7 +41286,7 @@
 			},
 			"Mix ~|serum 207|~ from scratch": {
 				"Chunks": ["13875-1"],
-				"Items": ["Grimy tarromin*", "Vial of water", "Ashes*"],
+				"Items": ["Grimy tarromin*", "Vial of water*", "Ashes*"],
 				"Level": 15,
 				"Output": "Serum 207 (3)",
 				"Tasks": {
@@ -41268,7 +41314,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|Guthix rest|~ from scratch": {
-				"Items": ["Grimy harralander*", "Vial of water", "Clean marrentill*"],
+				"Items": ["Grimy harralander*", "Vial of water*", "Clean marrentill*"],
 				"Level": 18,
 				"Tasks": {
 					"~|One Small Favour|~ 13": "Quest"
@@ -41317,7 +41363,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|restore potion|~ from scratch": {
-				"Items": ["Grimy harralander*", "Vial of water", "Red spiders' eggs*"],
+				"Items": ["Grimy harralander*", "Vial of water*", "Red spiders' eggs*"],
 				"Level": 22,
 				"Output": "Restore potion (3)",
 				"Primary": true,
@@ -41378,7 +41424,7 @@
 				"Priority": 1
 			},
 			"Mix an ~|energy potion|~ from scratch": {
-				"Items": ["Grimy harralander*", "Vial of water", "Chocolate bar*"],
+				"Items": ["Grimy harralander*", "Vial of water*", "Chocolate bar*"],
 				"Level": 26,
 				"Output": "Energy potion (3)",
 				"Primary": true,
@@ -41439,7 +41485,7 @@
 				"Priority": 1
 			},
 			"Mix an ~|agility potion|~ from scratch": {
-				"Items": ["Grimy toadflax*", "Vial of water", "Toad's legs*"],
+				"Items": ["Grimy toadflax*", "Vial of water*", "Toad's legs*"],
 				"Level": 34,
 				"Output": "Agility potion (3)",
 				"Primary": true,
@@ -41469,7 +41515,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|combat potion|~ from scratch": {
-				"Items": ["Grimy harralander*", "Vial of water", "Desert goat horn*"],
+				"Items": ["Grimy harralander*", "Vial of water*", "Desert goat horn*"],
 				"Level": 36,
 				"Output": "Combat potion (3)",
 				"Primary": true,
@@ -41503,7 +41549,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|prayer potion|~ from scratch": {
-				"Items": ["Grimy ranarr*", "Vial of water", "Snape grass*"],
+				"Items": ["Grimy ranarr*", "Vial of water*", "Snape grass*"],
 				"Level": 38,
 				"Output": "Prayer potion (3)",
 				"Primary": true,
@@ -41524,7 +41570,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|summoning potion|~ from scratch": {
-				"Items": ["Grimy spirit weed*", "Vial of water", "Cockatrice egg*"],
+				"Items": ["Grimy spirit weed*", "Vial of water*", "Cockatrice egg*"],
 				"Level": 40,
 				"Output": "Summoning potion (3)",
 				"Primary": true,
@@ -41580,7 +41626,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|crafting potion|~ from scratch": {
-				"Items": ["Grimy wergali*", "Vial of water", "Frog spawn*"],
+				"Items": ["Grimy wergali*", "Vial of water*", "Frog spawn*"],
 				"Level": 42,
 				"Output": "Crafting potion (3)",
 				"Primary": true,
@@ -41604,7 +41650,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|divination potion|~ from scratch": {
-				"Items": ["Grimy spirit weed*", "Vial of water", "Rabbit foot*"],
+				"Items": ["Grimy spirit weed*", "Vial of water*", "Rabbit foot*"],
 				"Level": 43,
 				"Output": "Divination potion (3)",
 				"Primary": true,
@@ -41625,7 +41671,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|super attack|~ from scratch": {
-				"Items": ["Grimy irit*", "Vial of water", "Eye of newt*"],
+				"Items": ["Grimy irit*", "Vial of water*", "Eye of newt*"],
 				"Level": 45,
 				"Output": "Super attack (3)",
 				"Primary": true,
@@ -41675,7 +41721,7 @@
 				"Priority": 3
 			},
 			"Mix a ~|super antipoison|~ from scratch": {
-				"Items": ["Grimy irit*", "Vial of water", "Unicorn horn*"],
+				"Items": ["Grimy irit*", "Vial of water*", "Unicorn horn*"],
 				"Level": 48,
 				"Output": "Super antipoison (3)",
 				"Primary": true,
@@ -41698,7 +41744,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|woodcutting potion|~ from scratch": {
-				"Items": ["Grimy avantoe*", "Vial of water", "Timber fungus*"],
+				"Items": ["Grimy avantoe*", "Vial of water*", "Timber fungus*"],
 				"Level": 49,
 				"Output": "Woodcutting potion (3)",
 				"Primary": true,
@@ -41712,7 +41758,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|fishing potion|~ from scratch": {
-				"Items": ["Grimy avantoe*", "Vial of water", "Snape grass*"],
+				"Items": ["Grimy avantoe*", "Vial of water*", "Snape grass*"],
 				"Level": 50,
 				"Output": "Fishing potion (3)",
 				"Primary": true,
@@ -41755,7 +41801,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|mining potion|~ from scratch": {
-				"Items": ["Grimy avantoe*", "Vial of water", "Calcified fungus*"],
+				"Items": ["Grimy avantoe*", "Vial of water*", "Calcified fungus*"],
 				"Level": 51,
 				"Output": "Mining potion (3)",
 				"Primary": true,
@@ -41769,7 +41815,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|super energy|~ from scratch": {
-				"Items": ["Grimy avantoe*", "Vial of water", "Mort myre fungus*"],
+				"Items": ["Grimy avantoe*", "Vial of water*", "Mort myre fungus*"],
 				"Level": 52,
 				"Output": "Super energy (3)",
 				"Primary": true,
@@ -41783,7 +41829,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|hunter potion|~ from scratch": {
-				"Items": ["Grimy avantoe*", "Vial of water", "Kebbit teeth*"],
+				"Items": ["Grimy avantoe*", "Vial of water*", "Kebbit teeth*"],
 				"Level": 53,
 				"Output": "Hunter potion (3)",
 				"Primary": true,
@@ -41823,7 +41869,7 @@
 				"Priority": 3
 			},
 			"Mix a ~|juju hunter potion|~ from scratch": {
-				"Items": ["Grimy erzille*", "Vial of water", "Corrupt vine*"],
+				"Items": ["Grimy erzille*", "Vial of water*", "Corrupt vine*"],
 				"Level": 54,
 				"Output": "Juju hunter potion (3)",
 				"Primary": true,
@@ -41853,7 +41899,7 @@
 				"Priority": 6
 			},
 			"Mix a ~|runecrafting potion|~ from scratch": {
-				"Items": ["Grimy wergali*", "Vial of water", "SeasonalWool[+]*"],
+				"Items": ["Grimy wergali*", "Vial of water*", "SeasonalWool[+]*"],
 				"Level": 54,
 				"Output": "Runecrafting potion (3)",
 				"Primary": true,
@@ -41867,7 +41913,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|super strength|~ from scratch": {
-				"Items": ["Grimy kwuarm*", "Vial of water", "Limpwurt root*"],
+				"Items": ["Grimy kwuarm*", "Vial of water*", "Limpwurt root*"],
 				"Level": 55,
 				"Output": "Super strength (3)",
 				"Primary": true,
@@ -41889,7 +41935,7 @@
 				"Priority": 3
 			},
 			"Mix a ~|cooking potion|~ from scratch": {
-				"Items": ["Grimy harralander*", "Vial of water", "Swordfish*"],
+				"Items": ["Grimy harralander*", "Vial of water*", "Swordfish*"],
 				"Level": 55,
 				"Output": "Cooking potion (3)",
 				"Primary": true,
@@ -41906,7 +41952,7 @@
 				"Priority": 6
 			},
 			"Mix a ~|super antisanguine|~ from scratch": {
-				"Items": ["Grimy kwuarm*", "Vial of water", "Exalted essence*"],
+				"Items": ["Grimy kwuarm*", "Vial of water*", "Exalted essence*"],
 				"Level": 55,
 				"Tasks": {
 					"~|Heralds of Crimson|~ 3c1": "Quest"
@@ -41949,7 +41995,7 @@
 				"Priority": 2
 			},
 			"Mix ~|magic essence|~ from scratch": {
-				"Items": ["Star flower*", "Vial of water", "Gorak claws*"],
+				"Items": ["Star flower*", "Vial of water*", "Gorak claws*"],
 				"Level": 57,
 				"Output": "Magic essence (3)",
 				"Primary": true,
@@ -41987,7 +42033,7 @@
 				"Priority": 6
 			},
 			"Mix a ~|luck potion|~ from scratch": {
-				"Items": ["Grimy bloodweed*", "Vial of water", "Dragonstone*"],
+				"Items": ["Grimy bloodweed*", "Vial of water*", "Dragonstone*"],
 				"Level": 57,
 				"Output": "Luck potion",
 				"Primary": true,
@@ -42001,7 +42047,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|fletching potion|~ from scratch": {
-				"Items": ["Grimy wergali*", "Vial of water", "Wimpy feather*"],
+				"Items": ["Grimy wergali*", "Vial of water*", "Wimpy feather*"],
 				"Level": 58,
 				"Output": "Fletching potion (3)",
 				"Primary": true,
@@ -42041,7 +42087,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|scentless potion|~ from scratch": {
-				"Items": ["Grimy argway*", "Vial of water", "Shadow vine*"],
+				"Items": ["Grimy argway*", "Vial of water*", "Shadow vine*"],
 				"Level": 59,
 				"Output": "Scentless potion (3)",
 				"Primary": true,
@@ -42088,7 +42134,7 @@
 				"Priority": 1
 			},
 			"Mix ~|weapon poison|~ from scratch": {
-				"Items": ["Grimy kwuarm*", "Vial of water", "Blue dragon scale*"],
+				"Items": ["Grimy kwuarm*", "Vial of water*", "Blue dragon scale*"],
 				"Level": 60,
 				"Output": "Weapon poison (3)",
 				"Primary": true,
@@ -42118,7 +42164,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|super restore|~ from scratch": {
-				"Items": ["Grimy snapdragon*", "Vial of water", "Red spiders' eggs*"],
+				"Items": ["Grimy snapdragon*", "Vial of water*", "Red spiders' eggs*"],
 				"Level": 63,
 				"Output": "Super restore (3)",
 				"Primary": true,
@@ -42140,7 +42186,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|juju farming potion|~ from scratch": {
-				"Items": ["Grimy ugune*", "Vial of water", "Marble vine*"],
+				"Items": ["Grimy ugune*", "Vial of water*", "Marble vine*"],
 				"Level": 64,
 				"Output": "Juju farming potion (3)",
 				"Primary": true,
@@ -42200,7 +42246,7 @@
 				"Priority": 6
 			},
 			"Mix a ~|camouflage potion|~ from scratch": {
-				"Items": ["Grimy bloodweed*", "Vial of water", "Black salamander*"],
+				"Items": ["Grimy bloodweed*", "Vial of water*", "Black salamander*"],
 				"Level": 65,
 				"Output": "Camouflage potion (3)",
 				"Primary": true,
@@ -42214,7 +42260,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|super defence|~ from scratch": {
-				"Items": ["Grimy cadantine*", "Vial of water", "White berries*"],
+				"Items": ["Grimy cadantine*", "Vial of water*", "White berries*"],
 				"Level": 66,
 				"Output": "Super defence (3)",
 				"Primary": true,
@@ -42236,7 +42282,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|juju cooking potion|~ from scratch": {
-				"Items": ["Grimy shengo*", "Vial of water", "Plant teeth*"],
+				"Items": ["Grimy shengo*", "Juju vial of water*", "Plant teeth*"],
 				"Level": 67,
 				"Output": "Juju cooking potion (3)",
 				"Primary": true,
@@ -42283,7 +42329,7 @@
 				"Priority": 2
 			},
 			"Mix an ~|antipoison+|~ from scratch": {
-				"Items": ["Coconut (open)*", "Vial", "Grimy toadflax*", "Yew roots*"],
+				"Items": ["Coconut (open)*", "Vial*", "Grimy toadflax*", "Yew roots*"],
 				"Level": 68,
 				"Output": "Antipoison+ (4)",
 				"Primary": true,
@@ -42297,7 +42343,7 @@
 				"Priority": 1
 			},
 			"Mix an ~|antifire|~ from scratch": {
-				"Items": ["Grimy lantadyme*", "Vial of water", "Blue dragon scale*"],
+				"Items": ["Grimy lantadyme*", "Vial of water*", "Blue dragon scale*", "Pestle and mortar"],
 				"Level": 69,
 				"Output": "Antifire (3)",
 				"Primary": true,
@@ -42311,7 +42357,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|juju fishing potion|~ from scratch": {
-				"Items": ["Grimy shengo*", "Vial of water", "Aquatic vine*"],
+				"Items": ["Grimy shengo*", "Juju vial of water*", "Aquatic vine*"],
 				"Level": 70,
 				"Output": "Juju fishing potion (3)",
 				"Primary": true,
@@ -42382,7 +42428,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|juju woodcutting potion|~ from scratch": {
-				"Items": ["Grimy samaden*", "Vial of water", "Oily vine*"],
+				"Items": ["Grimy samaden*", "Juju vial of water*", "Oily vine*"],
 				"Level": 71,
 				"Output": "Juju woodcutting potion (3)",
 				"Primary": true,
@@ -42413,7 +42459,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|super ranging potion|~ from scratch": {
-				"Items": ["Grimy dwarf weed*", "Wine of Zamorak*"],
+				"Items": ["Grimy dwarf weed*", "Vial of water*", "Wine of Zamorak*"],
 				"Level": 72,
 				"Output": "Super ranging potion (3)",
 				"Primary": true,
@@ -42448,7 +42494,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|juju mining potion|~ from scratch": {
-				"Items": ["Grimy samaden*", "Draconic vine*"],
+				"Items": ["Grimy samaden*", "Juju vial of water*", "Draconic vine*"],
 				"Level": 74,
 				"Output": "Juju mining potion (3)",
 				"Primary": true,
@@ -42486,7 +42532,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|Saradomin's blessing|~ from scratch": {
-				"Items": ["Grimy samaden", "Vial of water", "Saradomin vine*"],
+				"Items": ["Grimy samaden", "Juju vial of water*", "Saradomin vine*"],
 				"Level": 75,
 				"Output": "Saradomin's blessing (3)",
 				"Primary": true,
@@ -42500,7 +42546,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|Guthix's gift|~ from scratch": {
-				"Items": ["Grimy samaden", "Vial of water", "Guthix vine*"],
+				"Items": ["Grimy samaden", "Juju vial of water*", "Guthix vine*"],
 				"Level": 75,
 				"Output": "Guthix's gift (3)",
 				"Primary": true,
@@ -42514,7 +42560,7 @@
 				"Priority": 3
 			},
 			"Mix a ~|Zamorak's favour|~ from scratch": {
-				"Items": ["Grimy samaden", "Vial of water", "Zamorak vine*"],
+				"Items": ["Grimy samaden", "Juju vial of water*", "Zamorak vine*"],
 				"Level": 75,
 				"Output": "Zamorak's favour (3)",
 				"Primary": true,
@@ -42590,7 +42636,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|super magic potion|~ from scratch": {
-				"Items": ["Grimy lantadyme*", "Vial of water", "Potato cactus*"],
+				"Items": ["Grimy lantadyme*", "Vial of water*", "Potato cactus*"],
 				"Level": 76,
 				"Output": "Super magic potion (3)",
 				"Primary": true,
@@ -42634,7 +42680,7 @@
 				"Priority": 4
 			},
 			"Mix an ~|invention potion|~ from scratch": {
-				"Items": ["Grimy snapdragon*", "Vial of water", "Chinchompa residue*"],
+				"Items": ["Grimy snapdragon*", "Vial of water*", "Chinchompa residue*"],
 				"Level": 77,
 				"Output": "Invention potion (3)",
 				"Primary": true,
@@ -42671,7 +42717,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|Zamorak brew|~ from scratch": {
-				"Items": ["Grimy torstol*", "Vial of water", "Jangerberries*"],
+				"Items": ["Grimy torstol*", "Vial of water*", "Jangerberries*"],
 				"Level": 78,
 				"Output": "Zamorak brew (3)",
 				"Primary": true,
@@ -42699,7 +42745,7 @@
 				"Tasks": {
 					"~|Archaeology 101|~ Complete the quest": "Quest"
 				},
-				"Items": ["Grimy avantoe*", "ArchaeologyDirt[+]*", "Archaeology potion recipe*"],
+				"Items": ["Grimy avantoe*", "Vial of water*",  "ArchaeologyDirt[+]*", "Archaeology potion recipe*"],
 				"Level": 78,
 				"Output": "Archaeology potion (3)",
 				"Primary": true,
@@ -42749,7 +42795,7 @@
 				"Priority": 6
 			},
 			"Mix a ~|super necromancy|~ from scratch": {
-				"Items": ["Grimy spirit weed*", "Vial of water", "Congealed blood*"],
+				"Items": ["Grimy spirit weed*", "Vial of water*", "Congealed blood*"],
 				"Level": 79,
 				"Output": "Super necromancy (3)",
 				"Primary": true,
@@ -42793,7 +42839,7 @@
 				"Priority": 1
 			},
 			"Mix a ~|Saradomin brew|~ from scratch": {
-				"Items": ["Grimy torstol*", "Crushed nest*"],
+				"Items": ["Grimy torstol*", "Vial of water*", "Crushed nest*"],
 				"Level": 81,
 				"Output": "Saradomin brew (3)",
 				"Primary": true,
@@ -42846,7 +42892,7 @@
 				"Priority": 4
 			},
 			"Mix an ~|aggression potion|~ from scratch": {
-				"Items": ["Grimy bloodweed*", "Searing ashes*"],
+				"Items": ["Grimy bloodweed*", "Vial of water*", "Searing ashes*"],
 				"Level": 82,
 				"Output": "Aggression potion (3)",
 				"Primary": true,
@@ -42915,7 +42961,7 @@
 				"Priority": 5
 			},
 			"Mix an ~|extreme antisanguine|~ from scratch": {
-				"Items": ["Grimy cadantine*", "Vial of water", "Mourning lily*"],
+				"Items": ["Grimy cadantine*", "Vial of water*", "Mourning lily*"],
 				"Level": 85,
 				"Tasks": {
 					"~|Heralds of Crimson|~ Complete the quest": "Quest"
@@ -42980,7 +43026,7 @@
 				"Priority": 2
 			},
 			"Mix a ~|summoning renewal|~ from scratch": {
-				"Items": ["Grimy spirit weed*", "Tombshroom*", "Summoning renewal recipe"],
+				"Items": ["Grimy spirit weed*", "Vial of water*", "Tombshroom*", "Summoning renewal recipe"],
 				"Level": 88,
 				"Output": "Summoning renewal (3)",
 				"Primary": true,
@@ -49607,6 +49653,180 @@
 				"Primary": true,
 				"Priority": 1
 			},
+			"Smelt a ~|bronze bar|~ with Superheat Item": {
+				"Category": ["Spells", "Token"],
+				"Items": ["Copper ore*", "Tin ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 1
+				},
+				"Output": "Bronze bar",
+				"Priority": 1000,
+				"ManualNonProcessing": true
+			},
+			"Smelt an ~|iron bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Iron ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 10
+				},
+				"Output": "Iron bar",
+				"Priority": 1001,
+				"ManualNonProcessing": true
+			},
+			"Smelt a ~|steel bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Iron ore*", "Coal*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 20
+				},
+				"Output": "Steel bar",
+				"Priority": 1002,
+				"ManualNonProcessing": true
+			},
+			"Smelt a ~|silver bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Silver ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 20
+				},
+				"Output": "Silver bar",
+				"Priority": 1003,
+				"ManualNonProcessing": true
+			},
+			"Smelt a ~|mithril bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Mithril ore*", "Coal*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 30
+				},
+				"Output": "Mithril bar",
+				"Priority": 1004,
+				"ManualNonProcessing": true
+			},
+			"Smelt an ~|adamant bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Adamantite ore*", "Luminite*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 40
+				},
+				"Output": "Adamant bar",
+				"Priority": 1005,
+				"ManualNonProcessing": true
+			},
+			"Smelt a ~|gold bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Gold ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 43
+				},
+				"Output": "Gold bar",
+				"Priority": 1006,
+				"ManualNonProcessing": true
+			},
+			"Smelt a ~|rune bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Runite ore*", "Luminite*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 50
+				},
+				"Output": "Rune bar",
+				"Priority": 1007,
+				"ManualNonProcessing": true
+			},
+			"Smelt an ~|orikalkum bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Orichalcite ore*", "Drakolith*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 60
+				},
+				"Output": "Orikalkum bar",
+				"Priority": 1008,
+				"ManualNonProcessing": true,
+				"Not F2P": true
+			},
+			"Smelt a ~|necronium bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Necrite ore*", "Phasmatite*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 70
+				},
+				"Output": "Necronium bar",
+				"Priority": 1009,
+				"ManualNonProcessing": true,
+				"Not F2P": true
+			},
+			"Smelt a ~|bane bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Banite ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 80
+				},
+				"Output": "Bane bar",
+				"Priority": 1010,
+				"ManualNonProcessing": true,
+				"Not F2P": true
+			},
+			"Smelt an ~|elder rune bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Rune bar*", "Light animica*", "Dark animica*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 90
+				},
+				"Output": "Elder rune bar",
+				"Priority": 1011,
+				"ManualNonProcessing": true,
+				"Not F2P": true
+			},
+			"Smelt a ~|primal bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Novite ore*", "Bathus ore*", "Marmaros ore*", "Kratonium ore*", "Fractite ore*", "Zephyrium ore*", "Argonite ore*", "Katagon ore*", "Gorgonite ore*", "Promethium ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 100
+				},
+				"Output": "Primal bar",
+				"Priority": 1012,
+				"ManualNonProcessing": true,
+				"Not F2P": true
+			},
+			"Smelt a ~|platinum bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Platinum ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 43,
+				"Primary": true,
+				"Skills": {
+					"Smithing": 104
+				},
+				"Output": "Platinum bar",
+				"Priority": 1013,
+				"ManualNonProcessing": true,
+				"Not F2P": true
+			},
 			"Cast ~|Camelot Teleport|~": {
 				"Category": ["Spells", "Combat and Teleport Spells"],
 				"Chunks": ["11062-1"],
@@ -55259,7 +55479,7 @@
 			},
 			"Light the ~|Beacon Network|~ beacon near the Edgeville Monastery": {
 				"Chunks": ["12086"],
-				"Items": ["Logs[+]"],
+				"Items": ["Logs[+]*", "Tinderbox"],
 				"Level": 31,
 				"Tasks": {
 					"~|All Fired Up|~ Complete the quest": "Quest"
@@ -61680,7 +61900,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Add a ~|salt shaker|~ to your toolbelt": {
+			"Add a ~|salt shaker|~ to your tool belt": {
 				"Category": ["Slayer Equipment"],
 				"Items": ["Salt shaker"],
 				"Level": 1,
@@ -61740,7 +61960,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Add an ~|explosive shaker|~ to your toolbelt": {
+			"Add an ~|explosive shaker|~ to your tool belt": {
 				"Category": ["Slayer Equipment"],
 				"Items": ["Explosive shaker"],
 				"Level": 32,
@@ -61749,16 +61969,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Add a ~|super explosive shaker|~ to your toolbelt": {
-				"Category": ["Slayer Equipment"],
-				"Items": ["Super explosive shaker"],
-				"Level": 32,
-				"Primary": false,
-				"Priority": 2,
-				"NoPet": true,
-				"NoBoost": true
-			},
-			"Add an ~|ice shaker|~ to your toolbelt": {
+			"Add an ~|ice shaker|~ to your tool belt": {
 				"Category": ["Slayer Equipment"],
 				"Items": ["Ice shaker"],
 				"Level": 22,
@@ -61794,7 +62005,7 @@
 				"NoPet": true,
 				"NoBoost": true
 			},
-			"Add a ~|fungicide shaker|~ to your toolbelt": {
+			"Add a ~|fungicide shaker|~ to your tool belt": {
 				"Category": ["Slayer Equipment"],
 				"Items": ["Fungicide shaker"],
 				"Level": 57,
@@ -63849,6 +64060,18 @@
 				"Primary": true,
 				"Priority": 1001
 			},
+			"Smelt a ~|bronze bar|~ with Superheat Item": {
+				"Category": ["Spells", "Token"],
+				"Items": ["Copper ore*", "Tin ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 1,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Bronze bar",
+				"Priority": 1002,
+				"ManualNonProcessing": true
+			},
 			"Complete a ~|cracked smithing urn|~": {
 				"Category": ["Token"],
 				"Items": ["Cracked smithing urn (no rune)*", "Fire rune*"],
@@ -64025,6 +64248,18 @@
 				"Primary": true,
 				"Priority": 8
 			},
+			"Smelt an ~|iron bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Iron ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 10,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Iron bar",
+				"Priority": 1000,
+				"ManualNonProcessing": true
+			},
 			"Smith a piece of ~|Death Skull equipment#tier 20|~": {
 				"Objects": ["Soul forge"],
 				"Chunks": ["City of Um"],
@@ -64157,6 +64392,30 @@
 				"Primary": true,
 				"Priority": 100,
 				"Partial": true
+			},
+			"Smelt a ~|steel bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Iron ore*", "Coal*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 20,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Steel bar",
+				"Priority": 1000,
+				"ManualNonProcessing": true
+			},
+			"Smelt a ~|silver bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Silver ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 20,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Silver bar",
+				"Priority": 1001,
+				"ManualNonProcessing": true
 			},
 			"Smith a piece of ~|Death Skull equipment#tier 30|~": {
 				"Objects": ["Soul forge"],
@@ -64296,6 +64555,18 @@
 				},
 				"Primary": true,
 				"Priority": 100
+			},
+			"Smelt a ~|mithril bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Mithril ore*", "Coal*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 30,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Mithril bar",
+				"Priority": 1000,
+				"ManualNonProcessing": true
 			},
 			"Forge an ~|elemental body|~": {
 				"Items": ["Elemental bar*", "Hammer"],
@@ -64561,6 +64832,30 @@
 				"Priority": 1001,
 				"Not F2P": true
 			},
+			"Smelt an ~|adamant bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Adamantite ore*", "Luminite*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 40,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Adamant bar",
+				"Priority": 1000,
+				"ManualNonProcessing": true
+			},
+			"Smelt a ~|gold bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Gold ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 40,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Gold bar",
+				"Priority": 1001,
+				"ManualNonProcessing": true
+			},
 			"Forge ~|elemental boots|~": {
 				"Items": ["Elemental bar*", "Hammer"],
 				"Level": 42,
@@ -64750,6 +65045,18 @@
 				"Primary": false,
 				"Priority": 1001
 			},
+			"Smelt a ~|rune bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Runite ore*", "Luminite*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 50,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Rune bar",
+				"Priority": 1002,
+				"ManualNonProcessing": true
+			},
 			"Smith a piece of ~|Death Skull equipment#tier 60|~": {
 				"Objects": ["Soul forge"],
 				"Chunks": ["City of Um"],
@@ -64842,6 +65149,19 @@
 				"Primary": true,
 				"Priority": 100
 			},
+			"Smelt an ~|orikalkum bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Orichalcite ore*", "Drakolith*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 60,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Orikalkum bar",
+				"Priority": 1008,
+				"ManualNonProcessing": true,
+				"Not F2P": true
+			},
 			"Smith a piece of ~|Death Skull equipment#tier 70|~": {
 				"Objects": ["Soul forge"],
 				"Chunks": ["City of Um"],
@@ -64901,6 +65221,19 @@
 					"Dungeoneering": 70
 				},
 				"Priority": 1001,
+				"Not F2P": true
+			},
+			"Smelt a ~|necronium bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Necrite ore*", "Phasmatite*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 70,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Necronium bar",
+				"Priority": 1009,
+				"ManualNonProcessing": true,
 				"Not F2P": true
 			},
 			"Smith a piece of ~|Death Skull equipment#tier 80|~": {
@@ -65086,6 +65419,19 @@
 				"Output": "Enchantment of savagery",
 				"Primary": true,
 				"Priority": 1000
+			},
+			"Smelt a ~|bane bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Banite ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 80,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Bane bar",
+				"Priority": 1010,
+				"ManualNonProcessing": true,
+				"Not F2P": true
 			},
 			"Smith a piece of ~|Death Skull equipment#tier 90|~": {
 				"Objects": ["Soul forge"],
@@ -65367,6 +65713,19 @@
 				"Level": 90,
 				"Primary": false,
 				"Priority": 1001,
+				"Not F2P": true
+			},
+			"Smelt an ~|elder rune bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Rune bar*", "Light animica*", "Dark animica*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 90,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Elder rune bar",
+				"Priority": 1011,
+				"ManualNonProcessing": true,
 				"Not F2P": true
 			},
 			"Feed a ~|starved ancient effigy|~ with smithing": {
@@ -65866,6 +66225,19 @@
 				"Primary": true,
 				"Priority": 100
 			},
+			"Smelt a ~|primal bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Novite ore*", "Bathus ore*", "Marmaros ore*", "Kratonium ore*", "Fractite ore*", "Zephyrium ore*", "Argonite ore*", "Katagon ore*", "Gorgonite ore*", "Promethium ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 100,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Primal bar",
+				"Priority": 1012,
+				"ManualNonProcessing": true,
+				"Not F2P": true
+			},
 			"Smelt a ~|platinum bar|~": {
 				"Items": ["Platinum ore*"],
 				"Level": 104,
@@ -65882,6 +66254,19 @@
 				"Primary": true,
 				"Priority": 2,
 				"Partial": true
+			},
+			"Smelt a ~|platinum bar|~ with Superheat Item": {
+				"Category": ["Spells"],
+				"Items": ["Platinum ore*", "Fire rune[+]*", "Nature rune*"],
+				"Level": 104,
+				"Primary": true,
+				"Skills": {
+					"Magic": 43
+				},
+				"Output": "Platinum bar",
+				"Priority": 1013,
+				"ManualNonProcessing": true,
+				"Not F2P": true
 			},
 			"Smelt a ~|primed glorious bar|~ from an glorious bar": {
 				"Items": ["Glorious bar*", "Primal bar*"],
@@ -67525,7 +67910,7 @@
 				"Items": ["Magpie pouch*"],
 				"Level": 47,
 				"Objects": ["Obelisk"],
-				"Output": "Magpie scroll (thieving fingers)",
+				"Output": "Magpie scroll (Thieving Fingers)",
 				"Primary": false,
 				"Priority": 2
 			},
@@ -79559,7 +79944,7 @@
 			},
 			"~|Dishonour among Thieves|~ 5": {
 				"BaseQuest": "Dishonour among Thieves",
-				"Description": "Enter and make your way through Slike's lair",
+				"Description": "Enter and make your way through Sliske's lair",
 				"Chunks": ["14131"],
 				"Tasks": {
 					"~|Dishonour among Thieves|~ 4": "Quest"
@@ -84060,6 +84445,16 @@
 				},
 				"Not F2P": true
 			},
+			"~|Fur 'n Seek#Wish List|~ 2t": {
+				"BaseQuest": "Fur 'n Seek#Wish List",
+				"Description": "Gather, prepare and hand in the steel dragon tail-bone",
+				"Chunks": ["13366-1"],
+				"Items": ["Pot of vinegar", "Logs", "Steel dragon tail-bone"],
+				"Tasks": {
+					"~|Fur 'n Seek#Wish List|~ 1": "Quest"
+				},
+				"Not F2P": true
+			},
 			"~|Fur 'n Seek#Wish List|~ 3": {
 				"BaseQuest": "Fur 'n Seek#Wish List",
 				"Description": "Hand in all the required bones",
@@ -84083,7 +84478,8 @@
 					"~|Fur 'n Seek#Wish List|~ 2p": "Quest",
 					"~|Fur 'n Seek#Wish List|~ 2q": "Quest",
 					"~|Fur 'n Seek#Wish List|~ 2r": "Quest",
-					"~|Fur 'n Seek#Wish List|~ 2s": "Quest"
+					"~|Fur 'n Seek#Wish List|~ 2s": "Quest",
+					"~|Fur 'n Seek#Wish List|~ 2t": "Quest"
 				},
 				"Not F2P": true
 			},
@@ -108588,7 +108984,7 @@
 			},
 			"~|Ardougne Achievements#Hard|~ Living on a Prayer": {
 				"Description": "Use the Air Guitar emote near the bard outside the monastery south of Ardougne.",
-				"Chunks": ["10290"],
+				"Chunks": ["10545"],
 				"Tasks": {
 					"~|Ardougne Achievements#Medium|~ Complete the Medium Achievements": "Diary"
 				},
@@ -116418,6 +116814,7 @@
 				"Description": "Ask the Varrock estate agent about player housing.",
 				"Chunks": ["12854"],
 				"Tasks": {
+					"~|There's No Place Like Home...|~ Complete the quest": "Quest",
 					"~|Varrock Achievements#Medium|~ Complete the Medium Achievements": "Diary"
 				},
 				"BaseQuest": "Varrock Achievements",
@@ -117042,7 +117439,8 @@
 				},
 				"BaseQuest": "Wilderness Achievements",
 				"Category": ["Show Diary Tasks"],
-				"RuneScore": 25
+				"RuneScore": 25,
+				"NoBoost": true
 			},
 			"~|Wilderness Achievements#Elite|~ Come At Me, Bro!": {
 				"Description": "Create an aggression potion from scratch whilst in the Wilderness.",
@@ -123803,7 +124201,7 @@
 					"Divination": 90
 				},
 				"Tasks": {
-					"~|Dishonour among Thieves|~ 2": "Quest"
+					"~|Dishonour among Thieves|~ Complete the quest": "Quest"
 				},
 				"RuneScore": 15,
 				"Not F2P": true,
@@ -133282,6 +133680,7 @@
 				"Category": ["Misc achievements"],
 				"Description": "Attempt to release a raw fish back into a fishing spot.",
 				"BaseQuest": "Skills achievements",
+				"Items": ["RawFish[+]"],
 				"Objects": ["AnyFishingSpot[+]"],
 				"RuneScore": 5
 			},
@@ -164884,7 +165283,10 @@
 				"UnlocksArea": true
 			},
 			"Dragonkin Lair": {
-				"UnlocksArea": true
+				"UnlocksArea": true,
+				"Tasks": {
+					"~|Hero's Welcome|~ Complete the quest": "Quest"
+				}
 			},
 			"Old Crypt": {
 				"Tasks": {
@@ -168687,7 +169089,7 @@
 				"Chunks": ["Thieves' Guild"],
 				"Items": ["Pilfer points"],
 				"Tasks": {
-					"~|A Guild of Our Own (miniquest)|~ Complete the miniquest": "Quest"
+					"~|Lost Her Marbles (miniquest)|~ Complete the miniquest": "Quest"
 				},
 				"Not F2P": true
 			},
@@ -187593,6 +187995,7 @@
 						"Herb patch": 1,
 						"Bush patch": 1,
 						"Elder tree patch": 1,
+						"Compost bin": 1,
 						"Fletching workbench": 1,
 						"Chest (Cadarn district)": 1
 					},
@@ -194041,7 +194444,8 @@
 				"Flower patch": 1,
 				"Herb patch": 1,
 				"Spirit tree patch": 1,
-				"Money tree patch": 1
+				"Money tree patch": 1,
+				"Compost bin": 1
 			},
 			"NPC": {
 				"Milton the Miller": 1,
@@ -196669,7 +197073,8 @@
 						"Evergreen": 11,
 						"Allotment": 2,
 						"Flower patch": 1,
-						"Herb patch": 1
+						"Herb patch": 1,
+						"Compost bin": 1
 					},
 					"Monster": {
 						"Unicorn": 1
@@ -199225,7 +199630,8 @@
 				"Stepping stone": 2,
 				"Choking ivy": 5,
 				"Crashed star": 1,
-				"Incubator": 1
+				"Incubator": 1,
+				"Compost bin": 1
 			},
 			"NPC": {
 				"The Lady of the Lake": 1,
@@ -200142,7 +200548,8 @@
 						"Fruit tree patch": 1,
 						"Vine herb patch": 2,
 						"Vine bush patch": 1,
-						"Vine flower patch": 1
+						"Vine flower patch": 1,
+						"Compost bin": 1
 					},
 					"NPC": {
 						"Tool leprechaun": 1,
@@ -201537,7 +201944,8 @@
 						"Choking ivy": 7,
 						"Allotment": 2,
 						"Flower patch": 1,
-						"Herb patch": 1
+						"Herb patch": 1,
+						"Compost bin": 1
 					},
 					"Monster": {
 						"Duck": 2,
@@ -206924,7 +207332,8 @@
 						"Gold rock": 4,
 						"Herb patch": 1,
 						"Bonfire": 1,
-						"Crashed star": 1
+						"Crashed star": 1,
+						"Compost bin": 1
 					},
 					"NPC": {
 						"Camel": 1,
@@ -211090,7 +211499,8 @@
 				"Slayer Tower, Canifis": 1,
 				"Allotment": 2,
 				"Flower patch": 1,
-				"Herb patch": 1
+				"Herb patch": 1,
+				"Compost bin": 1
 			},
 			"Monster": {
 				"Undead cow": 4,
@@ -229504,9 +229914,6 @@
 			"NPC": {
 				"Zamorakian siege beast": 1
 			},
-			"Monster": {
-				"False User": 1
-			},
 			"Connect": {
 				"9104": true,
 				"15176": true
@@ -229936,12 +230343,12 @@
 				"Gertrude's Food": true,
 				"Horvik's Armour Shop (New Varrock)": true,
 				"Lowe's Archery Emporium (New Varrock)": true,
-				"New Varrock General Store": true,
+				"Old New Varrock General Store": true,
 				"New Varrock Leather Emporium": true,
-				"New Varrock Sword Shop": true,
+				"Old New Varrock Sword Shop": true,
 				"Sani's Orefully Affordable Store": true,
 				"Thessalia's Fine Clothes (New Varrock)": true,
-				"Urist's Crafting Supplies (New Varrock)": true,
+				"Urist's Crafting Supplies (Old New Varrock)": true,
 				"Xuan's Fresh Produce": true,
 				"Zaff's Superior Spellcasting (New Varrock)": true
 			},
@@ -229960,6 +230367,11 @@
 		"New Varrock": {
 			"Monster": {
 				"Monsters in New Varrock": 1
+			},
+			"Shop": {
+				"New Varrock General Store": true,
+				"New Varrock Sword Shop": true,
+				"Urist's Crafting Supplies (New Varrock)": true
 			},
 			"Spawn": {
 				"Chargebow": 1
@@ -230852,7 +231264,8 @@
 				"Fletching workbench": 1,
 				"Oven (City of Um)": 1,
 				"Chest (City of Um)": 3,
-				"Sink": 1
+				"Sink": 1,
+				"Compost bin": 1
 			},
 			"Quest": {
 				"Alpha vs Omega": "first",
@@ -231958,7 +232371,7 @@
 				"Strawberry seed": "1/200@1",
 				"Watermelon seed": "1/200@1",
 				"Evil turnip seed": "3/200@1-4",
-				"Snape grass seed": "2/130@1/3"
+				"Snape grass seed": "2/130@1-3"
 			},
 			"UncommonSeedDropTable+": {
 				"Limpwurt seed": "136/1024@1",
@@ -237875,7 +238288,7 @@
 				"Foot wraps of the First Necromancer"
 			],
 			"RasialWeapon[+]": ["Omni guard", "Soulbound lantern"],
-			"RawFish[+]": ["Raw shrimps", "Raw crayfish", "Raw minnow", "Raw karambwanji", "Raw sardine", "Raw herring", "Raw anchovies", "Raw mackerel", "Raw trout", "Raw cod", "Raw pike", "Slimy eel", "Raw salmon", "Raw tuna", "Raw rainbow fish", "Raw cave eel", "Raw lobster", "Raw bass", "Leaping trout", "Raw swordfish", "Raw desert sole", "Raw lava eel", "Leaping salmon", "Raw catfish", "Raw monkfish", "Raw karambwan", "Raw green blubber jellyfish", "Magnetic minnow", "Leaping sturgeon", "Raw beltfish", "Raw shark", "Raw sea turtle", "Raw great white shark", "Raw manta ray", "Raw cavefish", "Raw rocktail", "Raw tarpon", "Raw blue blubber jellyfish", "Raw seerfish", "Raw sillago", "Raw wobbegong", "Raw sailfish"],
+			"RawFish[+]": ["Raw shrimps", "Raw crayfish", "Raw minnow", "Raw karambwanji", "Raw sardine", "Raw herring", "Raw anchovies", "Raw mackerel", "Raw trout", "Raw cod", "Raw pike", "Slimy eel", "Raw salmon", "Raw tuna", "Raw rainbow fish", "Raw cave eel", "Raw lobster", "Raw bass", "Leaping trout", "Raw swordfish", "Raw desert sole", "Raw lava eel", "Leaping salmon", "Raw catfish", "Raw monkfish", "Raw karambwan", "Raw green blubber jellyfish", "Magnetic minnow", "Leaping sturgeon", "Raw beltfish", "Raw shark", "Raw sea turtle", "Raw great white shark", "Raw manta ray", "Raw cavefish", "Raw rocktail", "Raw tarpon", "Raw blue blubber jellyfish", "Raw seerfish", "Raw sillago", "Raw wobbegong", "Raw sailfish", "Raw giant crayfish"],
 			"Raw giant meat[+]": ["Raw giant kebbit meat", "Raw giant chinchompa meat"],
 			"RawMeat[+]": [
 				"Raw bear meat",
@@ -241066,13 +241479,13 @@
 			"Edgeville/VarrockSewerChunk[+]": ["Edgeville Dungeon", "Varrock Sewers"],
 			"EliteDungeons[+]": ["Temple of Aminishi (Story Mode)", "Dragonkin Laboratory (Story Mode)", "The Shadow Reef (Story Mode)", "Zamorakian Undercity"],
 			"ElunedChunks[+]": ["8753-2", "9009-1"],
-			"EnterTheAbyss3[+]": ["12853-1", "12337-1", "10547-1", "Brimstail's cave", "10288-1", "13106-1", "12593", "12341-1", "13110-1"],
+			"EnterTheAbyss3[+]": ["12853-1", "12337-1", "10547-1", "Brimstail's cave", "10288-1"],
 			"ErskineSlayerChunks[+]": ["Forinthry Dungeon", "12601", "13116", "12345", "12093", "12347-1", "12347-2", "12349", "12605", "13371", "12858", "13368-1", "13369-1", "Edgeville Dungeon", "13115", "12857", "12090", "11835", "12091-1", "12091-2", "11836"],
 			"Everlight[+]": ["14899-2", "14898", "15154", "14897", "15153", "14641-1"],
 			"F2P Farmers[+]": ["12595-1", "12851-1", "11573"],
 			"FairyTaleI2[+]": ["11574", "13105", "13362-3", "9265-1", "8755", "8757", "9012-1", "9781-1", "11062-1", "11317-1", "12596-1", "12854", "12594", "12083-1", "12082-1", "11060-1", "11058", "9777-2", "15685-3", "11828", "10547-1", "10548", "10290", "11056", "14391", "13622-2", "10300", "10551-1", "10288-1", "11570", "12851-1", "11821-1", "12587-2", "16690-1", "16947"],
 			"FaladorChunks[+]": ["11828", "12084-1", "12084-2"],
-			"FaladorGuardChunks[+]": ["11827", "11828", "12084-1"],
+			"FaladorGuardChunks[+]": ["11827", "11828", "12084-1", "11829-1"],
 			"FarmRaids[+]": ["12339", "12851-1", "12083-1", "11573"],
 			"ForestRaids[+]": ["11571-1", "12339", "12852", "12597-1"],
 			"Forinthry[+]": ["12089", "12090"],
@@ -254886,7 +255299,7 @@
 				"1": "2/128"
 			},
 			"Gold charm": {
-				"1": "1001/1000"
+				"1": "101/1000"
 			},
 			"Green charm": {
 				"1": "50.4/1000"
@@ -271859,6 +272272,9 @@
 			},
 			"Dragonstone amulet": {
 				"1": "2/128"
+			},
+			"Mystic cloth": {
+				"2 (noted)": "4/128"
 			},
 			"Bonecrusher maul": {
 				"1": "1/64"
@@ -300756,15 +301172,6 @@
 			"Dragonstone amulet^Ivar, King of Bones": [{
 				"Members only": "Nonskill"
 			}],
-			"Bird's nest+ (seeds)^": [{
-				"Build the tier 3 ~|Grove Cabin|~": "Construction"
-			}],
-			"Bird's nest+ (ring)^": [{
-				"Build the tier 3 ~|Grove Cabin|~": "Construction"
-			}],
-			"Bird's nest (wood spirits)^": [{
-				"Build the tier 3 ~|Grove Cabin|~": "Construction"
-			}],
 			"Imcando hatchet fragment^": [{
 				"Build the tier 3 ~|Grove Cabin|~": "Construction"
 			}],
@@ -301328,6 +301735,9 @@
 			}],
 			"Blamish oil^": [{
 				"~|Heroes' Quest|~ Complet the quest": "Quest"
+			}],
+			"Glassblowing pipe^": [{
+				"Members only": "Nonskill"
 			}]
 		},
 		"Monsters": {
@@ -302633,11 +303043,6 @@
 			"Aaron's Archery Appendages": {
 				"10549": [{
 					"Enter the ~|Ranging Guild|~": "Ranged"
-				}]
-			},
-			"Ali's Discount Wares": {
-				"13106-1": [{
-					"~|The Feud|~ Complete the quest": "Quest"
 				}]
 			},
 			"Ak-Haranu's Exotic Shop": {
@@ -305409,7 +305814,8 @@
 		"Ayleth Beaststalker's Hunting Supplies Shop": {
 			"Bird snare": true,
 			"Butterfly net": true,
-			"Butterfly jar": true
+			"Butterfly jar": true,
+			"Noose wand": true
 		},
 		"Azibo's Toy Store": {
 			"Toy horsey (brown)": true,
@@ -306360,7 +306766,8 @@
 			"Sickle mould": true,
 			"Tiara mould": true,
 			"Bolt mould": true,
-			"Bracelet mould": true
+			"Bracelet mould": true,
+			"Glassblowing pipe": true
 		},
 		"Dorgesh-Kaan General Supplies": {
 			"Unlit torch": true,
@@ -307220,7 +307627,12 @@
 			"Basket pack": true,
 			"Plant cure": true,
 			"Amulet of farming (1)": true,
-			"Amulet of farming (8)": true
+			"Amulet of farming (8)": true,
+			"Rake": true,
+			"Seed dibber": true,
+			"Secateurs": true,
+			"Spade": true,
+			"Gardening trowel": true
 		},
 		"Heather's Crafting Supplies": {
 			"Chisel": true,
@@ -307515,7 +307927,8 @@
 			"Yellow bead": true,
 			"Black bead": true,
 			"White bead": true,
-			"Bear fur": true
+			"Bear fur": true,
+			"Pestle and mortar": true
 		},
 		"Jiminua's Jungle Store": {
 			"Tinderbox": true,
@@ -308245,13 +308658,22 @@
 			"Jaws board": true,
 			"Riding the Wave board": true
 		},
-		"New Varrock General Store": {
+		"Old New Varrock General Store": {
 			"Vial": true,
 			"Bucket": true,
 			"Jug": true,
 			"Empty pot": true,
 			"Bowl": true,
 			"Cake tin": true,
+			"Shears": true,
+			"Tinderbox": true,
+			"Chisel": true,
+			"Hammer": true,
+			"Rake": true,
+			"Spade": true,
+			"Watering can": true
+		},
+		"New Varrock General Store": {
 			"Shears": true,
 			"Tinderbox": true,
 			"Chisel": true,
@@ -308269,7 +308691,7 @@
 			"Hard leather": true,
 			"Thread": true
 		},
-		"New Varrock Sword Shop": {
+		"Old New Varrock Sword Shop": {
 			"Bronze sword": true,
 			"Bronze hatchet": true,
 			"Bronze battleaxe": true,
@@ -308283,18 +308705,13 @@
 			"Bronze off hand scimitar": true,
 			"Bronze off hand sword": true
 		},
+		"Old New Varrock Sword Shop": {
+			"Bronze hatchet": true
+		},
 		"Nicholas Angle's Shop": {
-			"Thread": true,
-			"Bucket": true,
-			"Empty pot": true,
-			"Fishing bait": true,
-			"Bowl": true,
-			"Cake tin": true,
-			"Jug": true,
-			"Vial": true,
-			"Bolt mould": true,
-			"Holy mould": true,
-			"Rope": true
+			"Small fishing net": true,
+			"Fishing rod": true,
+			"Fishing bait": true
 		},
 		"Nyriki's crate": {
 			"Driftwood (Hunter)": true,
@@ -308954,7 +309371,8 @@
 			"Sickle mould": true,
 			"Tiara mould": true,
 			"Bolt mould": true,
-			"Bracelet mould": true
+			"Bracelet mould": true,
+			"Glassblowing pipe": true
 		},
 		"Rufus's Meat Emporium": {
 			"Raw beef": true,
@@ -309773,7 +310191,7 @@
 			"Bolt mould": true,
 			"Bracelet mould": true
 		},
-		"Urist's Crafting Supplies (New Varrock)": {
+		"Urist's Crafting Supplies (Old New Varrock)": {
 			"Chisel": true,
 			"Uncut sapphire": true,
 			"Uncut emerald": true,
@@ -309792,6 +310210,18 @@
 			"Oak logs": true,
 			"Willow logs": true,
 			"Teak logs": true
+		},
+		"Urist's Crafting Supplies (New Varrock)": {
+			"Chisel": true,
+			"Ring mould": true,
+			"Amulet mould": true,
+			"Necklace mould": true,
+			"Needle": true,
+			"Holy mould": true,
+			"Sickle mould": true,
+			"Tiara mould": true,
+			"Bolt mould": true,
+			"Bracelet mould": true
 		},
 		"Valaine's Shop of Champions": {
 			"Blue dragonhide vambraces": true,
@@ -419950,6 +420380,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Armadyl boots": {
+			"formatted_name": "warpriest of Armadyl boots",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -419966,6 +420397,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Armadyl cape": {
+			"formatted_name": "warpriest of Armadyl cape",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -419982,6 +420414,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Armadyl cuirass": {
+			"formatted_name": "warpriest of Armadyl cuirass",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -419998,6 +420431,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Armadyl gauntlets": {
+			"formatted_name": "warpriest of Armadyl gauntlets",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420014,6 +420448,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Armadyl greaves": {
+			"formatted_name": "warpriest of Armadyl greaves",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420030,6 +420465,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Armadyl helm": {
+			"formatted_name": "warpriest of Armadyl helm",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420046,6 +420482,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Bandos boots": {
+			"formatted_name": "warpriest of Bandos boots",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420062,6 +420499,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Bandos cape": {
+			"formatted_name": "warpriest of Bandos cape",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420078,6 +420516,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Bandos cuirass": {
+			"formatted_name": "warpriest of Bandos cuirass",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420094,6 +420533,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Bandos gauntlets": {
+			"formatted_name": "warpriest of Bandos gauntlets",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420110,6 +420550,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Bandos greaves": {
+			"formatted_name": "warpriest of Bandos greaves",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420126,6 +420567,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Bandos helm": {
+			"formatted_name": "warpriest of Bandos helm",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420142,6 +420584,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Saradomin boots": {
+			"formatted_name": "warpriest of Saradomin boots",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420158,6 +420601,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Saradomin cape": {
+			"formatted_name": "warpriest of Saradomin cape",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420174,6 +420618,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Saradomin cuirass": {
+			"formatted_name": "warpriest of Saradomin cuirass",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420190,6 +420635,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Saradomin gauntlets": {
+			"formatted_name": "warpriest of Saradomin gauntlets",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420206,6 +420652,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Saradomin greaves": {
+			"formatted_name": "warpriest of Saradomin greaves",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420222,6 +420669,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Saradomin helm": {
+			"formatted_name": "warpriest of Saradomin helm",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420238,6 +420686,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Tuska boots": {
+			"formatted_name": "warpriest of Tuska boots",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420254,6 +420703,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Tuska cape": {
+			"formatted_name": "warpriest of Tuska cape",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420270,6 +420720,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Tuska cuirass": {
+			"formatted_name": "warpriest of Tuska cuirass",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420286,6 +420737,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Tuska gauntlets": {
+			"formatted_name": "warpriest of Tuska gauntlets",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420302,6 +420754,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Tuska helm": {
+			"formatted_name": "warpriest of Tuska helm",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420318,6 +420771,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Tuska robe legs": {
+			"formatted_name": "warpriest of Tuska robe legs",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420334,6 +420788,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Zamorak boots": {
+			"formatted_name": "warpriest of Zamorak boots",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420350,6 +420805,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Zamorak cape": {
+			"formatted_name": "warpriest of Zamorak cape",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420366,6 +420822,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Zamorak cuirass": {
+			"formatted_name": "warpriest of Zamorak cuirass",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420382,6 +420839,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Zamorak gauntlets": {
+			"formatted_name": "warpriest of Zamorak gauntlets",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420398,6 +420856,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Zamorak greaves": {
+			"formatted_name": "warpriest of Zamorak greaves",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
@@ -420414,6 +420873,7 @@
 			"accuracy": 0
 		},
 		"Warpriest of Zamorak helm": {
+			"formatted_name": "warpriest of Zamorak helm",
 			"ranged_damage": 0,
 			"requirements": {
 				"Defence": 75
